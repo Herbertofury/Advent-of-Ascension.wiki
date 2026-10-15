@@ -25,3 +25,10 @@
 - [Historical inventory galleries](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Historical-Galleries)
 - [Modern skill unlocks](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Modern-Skill-Unlocks)
 - [Modern boss dossiers](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Modern-Boss-Dossiers)
+
+### Illustrated guides and legacy models
+
+- [Crafting and recipes](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crafting-and-Recipes)
+- [First portal walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/First-Portal-Walkthrough)
+- [Crops and growth stages](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crops-and-Growth-Stages)
+- [Legacy model atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Legacy-Model-Atlas)
