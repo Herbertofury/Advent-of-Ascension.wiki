@@ -33,6 +33,8 @@
 - [Crops and growth stages](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crops-and-Growth-Stages)
 - [Legacy model atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Legacy-Model-Atlas)
 
+- [1.12.2 entity atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Entity-Atlas-1.12.2)
+
 ### The Ascension Armory
 - [Premium weapon overhaul](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Overhaul)
 - [Gun mods and authoring references](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Reference-Library)
