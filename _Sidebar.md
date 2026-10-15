@@ -22,3 +22,6 @@
 ### Visual galleries
 - [Actual models, items and blocks](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Visual-Atlas)
 - [Render coverage](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Render-Coverage)
+- [Historical inventory galleries](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Historical-Galleries)
+- [Modern skill unlocks](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Modern-Skill-Unlocks)
+- [Modern boss dossiers](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Modern-Boss-Dossiers)
