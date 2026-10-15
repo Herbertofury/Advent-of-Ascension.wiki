@@ -1,0 +1,1 @@
+Advent of Ascension by **Tslat** and contributors. Independent Enderloom project atlas. Source observations are not runtime certification. [Evidence & credits](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits). Snapshot: 2026-10-15.
