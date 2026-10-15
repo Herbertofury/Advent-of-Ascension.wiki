@@ -37,3 +37,10 @@ Research snapshot: **2026-10-15**. Original documentation for the owner’s Ende
 ## See the mod
 
 [Explore the named visual atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Visual-Atlas): actual textured entity models, item/block galleries and a rotating Smash preview, with source release and remaining coverage clearly recorded.
+
+### Illustrated guides and legacy models
+
+- [Crafting and recipes](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crafting-and-Recipes)
+- [First portal walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/First-Portal-Walkthrough)
+- [Crops and growth stages](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crops-and-Growth-Stages)
+- [Legacy model atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Legacy-Model-Atlas)
