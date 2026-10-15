@@ -43,3 +43,8 @@ Research snapshot: **2026-10-15**. Original documentation for the owner’s Ende
 Every accepted weapon should have a reversible premium 3D presentation option, with polished animations and appropriate reload/recharge mechanics. Preserve original AoA behavior and require measured compatibility/performance evidence.
 
 [Design contract](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Overhaul) · [Reference library](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Reference-Library) · [Unchecked implementation backlog](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Upgrade-Backlog)
+
+## Evidence-backed implementation fixes
+
+- [ ] Resolve and game-test the [Coratee texture-path helper mismatch](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Source-Findings-and-Fixes) found in the official 1.20.1 artifact before treating its appearance as restored.
+
