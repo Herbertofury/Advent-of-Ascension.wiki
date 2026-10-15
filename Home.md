@@ -1,1 +1,35 @@
-Welcome to the Advent-of-Ascension wiki!
+# The AoA knowledge atlas
+
+![Advent of Ascension documentation artwork](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/atlas-banner.svg)
+
+**A complete, evidence-led Advent of Ascension through Enderloom.** Preserve the accepted historical content, bring across the best modern systems, and prove the result in the game. This is the project’s documentation hub; it does not advertise an already completed playable merged release.
+
+| Explore the mod | Follow the restoration |
+|---|---|
+| [Version matrix & which releases to use](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Version-Matrix) | [Verified progress & what remains](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Progress) |
+| [Worlds, realms & travel](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Dimensions) | [Restoration roadmap](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Roadmap) |
+| [Skills, progression & player systems](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Skills-and-Progression) | [Enderloom conversion architecture](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Enderloom-Integration) |
+| [Bestiary: 432 cross-version entity IDs](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Bestiary) | [Content completeness specification](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Content-Specification) |
+| [Bosses, combat & equipment](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Bosses-and-Combat) | [Testing, saves & performance](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Testing-and-Performance) |
+| [Item name atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas) · [Block name atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Blocks-Atlas) | [Sources, media & attribution](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits) |
+| [System-by-system guide](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Systems) | [Machine-readable source census](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/content-census.json) |
+
+## Read this first
+
+“Latest,” “legacy-rich,” and “complete historical union” are three different things. The latest listed upstream release is **3.7.16.1 for Minecraft 1.21.1 / NeoForge**. The older **1.16.5-3.6.11** is the broad legacy-content reference. **3.7.1 for Minecraft 1.20.1** is the modern Forge-era reference. None alone proves every historical feature is present.
+
+The original mod name and IDs are preserved as the project goal. This is an independent owner-maintained project hub, not Tslat’s official development site. Official downloads and credits remain clearly linked.
+
+## Evidence legend
+
+- **Documented:** an original explanation or requirement exists here.
+- **Source observed:** a pinned upstream file or active declaration was inspected.
+- **Historical checkpoint:** an older Enderloom report says a bounded check passed.
+- **Target verified:** an exact output artifact passed the required runtime gate. No new target is certified by this documentation pass.
+- **Pending evidence:** current local work may exist, but the relevant receipt was not available for this review.
+
+![Proof ladder](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/proof-pipeline.svg)
+
+
+---
+Research snapshot: **2026-10-15**. Original documentation for the owner’s Enderloom project. Advent of Ascension is created by **Tslat** and its contributors. [Official mod/source](https://github.com/Tslat/Advent-Of-Ascension) · [Official wiki](https://adventofascension.fandom.com/wiki/Advent_of_Ascension_Wiki) · [Evidence and image credits](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits). Source presence is not target runtime proof.
