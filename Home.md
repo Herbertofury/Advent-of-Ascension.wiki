@@ -33,3 +33,7 @@ The original mod name and IDs are preserved as the project goal. This is an inde
 
 ---
 Research snapshot: **2026-10-15**. Original documentation for the owner’s Enderloom project. Advent of Ascension is created by **Tslat** and its contributors. [Official mod/source](https://github.com/Tslat/Advent-Of-Ascension) · [Official wiki](https://adventofascension.fandom.com/wiki/Advent_of_Ascension_Wiki) · [Evidence and image credits](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits). Source presence is not target runtime proof.
+
+## See the mod
+
+[Explore the named visual atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Visual-Atlas): actual textured entity models, item/block galleries and a rotating Smash preview, with source release and remaining coverage clearly recorded.
