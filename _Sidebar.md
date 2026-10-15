@@ -18,3 +18,7 @@
 
 ---
 [Repository](https://github.com/Herbertofury/Advent-of-Ascension) · [Official AoA](https://github.com/Tslat/Advent-Of-Ascension)
+
+### Visual galleries
+- [Actual models, items and blocks](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Visual-Atlas)
+- [Render coverage](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Render-Coverage)
