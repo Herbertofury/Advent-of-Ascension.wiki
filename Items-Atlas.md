@@ -1,0 +1,19 @@
+# Items · localization evidence atlas
+
+[Documentation home](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Home) · [Version matrix](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Version-Matrix)
+
+This is a discoverability index of source-localized names, **not** a list of obtainable/implemented content. Leftover localization is common. Active registration, recipes, loot, behavior and the target build must be verified independently. Historical aliases and same-name redesigns remain distinct migration questions.
+
+
+## Browse the complete source ledger
+
+- [Section 1: rows 1–350](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas-1)
+- [Section 2: rows 351–700](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas-2)
+- [Section 3: rows 701–1050](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas-3)
+- [Section 4: rows 1051–1400](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas-4)
+- [Section 5: rows 1401–1623](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas-5)
+
+[Single-page repository table](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Items-Atlas.md).
+
+
+Source identities and raw evidence are in [content-census.json](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/content-census.json). No source code, textures or complete upstream wiki articles are redistributed here.
