@@ -1,0 +1,20 @@
+## AoA Atlas
+
+- [Start here](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Home)
+- [Version atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Version-Matrix)
+- [Worlds & travel](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Dimensions)
+- [Skills & progression](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Skills-and-Progression)
+- [Systems](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Systems)
+- [Bestiary](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Bestiary)
+- [Bosses & combat](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Bosses-and-Combat)
+- [Items](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas)
+- [Blocks](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Blocks-Atlas)
+- [Progress & evidence](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Progress)
+- [Roadmap](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Roadmap)
+- [Enderloom](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Enderloom-Integration)
+- [Content specification](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Content-Specification)
+- [Testing & performance](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Testing-and-Performance)
+- [Sources & credits](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits)
+
+---
+[Repository](https://github.com/Herbertofury/Advent-of-Ascension) · [Official AoA](https://github.com/Tslat/Advent-Of-Ascension)
