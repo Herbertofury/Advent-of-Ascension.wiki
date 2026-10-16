@@ -56,3 +56,7 @@
 - [1.16.5 Realmstone progression](Realmstone-Progression-Walkthrough-1.16.5)
 
 - [Modern skill training](Skill-Training-Walkthrough-1.21.1)
+
+- [Search items and blocks](https://herbertofury.github.io/Advent-of-Ascension/inventory-explorer.html)
+- [Inventory preview resolutions](Inventory-Preview-Resolution-Ledger)
+- [Multi-state plants and portals](Multi-State-Block-References)
