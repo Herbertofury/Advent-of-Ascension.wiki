@@ -70,3 +70,5 @@
 - [Corrected coplanar ore previews](Coplanar-Ore-Preview-Repairs)
 
 - [Foliage overlays and default colors](Foliage-Overlays-and-Default-Tints)
+
+- [Historical appearance comparisons for renderer gaps](Historical-Appearance-Comparisons-1.20.1)
