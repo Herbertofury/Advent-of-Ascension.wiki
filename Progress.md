@@ -2,7 +2,13 @@
 
 # Progress · what is proven and what remains
 
-**Documentation updated: 2026-10-16. Owner-specific runtime certification remains unverified here. No fabricated completion percentage.**
+**Updated: 2026-10-16. A private owner-local playable candidate has scoped native/production acceptance; the complete historical/latest merge remains unfinished. No fabricated completion percentage.**
+
+## Current owner-local playable candidate · 2026-10-16
+
+The owner's Desktop Enderloom worktree has now been inspected directly and reconciled with exact local runtime receipts. **Advent of Ascension · Current Playtest** runs on Minecraft 1.20.1 / Forge 47.4.23 / Java 17. Native client/server and ordinary signed-in production rendering/movement plus server save/restart pass. Vanilla hearts remain default. [Current evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/current-playtest.json) · [Full runtime checklist](Runtime-Acceptance-Checklist) · [Upstream reconciliation](Upstream-Reconciliation).
+
+The exact JAR is `57fd3b10d979e7567dc404b25a90eb38bf8ff6c9ac58b348ba712fa6bd48bca8`, 146,794,782 bytes. The native-client JAR differs only in its manifest build timestamp; all program/resource members match. Full historical/latest parity, remaining Extraction/Anima/deity consumers, all progression, optional compatibility, multiplayer, save migration and performance acceptance remain open. The modified JAR and original AoA files are local, not a new public mod download. Earlier documentation-only observations below are retained as history and are superseded by this section where they describe missing local access.
 
 ## Current verified documentation status · 2026-10-16
 
@@ -38,7 +44,7 @@ The recipe explorer covers **6,781 definitions**: 1,172 on 1.12.2; 2,296 on 1.16
 - [x] Cross-version source census created, with comments excluded from registration counts.
 - [x] Version, world, skill, combat, conversion and testing guides authored.
 - [x] Original documentation artwork and attributed upstream visual references organized.
-- [ ] Current Desktop Enderloom worktree, active AoA session and generated artifacts verified directly.
+- [x] Current Desktop Enderloom worktree and accepted generated artifacts reconciled directly with the 2026-10-16 owner-local runtime evidence above.
 - [ ] A completed owner-specific AoA build certified by this pass.
 
 ## Published visual and recipe deliverables
@@ -73,13 +79,15 @@ The published [AoA requirements](https://github.com/Herbertofury/Enderloom/blob/
 | Gate | Required result | Current evidence status |
 |---|---|---|
 | AOA-01 · lineage | Accepted authoritative source/content union; identity and migrations | Published requirement found; final accepted local union pending verification |
-| AOA-02 · semantic port | Complete target code, registries, networking, integrations, persistence | Current target artifact evidence pending |
+| AOA-02 · semantic port | Complete target code, registries, networking, integrations, persistence | Private 1.20.1 target artifact/native admission verified; complete semantic union open |
 | AOA-03 · content & assets | Every accepted feature and its real behavior/assets | Upstream census is a starting inventory; target parity pending |
-| AOA-04 · native proof | Packaged client/server, mechanics, travel, saves/migration | Current runtime receipts pending |
+| AOA-04 · native proof | Packaged client/server, mechanics, travel, saves/migration | Owner-local native client/server and short production play pass; full gameplay/travel/migration open |
 | AOA-05 · clean replay | Rebuild from originals using reusable Enderloom transformations | Toolkit checkpoint exists; complete AoA replay pending |
-| AOA-06 · delivery | Installable output and normal Studio workflow | Current release/install proof pending |
+| AOA-06 · delivery | Installable output and normal Studio workflow | Private owner profile installed and signed-in play passes; finished public release open |
 
 ## Local evidence boundary
+
+This retained paragraph describes the original documentation-only pass. The current owner-local candidate section above supersedes its lack of local access.
 
 The owner supplied `C:\Users\Owner\Desktop\Enderloom` as the local project. This no-new-agent documentation pass did not inspect that folder. These statuses mean **not verified here**, not “the work does not exist.” Do not overwrite or restart the local conversion to make it match this snapshot.
 

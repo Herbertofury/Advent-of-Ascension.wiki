@@ -76,3 +76,9 @@
 - [1.16.5 Rune Posts and Randomizer handbook](Rune-Production-and-Randomizer-1.16.5)
 
 - [Interactive rendered model turntables](Model-Turntables)
+
+
+## Living implementation checklist
+
+- [Runtime acceptance checklist](Runtime-Acceptance-Checklist)
+- [Latest upstream and canonical merge decisions](Upstream-Reconciliation)
