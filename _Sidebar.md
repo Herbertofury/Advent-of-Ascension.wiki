@@ -1,3 +1,10 @@
+### Play and explore
+
+- [Beginner walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Beginner-Walkthrough)
+- [Creature, biome and loot browser](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html)
+- [Illustrated recipe search](https://herbertofury.github.io/Advent-of-Ascension/recipe-explorer.html)
+- [Precasia archaeology route](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Precasia-Realmstone-Walkthrough)
+
 ## AoA Atlas
 
 - [Start here](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Home)
