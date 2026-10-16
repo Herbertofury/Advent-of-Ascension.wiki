@@ -24,6 +24,9 @@
 
 ### Craft, trade and train
 
+- [Search versioned trade offers](https://herbertofury.github.io/Advent-of-Ascension/trade-explorer.html)
+- [Historical traders · 1.16.5](Trading-and-Traders-1.16.5)
+
 - [Trading, prices and restocking · 1.21.1](Trading-and-Traders-1.21.1)
 - [Mining and ore generation · 1.21.1](Mining-and-Ore-Generation-1.21.1)
 - [Crafting and recipes](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crafting-and-Recipes)
