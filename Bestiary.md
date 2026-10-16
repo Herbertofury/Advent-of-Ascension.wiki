@@ -34,7 +34,7 @@ Use [Content Specification](https://github.com/Herbertofury/Advent-of-Ascension/
 
 | Edition | Inspected roster | Records with extracted spawn evidence | Loot association coverage |
 |---|---:|---:|---|
-| 1.12.2 / 3.3.6 | 485 source-mapped getter records | 263 pinned-source spawn records | 432 exact artifact method bindings |
+| 1.12.2 / 3.3.6 | 525 source-mapped entities (485 with selected getters) | 270 pinned-source spawn records | 438 exact artifact method bindings |
 | 1.16.5 / 3.6.11 | 419 pinned-source living registrations | 135 artifact spawn records | 381 matching entity-named table resources |
 | 1.20.1 / 3.7.1 | 285 pinned-source living registrations | 34 artifact spawn records | 275 matching entity-named table resources |
 | 1.21.1 / 3.7.16.1 | 83 pinned-source living registrations | 38 artifact spawn records | 76 matching entity-named table resources |
@@ -43,10 +43,17 @@ These are inspected rosters, not a claim of complete runtime registries. Modern 
 
 ## Illustrated drops and practical use
 
-Expand a creature’s loot panel for item pictures, base quantities, Looting/conditional indicators, exact functions and nested tables. Recipe links preserve the selected release so you can investigate what a drop is used for. The legacy dataset currently has base icons for 576 of 602 distinct referenced items; missing or ambiguous metadata appearances are not invented. Modern pictures use their own release atlases.
+Expand a creature’s loot panel for item pictures, base quantities, Looting/conditional indicators, exact functions and nested tables. Recipe links preserve the selected release so you can investigate what a drop is used for. The legacy dataset currently has base icons for 591 of 602 distinct referenced items; missing or ambiguous metadata appearances are not invented. Modern pictures use their own release atlases.
 
 The interface fetches each release’s loot only when requested and caches it. Local tests exercised 787 modern creature panels and all 792 retained modern entity/nested tables, plus the legacy tables. Live browser checks covered version switching, Abyss/Barathos filtering, Creep Cow quantities and Arkback’s modern loot. No drop percentages are fabricated.
 
 ### Still being filled in
 
 Complete modern runtime binding checks, variant drops, global loot additions, missing images, spawn-code paths beyond the extracted JSON/source subset, dedicated tactics, full stats and every per-creature player guide remain active work. A useful field guide must answer where to find it, how to handle it, what it drops and what those drops enable.
+
+
+### Base item-picture coverage
+
+Modern entity/nested tables now have base model references for every distinct referenced item ID: 458/458 for 1.16.5, 299/299 for 1.20.1 and 204/204 for 1.21.1. This is not variant completeness: untinted references are explicitly labeled and random metadata does not show a misleading fixed variant. Legacy coverage is 591/602; remaining metadata-specific forms and a missing-texture statue still need work.
+
+The legacy roster now includes the 40 previously omitted source-mapped entries without selected AoA base getters, including Nethengeic Wither, Shadowlord and the four Rune Templars. Missing stats remain unknown rather than dropping the creature from the browser.
