@@ -66,3 +66,5 @@
 - [Boss entry and token preparation](Boss-Entry-and-Token-Preparation-1.21.1)
 
 - [Mining and ore generation · 1.21.1](Mining-and-Ore-Generation-1.21.1)
+
+- [Corrected coplanar ore previews](Coplanar-Ore-Preview-Repairs)
