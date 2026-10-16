@@ -45,3 +45,7 @@ For every same-ID old/new pair: compare appearance, AI, stats, drops, progressio
 
 ---
 Research snapshot: **2026-10-15**. Original documentation for the owner’s Enderloom project. Advent of Ascension is created by **Tslat** and its contributors. [Official mod/source](https://github.com/Tslat/Advent-Of-Ascension) · [Official wiki](https://adventofascension.fandom.com/wiki/Advent_of_Ascension_Wiki) · [Evidence and image credits](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits). Source presence is not target runtime proof.
+
+## Released 1.20.1 renderer gap audit
+
+AoA 3.7.1 contains 186 temporary-renderer assignments referencing 181 distinct entity fields; 173 of those targets are in the inspected living-entity roster. Five named NPC renderer fields instead reference Primordial Banker in the released binary, while the pinned source has corrected targets. [Exact evidence and restoration checklist](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Renderer-Gaps-1.20.1). Registration and asset presence must not be treated as proof of a complete playable port.
