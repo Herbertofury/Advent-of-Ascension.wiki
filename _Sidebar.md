@@ -1,5 +1,7 @@
 ### Play and explore
 
+- [Trading, prices and restocking · 1.21.1](Trading-and-Traders-1.21.1)
+
 - [Find which mobs list a drop](https://herbertofury.github.io/Advent-of-Ascension/drop-finder.html)
 - [Plan a hunt and use its drops](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Finding-and-Using-Mob-Drops)
 - [Beginner walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Beginner-Walkthrough)
