@@ -54,3 +54,5 @@
 - [1.20.1 NPC atlas repair references](NPC-Texture-Atlas-Mismatch-1.20.1)
 
 - [1.16.5 Realmstone progression](Realmstone-Progression-Walkthrough-1.16.5)
+
+- [Modern skill training](Skill-Training-Walkthrough-1.21.1)
