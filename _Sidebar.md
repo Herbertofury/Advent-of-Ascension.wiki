@@ -6,6 +6,8 @@
 
 ### Find an item or creature
 
+- [Loot tables and global modifiers · 1.21.1](https://herbertofury.github.io/Advent-of-Ascension/loot-reference.html?v=1.21.1)
+
 - [Creature, biome and loot browser](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html)
 - [Search items and blocks](https://herbertofury.github.io/Advent-of-Ascension/inventory-explorer.html)
 - [Illustrated recipe search](https://herbertofury.github.io/Advent-of-Ascension/recipe-explorer.html)
@@ -23,6 +25,8 @@
 - [Modern boss dossiers](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Modern-Boss-Dossiers)
 
 ### Craft, trade and train
+
+- [Understand loot conditions and code-side drops](Loot-Tables-and-Global-Modifiers-1.21.1)
 
 - [Search versioned trade offers](https://herbertofury.github.io/Advent-of-Ascension/trade-explorer.html)
 - [Historical traders · 1.16.5](Trading-and-Traders-1.16.5)
