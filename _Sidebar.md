@@ -1,5 +1,7 @@
 ### Play and explore
 
+- [Find which mobs list a drop](https://herbertofury.github.io/Advent-of-Ascension/drop-finder.html)
+- [Plan a hunt and use its drops](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Finding-and-Using-Mob-Drops)
 - [Beginner walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Beginner-Walkthrough)
 - [Creature, biome and loot browser](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html)
 - [Illustrated recipe search](https://herbertofury.github.io/Advent-of-Ascension/recipe-explorer.html)
