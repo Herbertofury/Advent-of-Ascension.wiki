@@ -62,3 +62,5 @@
 - [Multi-state plants and portals](Multi-State-Block-References)
 
 - [1.20.1 sign forms](Signs-and-Hanging-Signs-1.20.1)
+
+- [Boss entry and token preparation](Boss-Entry-and-Token-Preparation-1.21.1)
