@@ -1,5 +1,6 @@
 ### Start here
 
+- [Visual tutorial library](https://herbertofury.github.io/Advent-of-Ascension/tutorials.html)
 - [Start here](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Home)
 - [Beginner walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Beginner-Walkthrough)
 - [Version atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Version-Matrix)
