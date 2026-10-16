@@ -48,3 +48,7 @@
 - [Premium weapon overhaul](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Overhaul)
 - [Gun mods and authoring references](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Reference-Library)
 - [Weapon upgrade checklist](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Upgrade-Backlog)
+
+### Release appearance audits
+- [1.20.1 complete inspected roster](Bestiary-Coverage-1.20.1)
+- [1.20.1 NPC atlas repair references](NPC-Texture-Atlas-Mismatch-1.20.1)
