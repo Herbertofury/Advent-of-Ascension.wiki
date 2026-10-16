@@ -27,6 +27,7 @@
 - [Search versioned trade offers](https://herbertofury.github.io/Advent-of-Ascension/trade-explorer.html)
 - [Historical traders · 1.16.5](Trading-and-Traders-1.16.5)
 - [Where to find traders · 1.16.5](Finding-Traders-1.16.5)
+- [Where to find traders · 1.21.1](Finding-Traders-1.21.1)
 
 - [Trading, prices and restocking · 1.21.1](Trading-and-Traders-1.21.1)
 - [Mining and ore generation · 1.21.1](Mining-and-Ore-Generation-1.21.1)
@@ -58,6 +59,8 @@
 </details>
 
 ### Restoration and testing
+
+- [Roaming trader coordinate audit](Roaming-Trader-Spawn-Geometry)
 
 - [Progress & evidence](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Progress)
 - [Runtime acceptance checklist](Runtime-Acceptance-Checklist)
