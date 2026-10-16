@@ -60,3 +60,5 @@
 - [Search items and blocks](https://herbertofury.github.io/Advent-of-Ascension/inventory-explorer.html)
 - [Inventory preview resolutions](Inventory-Preview-Resolution-Ledger)
 - [Multi-state plants and portals](Multi-State-Block-References)
+
+- [1.20.1 sign forms](Signs-and-Hanging-Signs-1.20.1)
