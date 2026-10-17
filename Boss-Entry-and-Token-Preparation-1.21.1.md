@@ -6,6 +6,8 @@
 
 [Boss attributes and mechanics](Modern-Boss-Dossiers) · [Smash tactics](Smash-Combat-Field-Guide) · [Versioned recipe explorer](https://herbertofury.github.io/Advent-of-Ascension/recipe-explorer.html?v=1.21.1)
 
+For group fights, read [boss reward distribution and multiplayer health scaling](Nowhere-Boss-Rewards-and-Multiplayer-Scaling-1.21.1) before entering. Make inventory room and check the server’s loot policy.
+
 ## The essential distinction: entry item versus arena summon
 
 The modern boss item does not simply create the boss beside you when you right-click it. For a ready token, the inspected common item flow takes a server player **into Nowhere** after its use action finishes. The actual encounter is requested at a **Boss Altar inside Nowhere**.
