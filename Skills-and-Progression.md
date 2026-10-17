@@ -15,6 +15,7 @@ These guides explain the selected historical release. Read each guide’s limits
 
 | Topic | Walkthrough covers |
 |---|---|
+| [Training availability](Historical-Skill-Training-and-Availability-1.12.2) | All 15 skill routes, inactive shrine and bounded Alchemy/Engineering audit |
 | [Minion abilities](Minion-Abilities-and-Choosing-Companions-1.12.2) | 22 companion comparisons, status effects, healing, utility interactions and movement limits |
 | [Creation](Creation-Minions-Slabs-and-Forge-1.12.2) | 22 minion slabs, exact crafting links, summon costs, sacrifice XP and owner/lifespan limits |
 | [Expedition](Expedition-Sprinting-Bonuses-and-Falls-1.12.2) | Sprint tick gates, selectable bonuses, fall multipliers and configuration interactions |
