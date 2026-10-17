@@ -15,6 +15,7 @@ These guides explain the selected historical release. Read each guide’s limits
 
 | Topic | Walkthrough covers |
 |---|---|
+| [Expedition](Expedition-Sprinting-Bonuses-and-Falls-1.12.2) | Sprint tick gates, selectable bonuses, fall multipliers and configuration interactions |
 | [Hunter](Hunter-Requirements-and-Training-1.12.2) | 71 illustrated defaults, level and XP sorting, attack permission and separate drop eligibility |
 | [Butchery and Innervation](Butchery-Innervation-and-Combat-Pickups-1.12.2) | Combat eligibility, temporary pickups, Rage, health and displayed-level XP |
 | [Runation](Runation-Rune-Shrines-and-Inputs-1.12.2) | Four-post layout, fourteen rune tiers, input preparation and practice warnings |
