@@ -15,6 +15,7 @@ These guides explain the selected historical release. Read each guide’s limits
 
 | Topic | Walkthrough covers |
 |---|---|
+| [Infusion crafting and enchanting](Infusion-Table-Crafting-and-Enchanting-1.12.2) | 386 recipes, separate base slot, 37 enchantment families and actual XP defaults |
 | [Extraction](Extraction-Device-and-Skill-Rewards-1.12.2) | Lava device, bowl recipes, success gate, 23 loot entries |
 | [Anima](Anima-Training-and-Fragments-1.12.2) | Plant eligibility, temporary stones, fragment growth and distinct XP formulas |
 | [Soul Tablets / Anima](Soul-Tablets-Effects-and-Ownership-1.12.2) | 17 tablet effects, recipes, Soul costs and ownership/reload limits |
