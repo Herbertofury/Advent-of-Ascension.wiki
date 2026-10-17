@@ -9,3 +9,11 @@ The first full native Anima run caught a real defect: an empty skill JSON disabl
 The playable profile remains **Advent of Ascension · Current Playtest**, with the same verified v85c JAR and vanilla hearts by default. Original 1.7.10 Anima semantics are the ported core here; later Anima variations, Soul Power/tablets/armour and the full historical/latest union remain explicit reconciliation work.
 
 [Exact candidate/compile/failure evidence hashes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/merge-progress-2026-10-17.json). No original AoA source/assets or modified JAR are uploaded by this progress update.
+
+## Shared XP and pickup corrections
+
+A subsequent native failure exposed the shared strict-greater XP threshold: XP exactly equal to the required total did not level up. The correction adds equality in the common skill owner, preserving curves, caps, abilities, modifiers and persistence. Anima pickup now runs after Minecraft completes its normal owner/delay/inventory checks, keeping normal stats and animation handling.
+
+The current complete candidate contains **862 source recipes**. All **16 changed Java owners** compile against the complete 123-entry accepted native classpath, yielding 26 diagnostic classes. Corrected native acceptance is running with requirements for 96 skill-threshold cases, 46 extraction empty/full-inventory interactions, Anima growth/pickup/sync, Pixon tribute and native arrow wrapping/save cases. These are not yet checked off as passed.
+
+One inherited trader fixture also hit its nine-coordinate search limit in a fresh random seed. Its search now uses additional real native biome samples while retaining every original placement/weighted-selection assertion and recording the measured seed. This is a fixture repair, not a removed gameplay requirement. The verified playable JAR remains unchanged.
