@@ -23,6 +23,8 @@ The canonical [original renderer source](https://github.com/Herbertofury/Advent-
 
 A synchronization tool and a hash check ensure the three embedded copies match the canonical source. This keeps a single maintenance point without adding a script fetch to the existing page load.
 
+[Synchronization helper](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/sync_viewer_renderer_core.py). In a checkout, run `python docs/sync_viewer_renderer_core.py`; for another folder, pass `--docs-root /path/to/docs`. The folder must contain the core and all three viewer HTML files. An isolated-folder test checks that repeated synchronization leaves the same bytes.
+
 [Core and consumer hash receipts](https://herbertofury.github.io/Advent-of-Ascension/viewer-renderer-core-evidence.json)
 
 ## Work avoided during drawing
