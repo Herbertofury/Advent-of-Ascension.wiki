@@ -40,6 +40,8 @@
 
 ### Craft, trade and train
 
+- [Runation shrines and input runes · 1.12.2](Runation-Rune-Shrines-and-Inputs-1.12.2)
+
 - [Infusion crafting and enchanting · 1.12.2](Infusion-Table-Crafting-and-Enchanting-1.12.2)
 
 - [Pixon harvesting and Infusion Stones · 1.12.2](Infusion-Pixon-Harvesting-and-Stones-1.12.2)
