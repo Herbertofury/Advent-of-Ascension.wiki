@@ -107,6 +107,6 @@ The block helper verifies required block-loot parameters; otherwise it returns a
 - Test modified large loot stacks and delivery for Gemcracker/Soulstone.
 - Profile repeated Occult activations, expiration and renderer compatibility; do not claim a measured performance improvement from this inspection.
 
-[Fourteen released class selections, four recipes and 414 bounded arithmetic/coordinate cases](https://herbertofury.github.io/Advent-of-Ascension/special-pickaxe-evidence-1.21.1.json) · [Image and recipe-pattern evidence](https://herbertofury.github.io/Advent-of-Ascension/special-pickaxe-art-evidence-1.21.1.json)
+[Fourteen AoA class selections, two bundled helper classes, four recipes and 574 bounded cases](https://herbertofury.github.io/Advent-of-Ascension/special-pickaxe-evidence-1.21.1.json) · [Image and recipe-pattern evidence](https://herbertofury.github.io/Advent-of-Ascension/special-pickaxe-art-evidence-1.21.1.json)
 
 Original AoA item art: Tslat and contributors. Source-model crops and explanatory recipe diagrams are not game screenshots. No Java/game code was executed, and runtime mining, economy, compatibility and performance certification remain separate.
