@@ -32,6 +32,7 @@
 - [Anima training and fragments · 1.12.2](Anima-Training-and-Fragments-1.12.2)
 - [Soul Tablet effects and ownership · 1.12.2](Soul-Tablets-Effects-and-Ownership-1.12.2)
 - [Foraging and Logging rewards · 1.12.2](Foraging-and-Logging-Rewards-1.12.2)
+- [Augury and Ascension Shrine limits · 1.12.2](Augury-and-Ascension-Shrine-1.12.2)
 - [Boss entry and token preparation](Boss-Entry-and-Token-Preparation-1.21.1)
 - [Bosses & combat](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Bosses-and-Combat)
 - [Modern boss dossiers](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Modern-Boss-Dossiers)
