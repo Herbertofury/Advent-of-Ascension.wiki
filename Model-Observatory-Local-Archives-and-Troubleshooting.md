@@ -52,7 +52,7 @@ For local files, check the release you actually selected. The pinned official-do
 
 The viewer now tracks model, texture and archive requests so a slow earlier read cannot replace a later selection. A superseded error also cannot clear the newer preview.
 
-A deterministic test reproduced the old model-selection problem: model A finished reading after model B and incorrectly replaced B’s displayed name. The corrected path keeps B selected. Separate checks cover texture switching, archive switching and stale failures.
+A deterministic test reproduced the old model-selection problem: model A finished reading after model B and incorrectly replaced B’s displayed name. The corrected path keeps B selected. Separate checks cover texture switching, archive switching, stale failures and overlapping PNG exports. Export filenames are captured with the requested preview; a late older export cannot replace the newer download link.
 
 When a new model or texture is loading, drawing and PNG capture wait for a ready model/texture pair. Selecting a local file cancels a pending official download; superseded download results cannot replace the selected local archive.
 
