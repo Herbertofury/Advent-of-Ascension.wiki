@@ -40,6 +40,8 @@
 
 ### Craft, trade and train
 
+- [Pixon harvesting and Infusion Stones · 1.12.2](Infusion-Pixon-Harvesting-and-Stones-1.12.2)
+
 - [Reward boxes and Skill Crystals · 1.12.2](Reward-Boxes-and-Skill-Crystals-1.12.2)
 - [Interactive Skill Crystal planner · 1.12.2](https://herbertofury.github.io/Advent-of-Ascension/skill-crystal-planner.html)
 
