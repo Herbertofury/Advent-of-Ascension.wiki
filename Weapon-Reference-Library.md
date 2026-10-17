@@ -6,6 +6,21 @@
 
 [Design contract](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Overhaul) · [Build checklist](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Upgrade-Backlog)
 
+## AoA originals to preserve during an overhaul
+
+Before redesigning a weapon, compare its original appearance and release-specific resource behavior. These illustrated **1.12.2 / AoA 3.3.6** tables now place a checked source-model portrait beside every listed weapon name:
+
+- [78 guns: constructor inputs and recoil](Gun-Constructor-Inputs-and-Recoil-1.12.2)
+- [17 shotguns: pellets, spread and special effects](Shotgun-Pellets-Spread-and-Special-Effects-1.12.2)
+- [27 snipers: stance, scopes and inputs](Sniper-Stance-Scopes-and-Inputs-1.12.2)
+- [50 cannons: ammunition and armor scaling](Cannon-Ammunition-and-Armor-Scaling-1.12.2)
+- [33 bows: draw timing and ammunition](Bow-Draw-Timing-and-Ammunition-1.12.2)
+- [9 archerguns: trajectories and effects](Archergun-Ammunition-and-Special-Effects-1.12.2)
+- [57 staves: rune costs and hand safety](Staff-Runes-Casting-and-Hand-Safety-1.12.2), with [29 custom casting requirements](Staff-Casting-Requirements-and-Troubleshooting-1.12.2)
+
+These 271 portraits preserve existing source-model atlas pixels. They are not new animated remodels, in-game screenshots or a complete census of all historical weapon families. Keep version differences explicit and retain optional reloading rather than imposing magazines on rune/resource weapons.
+
+
 ## Owner-selected quality anchors
 
 | Project | What the AoA team should study | Official reference |
