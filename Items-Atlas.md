@@ -54,3 +54,7 @@ Family filtering reuses the selected release's loaded data. It does not download
 
 
 Source identities and raw evidence are in [content-census.json](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/content-census.json). No source code, textures or complete upstream wiki articles are redistributed here.
+
+## Newly resolved historical declarations
+
+[Registered blocks and items · 1.12.2](Registered-Blocks-and-Items-1.12.2) adds 34 missing model-backed references and fixes six crystal block/item picture collisions, with exact IDs and illustrated comparisons.
