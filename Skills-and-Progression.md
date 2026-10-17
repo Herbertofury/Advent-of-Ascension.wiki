@@ -6,6 +6,33 @@
 
 *Upstream Advent GUI reference, hosted by the official community wiki. Tslat and wiki contributors credited. The image is illustrative of that source generation, not a current-build test.*
 
+<!-- checked-skill-guides-start -->
+## Choose a checked walkthrough
+
+### Historical 1.12.2 / AoA 3.3.6
+
+These guides explain the selected historical release. Read each guide’s limits before treating a retained definition as a working training action.
+
+| Topic | Walkthrough covers |
+|---|---|
+| [Extraction](Extraction-Device-and-Skill-Rewards-1.12.2) | Lava device, bowl recipes, success gate, 23 loot entries |
+| [Anima](Anima-Training-and-Fragments-1.12.2) | Plant eligibility, temporary stones, fragment growth and distinct XP formulas |
+| [Soul Tablets / Anima](Soul-Tablets-Effects-and-Ownership-1.12.2) | 17 tablet effects, recipes, Soul costs and ownership/reload limits |
+| [Foraging and Logging](Foraging-and-Logging-Rewards-1.12.2) | Break-action gates, 21 reward entries and the extra-log branch |
+| [Augury](Augury-and-Ascension-Shrine-1.12.2) | Inactive released shrine distinguished from retained definitions and older source |
+| [Hauling](Fishing-Hauling-and-Boxes-1.12.2) | Rod recipe, catches, box rewards and Forge fishing-hook context |
+| [Infusion](Infusion-Pixon-Harvesting-and-Stones-1.12.2) | Eight Pixons, bowl requirements, harvest XP and whole-stack stone conversion |
+| [Skill Crystals and boxes](Reward-Boxes-and-Skill-Crystals-1.12.2) | 77 reward entries, lowest eligible skill selection and interactive planner |
+
+[Plan a Skill Crystal target](https://herbertofury.github.io/Advent-of-Ascension/skill-crystal-planner.html) · [Filter the historical tutorial library](https://herbertofury.github.io/Advent-of-Ascension/tutorials.html?v=1.12.2)
+
+### Modern 1.21.1
+
+Start with [modern skill training](Skill-Training-Walkthrough-1.21.1), [ability unlocks](Modern-Skill-Unlocks), and [Skill Master / Archaic Token progression](Skill-Master-and-Archaic-Tokens-1.21.1). Historical and modern Infusion Table pages describe different release systems; choose the page matching the game version.
+
+Coverage remains open for historical skill systems without a checked training walkthrough. The source-family overview below is a declaration map, not a claim that every training action or cross-version restoration is finished.
+<!-- checked-skill-guides-end -->
+
 ## Source-observed skill families
 
 | Skill | 1.16.5 active declaration | Modern active declaration | Detailed acceptance focus |
