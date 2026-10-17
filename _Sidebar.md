@@ -27,6 +27,8 @@
 
 ### Craft, trade and train
 
+- [Skill Master and Archaic Tokens · 1.21.1](Skill-Master-and-Archaic-Tokens-1.21.1)
+
 - [Understand loot conditions and code-side drops](Loot-Tables-and-Global-Modifiers-1.21.1)
 
 - [Search versioned trade offers](https://herbertofury.github.io/Advent-of-Ascension/trade-explorer.html)
