@@ -58,3 +58,7 @@ Source identities and raw evidence are in [content-census.json](https://github.c
 ## Newly resolved historical declarations
 
 [Registered blocks and items · 1.12.2](Registered-Blocks-and-Items-1.12.2) adds 34 missing model-backed references and fixes six crystal block/item picture collisions, with exact IDs and illustrated comparisons.
+
+## Historical crop growth references
+
+[Planting and harvesting sixteen 1.12.2 crops](Crop-Growth-Planting-and-Harvesting-1.12.2) documents all 128 age-state models, seed/produce links and source-level harvest rules. These itemless world blocks have classified entries rather than ordinary collectible inventory item models.
