@@ -15,6 +15,13 @@
 - [Find which mobs list a drop](https://herbertofury.github.io/Advent-of-Ascension/drop-finder.html)
 - [Plan a hunt and use its drops](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Finding-and-Using-Mob-Drops)
 
+### Inspect models
+
+- [Interactive block models · 1.21.1](https://herbertofury.github.io/Advent-of-Ascension/block-models.html?v=1.21.1)
+- [Workstations and crafting links](Interactive-Workstation-Models-1.21.1)
+- [Worn armor gallery · 1.21.1](https://herbertofury.github.io/Advent-of-Ascension/armour-gallery.html?v=1.21.1)
+- [Model coverage and tint limitations](Block-Model-Coverage-1.21.1)
+
 ### Plan an expedition
 
 - [Historical altars and summon preparation](Historical-Altars-and-Summon-Preparation-1.12.2)
