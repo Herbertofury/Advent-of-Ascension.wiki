@@ -17,3 +17,9 @@ A subsequent native failure exposed the shared strict-greater XP threshold: XP e
 The current complete candidate contains **862 source recipes**. All **16 changed Java owners** compile against the complete 123-entry accepted native classpath, yielding 26 diagnostic classes. Corrected native acceptance is running with requirements for 96 skill-threshold cases, 46 extraction empty/full-inventory interactions, Anima growth/pickup/sync, Pixon tribute and native arrow wrapping/save cases. These are not yet checked off as passed.
 
 One inherited trader fixture also hit its nine-coordinate search limit in a fresh random seed. Its search now uses additional real native biome samples while retaining every original placement/weighted-selection assertion and recording the measured seed. This is a fixture repair, not a removed gameplay requirement. The verified playable JAR remains unchanged.
+
+## Native progress and fixture corrections
+
+All **96 exact-XP/save cases across 12 native skills** and **20 Anima progression/synchronisation cases** passed. The Anima run also exercised real crop growth, Forge cancellation/ALLOW and native pickup ownership/delay. This is partial native evidence: that whole run later failed when its arrow fixture tried to create an Item after Forge froze its registries, so it was not accepted or promoted.
+
+The offline fake player now uses AoA's actual login handler and a post-login age instead of sending Forge's online network synchronisation through a nonexistent Channel. The arrow fixture now uses the real registered Alacrity Bow and Mecha Crossbow. Every save/XP, wrapping, addon-NBT and gameplay assertion remains. The complete corrected suite is running; the playable v85c profile is unchanged.

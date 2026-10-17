@@ -23,8 +23,9 @@ These are scoped local proofs. The production observation includes 698 rendered 
 [Extraction/Anima implementation and the failed-case correction](Merge-Implementation-2026-10-17) · [Exact evidence hashes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/merge-progress-2026-10-17.json)
 
 - [x] Write the connected Anima/extraction native source candidate, retaining earlier source and choices.
-- [x] Compile all fifteen changed Java owners against the complete actual accepted target classpath.
+- [x] Compile all sixteen changed Java owners against the complete actual accepted target classpath.
 - [x] Retain the first failed native Anima case and correct its empty disable-marker configuration.
+- [x] Pass 96 native exact-XP/save cases across 12 skills and 20 Anima progression/sync cases, plus native growth and pickup checks; retain the later fixture failure and keep whole-run admission open.
 - [ ] Pass the corrected complete native server gameplay fixtures.
 - [ ] Pass the corrected complete native client and ordinary production playtest before promotion.
 - [ ] Complete later Anima variants and all Soul Power/tablet/armour consumers.
