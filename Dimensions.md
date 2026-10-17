@@ -54,7 +54,7 @@ All selected **direct** dimension-type, named noise-settings and biome reference
 | [Mysterium](#mysterium) | Code | Data | — | — |
 | [Nowhere](#nowhere) | — | Data | Data | Data |
 | [Precasia](#precasia) | Code | Data | Data | Data |
-| [Precasia backup resource](#precasia-backup) | — | — | Data | — |
+| [Precasia backup resource](#precasia-backup-resource) | — | — | Data | — |
 | [Runandor](#runandor) | Code | Data | — | — |
 | [Shyrelands](#shyrelands) | Code | Data | — | — |
 | [Vox Ponds](#vox-ponds) | Code | Data | — | — |
@@ -69,7 +69,6 @@ All selected **direct** dimension-type, named noise-settings and biome reference
 
 ## Realm dossiers
 
-<a name="abyss"></a>
 ### Abyss
 
 Comparison key: `aoa3:abyss`.
@@ -98,7 +97,6 @@ Comparison key: `aoa3:abyss`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Aabyss) (10 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Aabyss) (9 dimension-tagged entries).
 
-<a name="ancient-cavern"></a>
 ### Ancient Cavern
 
 Comparison key: `aoa3:ancient_cavern`.
@@ -109,7 +107,6 @@ This historical code-era realm is outside the inspected 1.16.5 dimension JSON li
 
 No dimension-matched bestiary link is generated from the current extracted roster. Structure, summoning and other dynamic routes remain separate.
 
-<a name="barathos"></a>
 ### Barathos
 
 Comparison key: `aoa3:barathos`.
@@ -146,7 +143,6 @@ Comparison key: `aoa3:barathos`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Abarathos) (13 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Abarathos) (12 dimension-tagged entries) · [1.21.1 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.21.1&dimension=aoa3%3Abarathos) (3 dimension-tagged entries).
 
-<a name="candyland"></a>
 ### Candyland
 
 Comparison key: `aoa3:candyland`.
@@ -167,7 +163,6 @@ Comparison key: `aoa3:candyland`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Acandyland) (8 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Acandyland) (8 dimension-tagged entries).
 
-<a name="celeve"></a>
 ### Celeve
 
 Comparison key: `aoa3:celeve`.
@@ -197,7 +192,6 @@ Comparison key: `aoa3:celeve`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Aceleve) (11 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Aceleve) (13 dimension-tagged entries).
 
-<a name="creeponia"></a>
 ### Creeponia
 
 Comparison key: `aoa3:creeponia`.
@@ -218,7 +212,6 @@ Comparison key: `aoa3:creeponia`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Acreeponia) (10 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Acreeponia) (13 dimension-tagged entries).
 
-<a name="crystevia"></a>
 ### Crystevia
 
 Comparison key: `aoa3:crystevia`.
@@ -247,7 +240,6 @@ Comparison key: `aoa3:crystevia`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Acrystevia) (8 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Acrystevia) (9 dimension-tagged entries).
 
-<a name="deeplands"></a>
 ### Deeplands
 
 Comparison key: `aoa3:deeplands`.
@@ -284,7 +276,6 @@ Comparison key: `aoa3:deeplands`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Adeeplands) (10 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Adeeplands) (10 dimension-tagged entries).
 
-<a name="dustopia"></a>
 ### Dustopia
 
 Comparison key: `aoa3:dustopia`.
@@ -313,7 +304,6 @@ Comparison key: `aoa3:dustopia`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Adustopia) (10 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Adustopia) (13 dimension-tagged entries).
 
-<a name="gardencia"></a>
 ### Gardencia
 
 Comparison key: `aoa3:gardencia`.
@@ -334,7 +324,6 @@ Comparison key: `aoa3:gardencia`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Agardencia) (8 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Agardencia) (9 dimension-tagged entries).
 
-<a name="greckon"></a>
 ### Greckon
 
 Comparison key: `aoa3:greckon`.
@@ -355,7 +344,6 @@ Comparison key: `aoa3:greckon`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Agreckon) (9 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Agreckon) (9 dimension-tagged entries).
 
-<a name="haven"></a>
 ### Haven
 
 Comparison key: `aoa3:haven`.
@@ -376,7 +364,6 @@ Comparison key: `aoa3:haven`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Ahaven) (10 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Ahaven) (8 dimension-tagged entries).
 
-<a name="immortallis"></a>
 ### Immortallis
 
 Comparison key: `aoa3:immortallis`.
@@ -387,7 +374,6 @@ This historical code-era realm is outside the inspected 1.16.5 dimension JSON li
 
 No dimension-matched bestiary link is generated from the current extracted roster. Structure, summoning and other dynamic routes remain separate.
 
-<a name="iromine"></a>
 ### Iromine
 
 Comparison key: `aoa3:iromine`.
@@ -408,7 +394,6 @@ Comparison key: `aoa3:iromine`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Airomine) (8 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Airomine) (8 dimension-tagged entries).
 
-<a name="lborean"></a>
 ### L’Borean
 
 Comparison key: `aoa3:lborean`.
@@ -445,7 +430,6 @@ Comparison key: `aoa3:lborean`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Alborean) (9 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Alborean) (7 dimension-tagged entries).
 
-<a name="lelyetia"></a>
 ### Lelyetia
 
 Comparison key: `aoa3:lelyetia`.
@@ -482,7 +466,6 @@ Comparison key: `aoa3:lelyetia`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Alelyetia) (9 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Alelyetia) (9 dimension-tagged entries).
 
-<a name="lunalus"></a>
 ### Lunalus
 
 Comparison key: `aoa3:lunalus`.
@@ -503,7 +486,6 @@ Comparison key: `aoa3:lunalus`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Alunalus) (5 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Alunalus) (6 dimension-tagged entries).
 
-<a name="mysterium"></a>
 ### Mysterium
 
 Comparison key: `aoa3:mysterium`.
@@ -524,7 +506,6 @@ Comparison key: `aoa3:mysterium`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Amysterium) (8 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Amysterium) (8 dimension-tagged entries).
 
-<a name="nowhere"></a>
 ### Nowhere
 
 Comparison key: `aoa3:nowhere`.
@@ -559,7 +540,6 @@ Comparison key: `aoa3:nowhere`.
 
 **Inspect the matching roster:** [1.21.1 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.21.1&dimension=aoa3%3Anowhere) (0 dimension-tagged entries; 10 arena routes).
 
-<a name="precasia"></a>
 ### Precasia
 
 Comparison key: `aoa3:precasia`.
@@ -596,7 +576,6 @@ Comparison key: `aoa3:precasia`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Aprecasia) (8 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Aprecasia) (9 dimension-tagged entries) · [1.20.1 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.20.1&dimension=aoa3%3Aprecasia) (11 dimension-tagged entries) · [1.21.1 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.21.1&dimension=aoa3%3Aprecasia) (13 dimension-tagged entries).
 
-<a name="precasia-backup"></a>
 ### Precasia backup resource
 
 Comparison key: `aoa3:precasia_backup`.
@@ -613,7 +592,6 @@ This backup-named resource is present only in the selected 1.20.1 data. It refer
 
 **Inspect the matching roster:** [1.20.1 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.20.1&dimension=aoa3%3Aprecasia_backup) (11 dimension-tagged entries).
 
-<a name="runandor"></a>
 ### Runandor
 
 Comparison key: `aoa3:runandor`.
@@ -634,7 +612,6 @@ Comparison key: `aoa3:runandor`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Arunandor) (9 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Arunandor) (7 dimension-tagged entries).
 
-<a name="shyrelands"></a>
 ### Shyrelands
 
 Comparison key: `aoa3:shyrelands`.
@@ -655,7 +632,6 @@ Comparison key: `aoa3:shyrelands`.
 
 **Inspect the matching roster:** [1.12.2 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.12.2&dimension=aoa3%3Ashyrelands) (11 dimension-tagged entries) · [1.16.5 bestiary](https://herbertofury.github.io/Advent-of-Ascension/bestiary-explorer.html?v=1.16.5&dimension=aoa3%3Ashyrelands) (13 dimension-tagged entries).
 
-<a name="vox-ponds"></a>
 ### Vox Ponds
 
 Comparison key: `aoa3:vox_ponds`.
