@@ -17,6 +17,8 @@
 
 ### Plan an expedition
 
+- [Historical altars and summon preparation](Historical-Altars-and-Summon-Preparation-1.12.2)
+
 - [Worlds & travel](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Dimensions)
 - [First portal walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/First-Portal-Walkthrough)
 - [Precasia archaeology route](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Precasia-Realmstone-Walkthrough)
