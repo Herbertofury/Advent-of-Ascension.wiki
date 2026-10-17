@@ -21,6 +21,7 @@
 - [First portal walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/First-Portal-Walkthrough)
 - [Precasia archaeology route](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Precasia-Realmstone-Walkthrough)
 - [1.16.5 Realmstone progression](Realmstone-Progression-Walkthrough-1.16.5)
+- [Ancient Cavern and deity shrines · 1.12.2](Ancient-Cavern-and-Deity-Shrines-1.12.2)
 - [Boss entry and token preparation](Boss-Entry-and-Token-Preparation-1.21.1)
 - [Bosses & combat](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Bosses-and-Combat)
 - [Modern boss dossiers](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Modern-Boss-Dossiers)
