@@ -46,7 +46,7 @@ These steps link to the **1.21.1 / AoA 3.7.16.1** walkthrough. Use version-speci
 
 [![Interactive block-model reference examples](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/previews/block-model-explorer-overview-1.21.1.webp)](https://herbertofury.github.io/Advent-of-Ascension/block-models.html?v=1.21.1)
 
-| Creature models | Items, blocks and growth |
+| 3D and creature references | Items, blocks and growth |
 |---|---|
 | [Live 3D Model Observatory](https://herbertofury.github.io/Advent-of-Ascension/) | [Named visual atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Visual-Atlas) |
 | [Rotate 1,026 modern block item models](https://herbertofury.github.io/Advent-of-Ascension/block-models.html?v=1.21.1) | [Seven workstation models and crafting links](Interactive-Workstation-Models-1.21.1) |
