@@ -40,6 +40,8 @@
 
 ### Craft, trade and train
 
+- [Butchery, Innervation and combat pickups · 1.12.2](Butchery-Innervation-and-Combat-Pickups-1.12.2)
+
 - [Runation shrines and input runes · 1.12.2](Runation-Rune-Shrines-and-Inputs-1.12.2)
 
 - [Infusion crafting and enchanting · 1.12.2](Infusion-Table-Crafting-and-Enchanting-1.12.2)
