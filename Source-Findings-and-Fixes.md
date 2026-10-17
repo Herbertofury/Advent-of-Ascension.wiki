@@ -244,3 +244,14 @@ Minecraft 1.12.2 / AoA 3.3.6: sword material damage bonuses are not final attack
 
 [Greatblade input branches](Greatblade-Inputs-and-Damage-Branches-1.12.2) · [Sword material inputs](Sword-Materials-and-Attack-Inputs-1.12.2) · [Maul inputs](Maul-Inputs-Reach-and-Knockback-1.12.2). These are source-level review targets, not a runtime defect certification.
 
+
+## Historical L’Borean structure-setting mismatch
+
+Minecraft 1.12.2 / AoA 3.3.6 released ChunkGenLBorean.func_185931_b tests drownedLottoStandSpawnChance > 0, then passes aquaticCastleSpawnChance to Random.nextInt for that branch. Defaults are 550 and 1700 respectively. A non-positive castle setting with a positive stand setting can reach a non-positive random bound after the castle guard fails. This is a static exception path, not a reproduced game crash or a statement about the current Enderloom build.
+
+- [ ] Use the stand setting as its own positively checked random bound.
+- [ ] Test independent castle/stand flags at negative, zero, one and ordinary positive values, preserving the terrain and else-if conditions.
+- [ ] Preserve the five Declogging Table mappings, server-side hand selection, fresh-output policy and give-or-drop-before-shrink sequence deliberately.
+- [ ] Resolve survival acquisition of the waterlogged inputs before claiming a complete restoration progression loop.
+
+[Illustrated Declogging Table and configuration guide](Declogging-Waterlogged-Weapons-1.12.2) · [Released method evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/declogging-evidence-1.12.2.json). No game files or runtime configuration were changed by this documentation work.
