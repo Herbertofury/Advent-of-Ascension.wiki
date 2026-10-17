@@ -27,6 +27,8 @@
 
 ### Craft, trade and train
 
+- [Petal Crafting and Hydrangic armor](Petal-Crafting-and-Hydrangic-Armor)
+
 - [Skill Master and Archaic Tokens · 1.21.1](Skill-Master-and-Archaic-Tokens-1.21.1)
 
 - [Understand loot conditions and code-side drops](Loot-Tables-and-Global-Modifiers-1.21.1)
