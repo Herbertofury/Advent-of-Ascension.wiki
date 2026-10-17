@@ -17,6 +17,8 @@
 
 ### Inspect models
 
+- [Interactive plant states · 1.21.1](https://herbertofury.github.io/Advent-of-Ascension/crop-states.html?v=1.21.1)
+
 - [Interactive block models · 1.21.1](https://herbertofury.github.io/Advent-of-Ascension/block-models.html?v=1.21.1)
 - [Workstations and crafting links](Interactive-Workstation-Models-1.21.1)
 - [Worn armor gallery · 1.21.1](https://herbertofury.github.io/Advent-of-Ascension/armour-gallery.html?v=1.21.1)
