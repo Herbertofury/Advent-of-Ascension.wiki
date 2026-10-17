@@ -15,6 +15,7 @@ These guides explain the selected historical release. Read each guide’s limits
 
 | Topic | Walkthrough covers |
 |---|---|
+| [Creation](Creation-Minions-Slabs-and-Forge-1.12.2) | 22 minion slabs, exact crafting links, summon costs, sacrifice XP and owner/lifespan limits |
 | [Expedition](Expedition-Sprinting-Bonuses-and-Falls-1.12.2) | Sprint tick gates, selectable bonuses, fall multipliers and configuration interactions |
 | [Hunter](Hunter-Requirements-and-Training-1.12.2) | 71 illustrated defaults, level and XP sorting, attack permission and separate drop eligibility |
 | [Butchery and Innervation](Butchery-Innervation-and-Combat-Pickups-1.12.2) | Combat eligibility, temporary pickups, Rage, health and displayed-level XP |
