@@ -87,6 +87,7 @@ These are optional presentation choices. They are not measured performance optim
 
 ## Related guidance and evidence
 
+- [Performance switches and progression safety](Performance-Switches-and-Progression-Safety-1.21.1)
 - [Historical controls and config migration](Historical-Controls-and-Client-Configuration)
 - [Books, Lore and optional Patchouli troubleshooting](Books-Lore-and-Blank-Realmstone-Recovery-1.21.1)
 - [Modern skill training](Skill-Training-Walkthrough-1.21.1)
