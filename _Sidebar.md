@@ -27,6 +27,7 @@
 
 ### Craft, trade and train
 
+- [Armor acquisition routes and gaps](Armor-Acquisition-Ledger-1.21.1)
 - [Petal Crafting and Hydrangic armor](Petal-Crafting-and-Hydrangic-Armor)
 
 - [Skill Master and Archaic Tokens · 1.21.1](Skill-Master-and-Archaic-Tokens-1.21.1)
