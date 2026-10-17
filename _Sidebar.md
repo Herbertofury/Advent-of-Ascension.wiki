@@ -40,6 +40,9 @@
 
 ### Craft, trade and train
 
+- [Reward boxes and Skill Crystals · 1.12.2](Reward-Boxes-and-Skill-Crystals-1.12.2)
+- [Interactive Skill Crystal planner · 1.12.2](https://herbertofury.github.io/Advent-of-Ascension/skill-crystal-planner.html)
+
 - [Crystal Extension by release](Crystal-Extension-and-Giant-Crystals)
 
 - [Armor acquisition routes and gaps](Armor-Acquisition-Ledger-1.21.1)
