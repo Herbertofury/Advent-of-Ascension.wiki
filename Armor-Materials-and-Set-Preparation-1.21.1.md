@@ -1,5 +1,7 @@
 # Armor materials and set preparation
 
+[Make frames before Infusion: Frame Bench workflow and eight armor-set shopping lists](Frame-Bench-and-Armor-Infusion-1.21.1)
+
 [Items atlas](Items-Atlas) · [Beginner walkthrough](Beginner-Walkthrough) · [Repairing equipment](Mending-Table-and-Repair-Materials-1.21.1)
 
 [Special armor and Skill Helmets: 18 additional model studies](Special-Armor-and-Skill-Helmets-1.21.1)
