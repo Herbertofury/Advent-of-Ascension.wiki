@@ -30,6 +30,8 @@
 
 ### Craft, trade and train
 
+- [Crystal Extension by release](Crystal-Extension-and-Giant-Crystals)
+
 - [Armor acquisition routes and gaps](Armor-Acquisition-Ledger-1.21.1)
 - [Armor acquisition across versions](Armor-Acquisition-Across-Versions)
 - [Petal Crafting and Hydrangic armor](Petal-Crafting-and-Hydrangic-Armor)
