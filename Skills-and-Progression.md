@@ -15,6 +15,7 @@ These guides explain the selected historical release. Read each guide’s limits
 
 | Topic | Walkthrough covers |
 |---|---|
+| [Hunter](Hunter-Requirements-and-Training-1.12.2) | 71 illustrated defaults, level and XP sorting, attack permission and separate drop eligibility |
 | [Butchery and Innervation](Butchery-Innervation-and-Combat-Pickups-1.12.2) | Combat eligibility, temporary pickups, Rage, health and displayed-level XP |
 | [Runation](Runation-Rune-Shrines-and-Inputs-1.12.2) | Four-post layout, fourteen rune tiers, input preparation and practice warnings |
 | [Infusion crafting and enchanting](Infusion-Table-Crafting-and-Enchanting-1.12.2) | 386 recipes, separate base slot, 37 enchantment families and actual XP defaults |
