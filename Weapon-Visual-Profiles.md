@@ -27,3 +27,10 @@ Aim for the concept's richest geometry, surface detail, materials, lighting and 
 The owner rejected the first Apoco Assault Rifle concept direction as unrecognizable and uninspiring. Its concept-v1 and model-v1/v2 are retained as rejected history, not the canonical target. Rebuild the concept from the original identity first; do not keep refining the rejected generic long-rifle design and call it faithful.
 
 The two new owner-supplied images are quality references for Discharge and Iominator. They are not Apoco's original appearance. Apoco's exact released sprite and source baseline must be compared independently.
+
+
+## Evidence gate for both treatments
+
+The [v2 completeness toolkit](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/aoa-weapon-completeness-standard-v2.zip) requires separate concept, implementation, QA and visual-review records for both treatments. Profile QA needs a native test log and game capture tagged for that exact treatment. Copying evidence from the other profile cannot pass this check. Fifteen synthetic regression cases pass; no weapon gains artistic or native acceptance from these bookkeeping tests.
+
+The in-game switch and finished profile assets remain implementation work.
