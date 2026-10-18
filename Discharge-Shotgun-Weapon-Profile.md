@@ -122,3 +122,12 @@ Original AoA assets and identity: Tslat and contributors. Concept work: original
 [Direct trial report](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Concept-to-Mesh-Discharge-Study.md) · [Reproducible reference-volume study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-concept-mesh-study.zip)
 
 TRELLIS.2 produced preview images but its GLB export failed. The older community demo also returned empty error outputs. A separate local silhouette reconstruction improved the reference-volume silhouette, but front/oblique texture tearing, missing concavities and absent component rigging keep it rejected as a finished asset. It is not the original generated mesh. The authored v7 source and canonical concept are preserved separately. No native or artistic acceptance is claimed.
+
+
+## Owner-isolated texture correction
+
+The v12 rebake fixes a modular-texture hazard: all-source projection can permanently paint a neighboring removable part onto the wrong surface. The corrected selector isolates each source owner and excludes hidden selected geometry. An actual red-owner/blue-neighbor fixture catches the old error.
+
+The Discharge reconstruction covers 143 parts and 100,160 UV loops, with zero position/UV error and maximum corner-normal vector error 0.00033557. Previous assembled v11 checks remain valid only for their stated scope; they do not prove isolated color ownership. Native material binding, mip safety, animation and final texture art remain unaccepted.
+
+[Explanation and evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Texture-Owner-Isolation.md) · [Corrected source/maps and regression bundle](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-texture-owner-isolation-study.zip)
