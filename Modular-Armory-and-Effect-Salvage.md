@@ -10,6 +10,10 @@ Find a weapon you love. Keep its identity, rebuild its handling and appearance, 
 
 This must be an extensive, enjoyable system: barrels, scopes, suppressors, handling, stocks, grips, resource systems, special effects and cosmetic customization. AoA's strange weapons and dimensions should make it more imaginative than a conventional attachment menu.
 
+## Concept-first attachment playground
+
+[Explore the 24 initial attachment concepts](Attachment-Concept-Gallery): Soul Storm modules, Baronator upgrades and cross-weapon effect/cosmetic collectibles, including imagined assembled loadouts. These establish art targets, not working modules or qualified fits.
+
 ## First visual assembly study
 
 [Open the interactive part-fitting lab](https://herbertofury.github.io/Advent-of-Ascension/baronator-attachment-lab.html) · [Editable original source](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/baronator-attachment-study.zip) · [Scoped clearance receipt](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/baronator-attachment-clearance-qa.json)
