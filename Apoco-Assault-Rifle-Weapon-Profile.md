@@ -62,3 +62,10 @@ Full orthographic/model sheets; projectile/impact and finisher storyboards; ever
 [Exact evidence and first-pass feature status](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/apoco-assault-rifle-study-v1.zip)
 
 Original AoA identity/assets: Tslat and contributors. Concept candidate: generated project artwork, not a native game screenshot. No final visual or gameplay acceptance.
+
+
+## Exterior modeling reference
+
+![Side, top and front concept study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/apoco-exterior-study-v4.png)
+
+This generated sheet guides hand-authored geometry, but its views retain perspective and detail differences. It is not a validated orthographic blueprint or native model. Compare against the retained hero concept and exact original sprite. [Review and limitations](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Apoco-Exterior-Study-v4.md).
