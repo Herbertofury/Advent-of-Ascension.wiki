@@ -33,3 +33,8 @@ The replacement concept must undergo this lore review before model acceptance. I
 ## Research index for the whole first-target armory
 
 [Version-pinned acquisition and upgrade data index](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Origin-Data-Index.md) covers all 228 registered first-target IDs. It identifies recipe and loot references to guide further research; it does not claim complete lore, maker intent or live availability. Every weapon still requires an individual evidence review.
+
+
+## Artwork also needs a version pin
+
+[Released weapon art comparison](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Art-Version-Provenance.md) checks the 228 first-target IDs against the current production 1.21.1 archive. Thirty-five direct texture sets differ in decoded pixels, including Baronator and Iominator. Soul Storm retains its sprite but changes its model parent. Preserve the selected version and owner-approved concept; neither a newer image nor a matching ID automatically proves a better or behaviorally equivalent replacement.
