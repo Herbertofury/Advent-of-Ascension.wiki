@@ -150,4 +150,3 @@
 - [Sources & credits](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits)
 - [Repository](https://github.com/Herbertofury/Advent-of-Ascension)
 - [Official AoA](https://github.com/Tslat/Advent-Of-Ascension)
-
