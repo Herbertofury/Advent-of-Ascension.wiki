@@ -109,3 +109,14 @@ The complete AoA union, multiplayer, migration, optional full-pack compatibility
 - [ ] Prove actual player trade screens, natural progression, remaining legacy master behavior, arbitrary user-world migration and multiplayer.
 
 The complete historical/latest union and sustained performance gates remain open.
+
+## Whole historical block batch · October 18
+
+[Exact accepted scope and limitations](Whole-Historical-Block-Batch-2026-10-18).
+
+- [x] Restore the complete remaining unique mature-baseline block batch and preserve the modern cap owner without a duplicate.
+- [x] Pass complete native state/model, inherited-family, ordinary production, required Vulkan and in-place promotion checks.
+- [x] Resolve every mature-baseline block/item/entity registered identity with actual current keys or native alias/variant save cases.
+- [ ] Finish every historical generation, latest modernization, natural progression, arbitrary save migration, multiplayer and sustained-performance acceptance.
+
+These marks do not certify complete gameplay equivalence or the full historical/latest union.
