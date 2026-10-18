@@ -10,6 +10,10 @@
 
 [Central compatibility targets](Compatibility-Targets) · [Dimension mods and Extra Realmstones](Extra-Realmstones-and-Dimension-Compatibility)
 
+## Soul Storm: original spirit-channel study
+
+[Preview, source and scoped evidence](Soul-Storm-Authoring-Study): 77 cuboids, 19 bones, seven motion records, sampled moving-part and right-arm-proxy checks, plus pose-continuous bounded cosmetic response. Native Spirit behavior, complete hand rig, audio/VFX and runtime acceptance remain open.
+
 ## Foundation
 - [ ] Enumerate every accepted weapon by registry ID and source version; distinguish alternate variants from unique weapons.
 - [ ] Record native ammo, projectile, skill, enchantment and special-effect contracts.
