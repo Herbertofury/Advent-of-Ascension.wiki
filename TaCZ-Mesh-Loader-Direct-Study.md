@@ -113,3 +113,17 @@ The clips sample the original Blender curves at quarter-frame intervals. Per-cli
 Only an authenticated successful primary-shot sequence supplied by the future adapter may select a cosmetic clip. This helper never changes damage, ammo, Spirit or cadence. Explicit active-session registration avoids silently evicting still-needed duplicate history; capacity overflow is an error. Closed sessions reject delayed events, and each new session requires a fresh epoch-bearing key. Count changes retain the sequence high-water mark. Calls must remain on one presentation-update owner thread.
 
 The helper itself provides no network authority or native integration. Tests do not certify Minecraft events, multiplayer, save migration, frame time or complete weapon behavior.
+
+
+## v15 full-detail/LOD export and float32 equivalence
+
+The retained v15 sculpt has separate full-detail and world-LOD transport exports. Both are accepted by the actual released TML mesh baker in the isolated Java17/21 harness. Full transport: 44,264 triangles, 177,056 baked vertices, 13 mesh bones. World LOD: 20,584 triangles, 82,336 vertices, 13 bones. The eight-float vertex-array payload drops from 5,665,792 to 2,634,752 bytes; this excludes JSON, object headers, GPU allocation and caches. It is not an FPS result.
+
+A targeted JSON compactor rewrites only poly_mesh position, normal and UV values using nine significant decimal digits of their float32 value. It preserves unrelated double-valued metadata and signed zero. The LOD JSON shrinks from 2,258,953 to 1,726,063 bytes (23.59%). The actual released baker produces bit-identical results for all 658,688 baked float values across thirteen meshes on Java17 and Java21. A separate 99,631-value finite edge/random fixture and metadata/nonfinite cases also pass.
+
+These are transport and encoding results for v15, not the later v16/v17 authoring geometry or native visual acceptance. The packed palette is still a transport study rather than final weapon texture art.
+
+- [v15 full/LOD exports and source evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-v15-transport.zip)
+- [Scoped checks](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-transport-checks.json)
+- [Configurable actual-released-baker harness v3](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tml-released-baker-v3.zip)
+- [Float32 compactor and regression tests](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tml-float32-export-v1.zip)
