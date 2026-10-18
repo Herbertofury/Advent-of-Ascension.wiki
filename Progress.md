@@ -305,3 +305,8 @@ The [armor effects guide](Armor-Set-Effects-and-Activation-1.21.1) now reviews *
 Five exact gallery cards carry relevant source-review notices. Ghastly scan frequency and Biogenic’s negative air write are bounded acceptance targets, not reproduced failures or measured performance regressions. All **84 local documentation checks pass**; the tutorial library remains at **57 illustrated routes**. No game execution or private-current-candidate certification is inferred.
 
 </details>
+
+
+## Whole-mod Foraging native server · October 18
+
+The full 882-recipe candidate passes native server admission and preserves every previous archive member. Complete original loot/armor/XP fixtures and actual survival mining dispatch pass; client and production checks are running. Current Playtest remains on its previously accepted artifact. [Exact scope and remaining work](Foraging-2026-10-18).

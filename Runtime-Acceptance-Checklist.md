@@ -74,3 +74,16 @@ content, raster parity, multiplayer, the whole merge and 2,000 FPS remain open.
 ## Current Pixon spawning continuation
 
 [Whole-policy/native/production acceptance and remaining gates](Pixon-Spawning-2026-10-17). Current Playtest is updated in place; all existing world/config files and launch choices remain. This does not close the complete AoA merge.
+
+
+## Whole-mod Foraging continuation · October 18
+
+[Implementation, exact evidence and limits](Foraging-2026-10-18).
+
+- [x] Compile and admit the full 882-recipe candidate in the native server, retaining all 24,245 preceding JAR members.
+- [x] Verify all original Foraging loot/armor/XP boundaries and actual Forge survival mining dispatch without losing normal loot.
+- [ ] Pass the new exact candidate's complete native client, all stone bindings, original media, armor models and HUD options.
+- [ ] Pass ordinary signed-in production and fresh native Hari checks before changing Current Playtest.
+- [ ] Reconcile later historical Foraging balance and complete natural armor/master-trader acquisition.
+
+The complete AoA union, multiplayer, migration, optional full-pack compatibility and sustained performance gates remain open.
