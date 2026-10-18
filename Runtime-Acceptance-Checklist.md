@@ -56,3 +56,16 @@ Keep this page and the full wiki task intake current when a feature changes. Lin
 ## Renderer continuation · October 17
 
 The current playable is now the full v87 overlay repair, with all prior content and vanilla hearts retained. [Exact bounded renderer checklist](Renderer-Compatibility-2026-10-17) distinguishes the 24 OpenGL/24 actual Hari GUI cases and clean standalone production checks from the remaining clean Hari production-seed/full-content/performance gates. The full merge and 2,000 FPS are still open.
+
+### Clean Hari production continuation
+
+The subsequent clean production test passes with the exact current AoA JAR and
+Hari62, native Vulkan required and the documented per-profile LWJGL stack. A
+normal two-mod dedicated server starts, saves and restarts. The signed-in client
+renders and moves through a clean production world and passes all 24 actual
+native GUI overlay cases. Independent verification binds the complete current
+artifact, captures and 67 complete source/staged/imported world files. The
+earlier development-seed qualification does not apply to this clean run; the old
+failure and original worlds are retained. Save migration, representative full
+content, raster parity, multiplayer, the whole merge and 2,000 FPS remain open.
+[Receipt hashes and limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/renderer-compatibility-2026-10-17.json).
