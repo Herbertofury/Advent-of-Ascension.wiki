@@ -104,3 +104,12 @@ The clips sample the original Blender curves at quarter-frame intervals. Per-cli
 **Integration gate:** choose one emitter only after an authoritative successful shot, deduplicate repeated events, and retain authoritative resource cost/cadence. Do not trigger all four clips from a single shot or advance on blocked input. Native animation playback, hands, cancellation, shot networking and in-game QA remain open.
 
 [Recoil clips, source sampler and scoped evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-recoil-transport-v1.zip) · [Offline motion reconstruction script](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/render-soul-storm-recoil-roundtrip.py)
+
+
+### Confirmed-shot emitter selection reference
+
+[Original Java helper and tests](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/confirmed-emitter-sequence-v1.zip) generalize the existing Baronator sequence concept for configurable emitter counts. Java 17/21 pass 60,000 sequential selections across 1/2/4/5/6/64 emitters, plus duplicate, stale, rejected, bonus, skipped-event, count-change, capacity and lifecycle cases.
+
+Only an authenticated successful primary-shot sequence supplied by the future adapter may select a cosmetic clip. This helper never changes damage, ammo, Spirit or cadence. Explicit active-session registration avoids silently evicting still-needed duplicate history; capacity overflow is an error. Closed sessions reject delayed events, and each new session requires a fresh epoch-bearing key. Count changes retain the sequence high-water mark. Calls must remain on one presentation-update owner thread.
+
+The helper itself provides no network authority or native integration. Tests do not certify Minecraft events, multiplayer, save migration, frame time or complete weapon behavior.
