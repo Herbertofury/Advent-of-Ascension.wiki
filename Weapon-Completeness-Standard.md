@@ -144,3 +144,10 @@ All 31 rows remain visible in each manifest. Evidence points to exact files by S
 - Keep source revisions and evidence hashes aligned. A corrected authoring scene does not repair an older exported fixture automatically.
 
 These checks supplement concept fidelity, real hand fit, native gameplay and performance testing. They do not replace them.
+
+
+## Released firing-source coverage
+
+[Projectile/firing declaration study](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Projectile-Provenance.md) indexes the pinned classes for all 228 first-target registrations, including inherited overloads. This is source navigation, not 228 completed upgrades. A firing method name or projectile class name cannot establish all behavior; actual dispatch, impact/resource logic and native tests remain required.
+
+[Apoco Assault Rifle](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Apoco-Assault-Rifle-Weapon-Profile) now has an exact-release baseline and first concept candidate, with its full feature review still open.
