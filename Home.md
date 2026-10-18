@@ -129,3 +129,6 @@ Documentation snapshot: **2026-10-17**. Static reference work is not a new runti
 - [Latest upstream and canonical merge decisions](Upstream-Reconciliation)
 
 - [Trading, prices and restocking · 1.21.1](Trading-and-Traders-1.21.1)
+
+
+[Augury and all original tablet component progress](Augury-and-Tablets-2026-10-17). Native server acceptance passes; the full client and acquisition gates remain open. The current playable release is unchanged.
