@@ -82,3 +82,12 @@ A 2048×2048 atlas preserves the original reservoir texture and all 15 flame cel
 [Static geometry, atlas, exporter and receipts](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-tml-transport-v1.zip) · [World-space geometry correction](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Soul-Storm-Sculpt-Study#v2-corrected-world-space-bevel-degeneracy)
 
 **This is not an installable gunpack.** Winding/full normal correctness, native shading/transparency, hands/aim anchors, recoil and flame animation, gameplay/resource integration, mixins, shaders/Vulkan and frame-time acceptance remain unverified. Passing the data-baker is an integration checkpoint, not a rendered-game or FPS claim.
+
+
+### Released fallback emission and roundtrip preview
+
+[Expanded v2 harness](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tml-released-baker-v2.zip) also invokes the exact released `compileConsumer` method into a recording sink. Java 17/21 checks verify transformed positions, UVs, tint, light and overlay forwarding. It confirms that this fallback emits **negated stored baked normals**; the inspected VBO upload bytecode uses the stored normals directly. This is a native lighting/path-parity test target, not a proven visible bug. No GPU upload or draw was executed. All 20,288 exported faces have baked normal lengths at least 0.9999999 in this fixture; that still does not certify outward orientation or authored smooth shading.
+
+![Offline Blender reconstruction from actual exported JSON and atlas, not native Minecraft](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-transport-roundtrip.png)
+
+This **offline Blender roundtrip** rebuilds meshes from the exported JSON and samples the packed atlas. It preserves recognizable component placement and textured core/flame, while clearly showing the flatter generic materials and faceting. It is not a native TML screenshot or visual acceptance. The import reverses the authoring coordinate transform; it does not emulate the complete Minecraft model stack. [Reproduction script](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/render-soul-storm-transport-roundtrip.py).
