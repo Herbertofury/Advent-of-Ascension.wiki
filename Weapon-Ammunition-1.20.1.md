@@ -68,3 +68,8 @@ The browser now uses page-sized thumbnail atlases at the same 96×96 display siz
 [Thumbnail provenance and size receipt](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/weapon-ammo-thumbnail-proof.json) · [Updated audit, atlas builder and browser tests](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-ammo-audit-tool-v2.zip)
 
 [Version 3 browser/audit tools](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-ammo-audit-tool-v3.zip) include the special-case card notices.
+
+
+## Spirit-powered weapons
+
+[All 56 blaster stored baselines and resource exceptions](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Blaster-Spirit-Baselines-1.20.1) complement this conventional-ammo inventory. Includes charge-time exceptions and the separate start-use/impact-time Spirit handling of Light Spark and Soul Spark.
