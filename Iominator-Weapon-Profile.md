@@ -1,5 +1,14 @@
 # Iominator — original weapon and premium concept
 
+## Owner visual target and alternate-design boundary
+
+![Owner-selected canonical Iominator concept](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/iominator-owner-target-v1.png)
+
+The owner explicitly rejected the current modeled circular-loop version as a faithful realization of this canonical concept. Its silhouette, rear structure, proportions and materials must not pass the canonical visual-fidelity gate merely because geometry/parser tests pass. Build the main version against this supplied target.
+
+The owner **does like the looping rear-feed design as a separate craftable alternate**. Preserve it, improve its quality and document its distinct feed/build identity. Alternate approval is not canonical approval or native-game acceptance. Both versions need the [complete weapon feature package and independent visual QA](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Completeness-Standard).
+
+
 **Baseline: Minecraft 1.20.1 / AoA 3.7.1. Concept exploration and released-file research; not a completed native TaCZ weapon.**
 
 ## What it is and does
