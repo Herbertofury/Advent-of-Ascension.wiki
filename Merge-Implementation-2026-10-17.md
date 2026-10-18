@@ -1,33 +1,31 @@
 # Extraction and Anima merge implementation · 2026-10-17
 
-The private whole-mod candidate now contains the connected historical Anima growth/harvest/pickup progression, the complete classic extraction-device loop, its canonical ammunition dependency and current upstream extraction block additions. Existing source, art, health-display choices and the verified playable profile are retained. This is implementation progress, not a complete AoA or gameplay-parity certification.
+**Advent of Ascension · Current Playtest** now uses the accepted Extraction/Anima candidate in the owner's installed Enderloom. Native client/server, independent readback and ordinary signed-in production testing passed. The preceding verified profile and worlds are preserved. Vanilla hearts remain the default, with all optional health modes retained. This is a playable restoration update; the full historical/latest merge remains unfinished.
 
-Sixteen changed complete Java owners compile against all 123 actual accepted target-classpath entries, producing 26 diagnostic classes. The full candidate retains 862 source recipes. Diagnostic compilation disables annotation processing; ordinary full native build and runtime remain mandatory.
+## Implemented and accepted scope
 
-The first full native Anima run caught a real defect: an empty skill JSON disables the skill, so the registered Anima type was absent from players. The corrected candidate supplies a nonempty native configuration and safely handles intentionally disabled skills. No failed candidate was promoted. The corrected whole native server has now passed; its exact accepted result is recorded below.
+The complete candidate retains **862 source recipes** and **7,592 resource selections**. All sixteen changed Java owners compile against the complete 123-entry target classpath; the ordinary whole Gradle build and native runs also passed.
 
-The playable profile remains **Advent of Ascension · Current Playtest**, with the same verified v85c JAR and vanilla hearts by default. Original 1.7.10 Anima semantics are the ported core here; later Anima variations, Soul Power/tablets/armour and the full historical/latest union remain explicit reconciliation work.
+- **12 skills / 96 cases:** exact required XP levels up correctly, including cap boundaries, with complete native skill save roundtrips. Curves, caps, abilities and modifiers remain.
+- **Anima:** 20 progression/sync boundaries; actual Fragmented Anima Stone crop growth, Forge cancellation/ALLOW, and completed native pickup preserving owner and delay checks. Original item/atlas bytes and the registered renderer are exercised in the native client.
+- **Extraction:** all 22 original outcomes, 16 dye identities, 14 rune identities and 46 actual empty/full-inventory device uses, including failure and empty-success branches, XP, tribute, bowl wear and inventory/drop conservation. Later stored-lava visuals and the three current-upstream Extraction block additions are retained.
+- **Holly Arrow:** both actual registered bow/crossbow wrappers preserve canonical pickup identity and addon NBT through native entity saves.
+- **Pixon tribute:** Survival rejects harvesting below Imbuing 11. At level 11, five genuine harvest units use five bowl durability and award Luxon 25 by day / 0 at night; the newer harvest/loot/health/cooldown loop remains.
 
-[Exact candidate/compile/failure evidence hashes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/merge-progress-2026-10-17.json). No original AoA source/assets or modified JAR are uploaded by this progress update.
+All inherited native suites remain in the accepted run. The new client checks bake three item models and both Extraction-device states, decode the complete original textures and retain all health-display choices. No raster-parity claim is inferred.
 
-## Shared XP and pickup corrections
+## Preserved bytes and production evidence
 
-A subsequent native failure exposed the shared strict-greater XP threshold: XP exactly equal to the required total did not level up. The correction adds equality in the common skill owner, preserving curves, caps, abilities, modifiers and persistence. Anima pickup now runs after Minecraft completes its normal owner/delay/inventory checks, keeping normal stats and animation handling.
+The playable JAR SHA-256 is **f7a6a96be9632f21f172187e66a2285d9362afed6afd772d5c09a942ae84aa3e**. Every one of the previous 24,073 archive members remains; the new artifact has **24,103** members. All 828 inherited sound definitions and 11,415 inherited English/Chinese translation values are unchanged. The native client/server artifacts have identical program/resource bytes; their only manifest difference is the build timestamp.
 
-The current complete candidate contains **862 source recipes**. All **16 changed Java owners** compile against the complete 123-entry accepted native classpath, yielding 26 diagnostic classes. The accepted server has exercised 96 skill-threshold cases, 46 extraction empty/full-inventory interactions, Anima growth/pickup/sync, Pixon tribute and native arrow wrapping/save cases. Client and ordinary production acceptance remain separate.
+The normal production server passed startup, native debug ticks, save and restart. A normal signed-in client produced 1,059 observed render intervals and 2.33 metres of measured movement, then shut down cleanly. Independent readback preserves the complete original seed world and mod bytes. This short observation is not a full playthrough or a performance benchmark.
 
-One inherited trader fixture also hit its nine-coordinate search limit in a fresh random seed. Its search now uses additional real native biome samples while retaining every original placement/weighted-selection assertion and recording the measured seed. This is a fixture repair, not a removed gameplay requirement. The verified playable JAR remains unchanged.
+[Exact source, failed-case, native and production evidence hashes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/merge-progress-2026-10-17.json) · [Current playable facts](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/current-playtest.json).
 
-## Native progress and fixture corrections
+## Retained failures and corrections
 
-All **96 exact-XP/save cases across 12 native skills** and **20 Anima progression/synchronisation cases** passed. The Anima run also exercised real crop growth, Forge cancellation/ALLOW and native pickup ownership/delay. This is partial native evidence: that whole run later failed when its arrow fixture tried to create an Item after Forge froze its registries, so it was not accepted or promoted.
+The native checks caught an empty Anima skill JSON that disabled its player instance and the shared strict-greater XP threshold bug. Both are corrected in the accepted candidate. Fixture repairs use AoA's actual offline login handler, an appropriately aged fake player, real registered weapons and genuine Survival skill admission. The trader fixture searches additional real native biomes while preserving its original placement/weighted assertions. Failed receipts remain recorded; no failed candidate was promoted. Five deliberately invalid proof variants are rejected by the independent verifier.
 
-The offline fake player now uses AoA's actual login handler and a post-login age instead of sending Forge's online network synchronisation through a nonexistent Channel. The arrow fixture now uses the real registered Alacrity Bow and Mecha Crossbow. Every save/XP, wrapping, addon-NBT and gameplay assertion remains. The complete corrected suite is running; the playable v85c profile is unchanged.
+## Still open
 
-## Complete native server accepted
-
-The corrected complete native server run passed on the exact **862-recipe** candidate. Independent byte/readback verification passed for **12 skills / 96 exact-XP and save cases**, **20 Anima progression/sync cases**, **22 original Extraction outcomes**, **46 empty/full-inventory device uses**, **16 dye identities**, **14 rune identities**, both actual registered bow/crossbow wrappers with native addon-NBT save/load, and both Survival Pixon day/night cases.
-
-Pixon admission is tested below and at Imbuing level **11**. At the admitted level, five native harvest units cause five bowl wear and Luxon **25 by day / 0 at night**. Existing normal harvesting, loot, health and requirements remain. The test also exercises all three current-upstream Extraction block additions. All inherited native suites remain in the accepted whole run. Five deliberately invalid generated proof variants are rejected by the independent verifier.
-
-Native client and ordinary signed-in production/save/restart are running separately. This server pass does not complete the historical/latest union, full natural progression/travel, multiplayer, migration, optional-pack compatibility or performance gates. The currently promoted playable profile remains v85c until production acceptance.
+Later Anima variants and Soul Power/tablet/armour consumers, remaining deity/dungeon chains, the complete historical/latest identity and feature union, natural full progression and dimension travel, multiplayer, optional-pack compatibility, migration and equivalent-work performance remain open. The original upstream transition warning is still visible; changing its text was not used as completion proof. No finished full-merge release is claimed. Original AoA source/assets and modified JAR remain local; the repository publishes original maintenance tooling and factual progress evidence.

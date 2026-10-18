@@ -14,9 +14,9 @@ Updated 2026-10-16 from the owner's real Enderloom worktree. Advent of Ascension
 - [x] Verify 21 Minecraft/Forge legacy attribute-name aliases through 525 paired factory/save cases in 25 loaded levels; report unsupported fixture attributes explicitly.
 - [x] Preserve all twenty restored historical banners and verify 320 real baked states.
 - [x] Re-read the already implemented Coratee texture-getter correction and actual default PNG resolution in the complete native client.
-- [x] Compare all 24,073 members of native client/server artifacts; retain their separate hashes and the sole manifest timestamp difference.
+- [x] Compare all 24,103 members of native client/server artifacts; retain their separate hashes and the sole manifest timestamp difference.
 
-These are scoped local proofs. The production observation includes 698 rendered intervals and 2.33 metres of measured movement; it is not a full playthrough or performance benchmark. The complete plan retains 847 source recipes and 7,573 applied resource selections. Original worlds, mods and user choices remain. Raw local receipts are retained by hash; public independent runtime reproduction has not been performed.
+These are scoped local proofs. The production observation includes 1,059 rendered intervals and 2.33 metres of measured movement; it is not a full playthrough or performance benchmark. The complete plan retains 862 source recipes and 7,592 applied resource selections. Original worlds, mods and user choices remain. Raw local receipts are retained by hash; public independent runtime reproduction has not been performed.
 
 ## Current candidate implementation · 2026-10-17
 
@@ -27,10 +27,10 @@ These are scoped local proofs. The production observation includes 698 rendered 
 - [x] Retain the first failed native Anima case and correct its empty disable-marker configuration.
 - [x] Pass 96 native exact-XP/save cases across 12 skills and 20 Anima progression/sync cases, plus native growth and pickup checks; retain the later fixture failure and keep whole-run admission open.
 - [x] Pass the corrected complete native server fixtures and independent whole-JAR readback for the Extraction/Anima candidate; full natural gameplay remains open.
-- [ ] Pass the corrected complete native client and ordinary production playtest before promotion.
+- [x] Pass the corrected native client, independent every-member comparison and ordinary signed-in production/server save/restart; promote the scoped playable update.
 - [ ] Complete later Anima variants and all Soul Power/tablet/armour consumers.
 
-These checkmarks certify source implementation and the stated diagnostic compile only. The unchanged v85c playable foundation above is separate.
+These checkmarks distinguish the diagnostic source compile, accepted native scope and ordinary production proof. The accepted v86m playable foundation above includes these verified updates; the complete historical/latest union stays open.
 
 ## Complete experience gates still open
 
