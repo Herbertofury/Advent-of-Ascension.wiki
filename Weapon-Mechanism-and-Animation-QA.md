@@ -41,6 +41,12 @@ Two official archives were downloaded and read as data, without executing or red
 
 [Exact archive hashes and selected-member observations](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/reference-pack-study.json). Do not copy keyframes, art, sounds or scripts merely because the archive is readable. Ars Armorer and Helldivers: Escalation of Freedom remain additional study targets; a listing review alone is not a completed animation analysis.
 
+### TaCZ-specific hand and state-machine checks
+
+[TaCZ hand-position guidance](https://tacwiki.mcma.club/zh/gunpack/gun/04_hand_pos.html) gives distinct Steve and Alex arm-preview conventions and explains that the renderer replaces preview geometry in the hand-position groups with player arms. Therefore a generic finger-clearance box cannot certify actual TaCZ hand placement. Author both arm profiles around the documented locators and verify the pinned renderer's transforms.
+
+[TaCZ animation/state-machine guidance](https://tacwiki.mcma.club/zh/gunpack/gun/display/02_animation.html) distinguishes clips, optional custom state machines and third-person animation configuration. The [state-machine reference](https://tacwiki.mcma.club/zh/gunpack/gun/animation/state_machine_script) describes track allocation and entry/update/transition/exit behavior. A custom alternating weapon requires explicit lifecycle cleanup and correct layer initialization; a list of animation names alone does not provide that behavior. Match documentation against the exact source/version being targeted.
+
 ## Gate 1: function before silhouette approval
 
 For every weapon, write a one-page mechanism brief before detailing:
