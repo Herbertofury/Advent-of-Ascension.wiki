@@ -31,7 +31,7 @@ The flame's root stays fixed while the upper shape changes. This helps attachmen
 
 [Editable source, textures and tests](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-flame-flipbook-candidate-v3.zip)
 
-Archive SHA-256: `1af46293d56cdd4d8832717ff41d01bb91682d42d54139befa12920d22ff0a46`.
+Archive SHA-256: `5307cdccbdfbe41fd6474aa5ab4806787f3fe07518df0b1690111ac1afbaee68`.
 
 This archive is not a mod to put in the Mods folder. It contains no third-party game meshes or animation files. The source renderer can regenerate frames; the UV helper does not install itself into TaCZ.
 
