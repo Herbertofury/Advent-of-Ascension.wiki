@@ -12,6 +12,8 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 [Run the 21 scoped test suites from clean source archives](Weapon-Authoring-Reproducibility). Includes exact input hashes and the corrected Baronator fixture packaging. These are authoring checks, not native game or visual-quality acceptance.
 
+[Search all 228 first-target weapon implementations](Weapon-Implementation-Map): actual class chains, declared methods and source hashes. Structural coverage is not finished model/gameplay coverage.
+
 ## Explore the weapon profiles
 
 | Weapon | Read the original behavior and proposed upgrade |
