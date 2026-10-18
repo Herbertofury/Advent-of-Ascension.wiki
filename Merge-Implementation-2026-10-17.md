@@ -29,3 +29,7 @@ The native checks caught an empty Anima skill JSON that disabled its player inst
 ## Still open
 
 Later Anima variants and Soul Power/tablet/armour consumers, remaining deity/dungeon chains, the complete historical/latest identity and feature union, natural full progression and dimension travel, multiplayer, optional-pack compatibility, migration and equivalent-work performance remain open. The original upstream transition warning is still visible; changing its text was not used as completion proof. No finished full-merge release is claimed. Original AoA source/assets and modified JAR remain local; the repository publishes original maintenance tooling and factual progress evidence.
+
+## Later same-day renderer promotion
+
+The Extraction/Anima foundation above is preserved in the current v87 renderer repair. [Renderer acceptance and limits](Renderer-Compatibility-2026-10-17) records the new exact artifact, complete member retention, native GUI state checks and still-open full-merge/performance gates. The earlier v86 profile and worlds remain intact.

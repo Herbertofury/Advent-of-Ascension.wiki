@@ -52,3 +52,7 @@ These checkmarks distinguish the diagnostic source compile, accepted native scop
 ## Working rule
 
 Keep this page and the full wiki task intake current when a feature changes. Link implementation and native evidence to the exact target and JAR. Keep failed cases visible. A documentation checkmark, extracted asset or successful compile is not full gameplay parity.
+
+## Renderer continuation · October 17
+
+The current playable is now the full v87 overlay repair, with all prior content and vanilla hearts retained. [Exact bounded renderer checklist](Renderer-Compatibility-2026-10-17) distinguishes the 24 OpenGL/24 actual Hari GUI cases and clean standalone production checks from the remaining clean Hari production-seed/full-content/performance gates. The full merge and 2,000 FPS are still open.
