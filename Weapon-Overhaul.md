@@ -29,6 +29,7 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 | Soul Drainer | [Full profile and life-leech contract](Soul-Drainer-Weapon-Profile) |
 | Fungal Cannon | [Full profile, native weakening effect and original projectile comparison](Fungal-Cannon-Weapon-Profile) |
 | Discharge Shotgun | [Full profile, two-stage impact and upgrade concepts](Discharge-Shotgun-Weapon-Profile) |
+| Shoe Flinger | [Full profile, boot ammunition and equipment conservation](Shoe-Flinger-Weapon-Profile) |
 | Iominator | [Full profile, green-spark projectile and Ancient Kit upgrade](Iominator-Weapon-Profile) |
 | Hive Blaster | [Full profile, renderer caveats and upgrade concepts](Hive-Blaster-Weapon-Profile) |
 
