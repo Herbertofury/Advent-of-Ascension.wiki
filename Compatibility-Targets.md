@@ -18,6 +18,10 @@
 
 The first implementation lane is the actual **Minecraft 1.20.1 / Forge target build**. Record exact dependency versions and hashes before testing. A modern upstream branch, a historical AoA source reference or a successful launch with another loader does not certify this build. Later versions require their own matrix.
 
+## Dimension mods and Extra Realmstones
+
+The owner also requests broad compatibility with popular dimension mods and continuation of NagusPacka's AoA: Extra Realmstones addon. See the dedicated [dimension roster and Extra Realmstones implementation plan](Extra-Realmstones-and-Dimension-Compatibility) for the predecessor integrations, priority targets, version gates, safe-travel contract and tests. These are requested targets; no new destination has been runtime-qualified.
+
 ## L_Ender's Cataclysm
 
 [Official project](https://www.curseforge.com/minecraft/mc-mods/lendercataclysm) · [Developer source](https://github.com/lender544/new1.20.1)
