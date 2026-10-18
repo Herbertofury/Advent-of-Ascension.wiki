@@ -79,6 +79,18 @@ The generated sprite inset is a reconstruction; the separate original above is t
 
 A scan of this release's `data/aoa3` JSON files found no direct `aoa3:discharge_shotgun` reference. This does not prove there is no code-driven, creative, external-pack or other acquisition route. Do not invent a crafting recipe or label a historical route as current without verifying it.
 
+## Current modeled study: v7, still below the visual target
+
+![Unaccepted Discharge v7 authoring prototype](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-sculpt-v7-prototype.png)
+
+The rear assembly and grip are more deliberately shaped, with shallow contact grooves and conforming side panels. Two duplicated crown ribs were removed. The generator now normalizes closed-face orientation and limits prism/cylinder bevels by thickness, rather than repeatedly fixing individual thin parts. Twenty actual-constructor regression fixtures pass. The current evaluated source has 51,144 triangles, no degenerate triangles and no negative closed volumes. These are scoped geometry results, not complete collision or visual acceptance.
+
+The opaque texture study preserves 143 separately owned parts and 100,160 UV corners. Rest positions and UVs match exactly in the reconstruction check; maximum corner-normal vector error is approximately 0.000336. A strict preflight now rejects collapsed triangles and inward closed solids before baking. Matched-camera color comparisons are recorded, including local core-region errors rather than hiding them in a background-heavy average.
+
+The model still falls short of the concept’s sculpted surfaces and texture detail. Native hands, materials, complete animation/effects, crafting, gameplay and performance remain open. The baked maps are an export study, not finished texture art.
+
+[Corrected editable authoring sources](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/aoa-authoring-corrections-v19-v7.zip) · [Atlas/part reconstruction source and scoped tests](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-atlas-part-study-v11.zip) · [Texture-study explanation](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Discharge-Atlas-Part-Study.md) · [Surface QA lessons](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Surface-QA.md)
+
 ## Modeled progress: v3 remains below the visual target
 
 ![Discharge v3 unaccepted authoring study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-sculpt-v3-prototype.png)
