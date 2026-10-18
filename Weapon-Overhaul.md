@@ -16,6 +16,8 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 [Reusable Java presentation core](Weapon-Presentation-Core): sight timing, branch-aware cosmetic events and bounded game-time emission. Pure-core tests pass; native integration and visual acceptance remain open.
 
+[Illustrated Divine Station upgrades for 1.20.1](Divine-Station-Weapon-Upgrades-1.20.1): all 70 shipped routes, exact ingredients, source sprites and customization-preservation caveats.
+
 ## Explore the weapon profiles
 
 | Weapon | Read the original behavior and proposed upgrade |
