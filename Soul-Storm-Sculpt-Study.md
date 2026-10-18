@@ -2,15 +2,13 @@
 
 **New authoring reconstruction · visual acceptance open · not a native TaCZ gunpack.**
 
-![Current four-emitter v14 authoring render](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v14-4-emitters.png)
+![Current modeled v15 authoring candidate, not native gameplay](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-hero.png)
 
-[Play the sampled four-emitter motion](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v9-motion.webp) · [Download editable sources, Blender files and retained v5–v9 iterations](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-reconstruction-v5-v9.zip)
+[Earlier v9 sampled motion (historical)](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v9-motion.webp) · [Download editable sources, Blender files and retained v5–v9 iterations](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-reconstruction-v5-v9.zip)
 
 
 
 ## v15: sculpted clasps, inscriptions and open muzzle glow
-
-![Actual v15 modeled authoring render, not Minecraft footage](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-hero.png)
 
 The four-emitter candidate gains sculpted silver/indigo core clasps, branching cyan inscriptions, layered metal inlays, an open glowing muzzle border and a heel crest. The Soul Flame remains the default sight. This is an actual modeled/rendered revision toward the retained concept, not a generated concept passed off as finished geometry. It is still short of final artistic/native acceptance.
 
