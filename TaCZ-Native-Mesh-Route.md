@@ -4,6 +4,13 @@
 
 The Soul Storm Blender studies are valuable editable source, but a `.blend` or glTF export is not automatically a TaCZ gun model. This page records the actual boundary and the routes worth testing before more sculpting is mistaken for finished implementation.
 
+## Existing community route comes first
+
+[The direct TacZ Mesh Loader study](https://github.com/Herbertofury/Advent-of-Ascension/wiki/TaCZ-Mesh-Loader-Direct-Study) now pins the actual Forge 1.20.1 **TML 0.1.8** artifact and its source. It already supplies polygon-mesh integration, LOD handling and optional accelerated rendering. Prioritize evaluating and improving that existing project before building a parallel renderer. Keep the original bridge prototype below as a diagnostic and possible targeted contribution.
+
+The base-parser findings below concern TaCZ **without** the additional loader. They do not mean TML's extended polygon path is unavailable. Native compatibility, hand rig, shaders and Hari/Vulkan remain unverified. The direct study includes source-derived validation gates and a license-metadata discrepancy that must not be silently ignored.
+
+
 ## What the released files show
 
 - `GltfManager` loads `AnimationStructure` from `animations/*.gltf`. The associated raw structure contains accessors, animations, buffers, buffer views and nodes. This inspected path is for animation, not proof of arbitrary glTF mesh/material import.
@@ -36,6 +43,18 @@ A prototype could attach immutable custom geometry only to our own model parts a
 4. First/third-person, dropped, inventory, fixed-display, attachment and LOD behavior.
 5. Shader, accelerated renderer and Hari/Vulkan compatibility with identical fallback behavior and measured frame times.
 6. No mutation of another pack's shared model instance and no cross-item cosmetic state leaks.
+
+### Executed bridge prototype: immutable quad geometry
+
+The candidate now has original Java source implementing `BedrockCube`. A harness calls it through the **actual unmodified released `BedrockPart.compile` method**, rather than merely checking whether the interface exists. Java 17 and Java 21 pass the dispatch test, and the package also passes from a clean extraction.
+
+The checked path covers model-unit scaling, position/normal transforms, UV/tint/light/overlay argument order, multiple entries, defensive input copying and malformed geometry/transform rejection. Geometry stays immutable after construction. The implementation avoids allocating a Vector per vertex in its own loop; this is source-level behavior, not a measured game-speed improvement.
+
+It accepts bounded planar convex quads with normalized atlas UVs. Nonfinite, degenerate, nonconvex, nonplanar, oversized and overflow-prone input is rejected before emission. The 4,096-quad cap is a guardrail, not a proven performance target.
+
+**Still outside this test:** the full native render method, real PoseStack/buffer behavior, Forge/mixins, custom model installation, imports, resource reload, materials, hands, accelerated rendering and GPU performance. Narrow Minecraft types are harness stand-ins; real JOML math and fastutil are used. The missing unused Forge annotation warning is preserved in the result rather than hidden.
+
+[Original bridge source and reproducible runner](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/quad-mesh-bridge-v1.zip) · [Exact JVM results and source hashes](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/quad-mesh-bridge-v1-check.json). This package is not an installable mod or a completed Soul Storm export.
 
 ### Accelerated rendering cache warning
 
