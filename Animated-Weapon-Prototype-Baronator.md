@@ -12,6 +12,10 @@
 
 This preview is rendered from the exported model and keyframes. It is not Minecraft footage, a successful TaCZ load or evidence that the native grenade mechanic is wired up.
 
+
+
+**Mechanical plausibility remains blocked:** the relocated magazine has not yet demonstrated a connected feed route to both chambers. Clearance results do not resolve that defect. The next layout must pass the [mechanism and animation QA contract](Weapon-Mechanism-and-Animation-QA) before visual acceptance.
+
 ## Actual deliverables
 
 - Original Bedrock Entity geometry: **103 cuboids across 27 bones in the alternating-barrel variant**, with a 128×128 palette texture.
