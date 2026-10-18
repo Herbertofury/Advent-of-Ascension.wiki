@@ -225,3 +225,6 @@ conditions include biome/ground restrictions and a preceding Barathos else-if
 chain, so a bare unconditional rarity filter would be incomplete. Native field
 bindings, placement/spawning and whole survival progression remain unaccepted.
 Current playable stays v93 and the full-merge warning remains valid.
+
+
+Latest scoped server continuation: [five whole native temples and complete guardian reward](Five-Whole-Temples-2026-10-18). Client, natural survival progression and full-union release gates remain open.
