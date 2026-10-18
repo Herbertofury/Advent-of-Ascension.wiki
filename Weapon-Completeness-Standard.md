@@ -151,3 +151,10 @@ These checks supplement concept fidelity, real hand fit, native gameplay and per
 [Projectile/firing declaration study](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Projectile-Provenance.md) indexes the pinned classes for all 228 first-target registrations, including inherited overloads. This is source navigation, not 228 completed upgrades. A firing method name or projectile class name cannot establish all behavior; actual dispatch, impact/resource logic and native tests remain required.
 
 [Apoco Assault Rifle](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Apoco-Assault-Rifle-Weapon-Profile) now has an exact-release baseline and first concept candidate, with its full feature review still open.
+
+
+## 10. One canonical concept, two selectable visual treatments
+
+Start with one AAA-quality canonical concept faithful to original AoA silhouette and identity, then personally author the model and textures for both [Minecraft-fit and concept-faithful presentation](Weapon-Visual-Profiles). Both represent the same weapon and resolved build. Later attachments and craftable variants still receive their own derived art and QA.
+
+The initial Apoco generic long-rifle concept and v1/v2 blockouts are owner-rejected history. The replacement candidate preserves the compact identity; it is not native acceptance. Color resemblance alone cannot pass the visual gate.
