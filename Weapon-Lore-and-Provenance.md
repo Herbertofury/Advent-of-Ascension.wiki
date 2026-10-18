@@ -38,3 +38,12 @@ The replacement concept must undergo this lore review before model acceptance. I
 ## Artwork also needs a version pin
 
 [Released weapon art comparison](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Art-Version-Provenance.md) checks the 228 first-target IDs against the current production 1.21.1 archive. Thirty-five direct texture sets differ in decoded pixels, including Baronator and Iominator. Soul Storm retains its sprite but changes its model parent. Preserve the selected version and owner-approved concept; neither a newer image nor a matching ID automatically proves a better or behaviorally equivalent replacement.
+
+
+## Searchable packaged references
+
+[Browse the 228-weapon implementation atlas](https://herbertofury.github.io/Advent-of-Ascension/weapon-implementation-map.html). Each card now links its original item preview and lazily expands packaged recipe, upgrade-kit and direct loot-table references. Search by weapon, ingredient/tag, upgrade input or a world-table name such as `vox_ponds`.
+
+These are version-pinned references, not proof of active dimension availability, exact ingredient quantities, a weapon maker or creator intent. Missing direct recipes do not exclude other acquisition paths. Full source-backed profiles remain a smaller reviewed subset; no native upgraded weapon is accepted.
+
+[Example: Apoco Assault Rifle](https://herbertofury.github.io/Advent-of-Ascension/weapon-implementation-map.html?q=apoco_assault_rifle). The live browser check confirms its Mechanical Assault Rifle upgrade input and packaged Vox Ponds kit-table reference. The Guns filter was also repaired and now exposes all 78 gun registrations in this target.
