@@ -28,3 +28,8 @@ This establishes a mechanical ancestry plus the Vox Ponds upgrade connection. It
 Reading the red upper shapes as fungal caps and the lower fittings as roots is a plausible visual interpretation, but the checked sources do not establish the original artist's intent. Preserve that possibility instead of automatically converting every rounded form into a metal machine housing. Clearly label any added fungal growth, root construction or new backstory as our adaptation unless a source confirms it.
 
 The replacement concept must undergo this lore review before model acceptance. Its current mechanical treatment is not exempt merely because its outline is closer than the rejected first design.
+
+
+## Research index for the whole first-target armory
+
+[Version-pinned acquisition and upgrade data index](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Origin-Data-Index.md) covers all 228 registered first-target IDs. It identifies recipe and loot references to guide further research; it does not claim complete lore, maker intent or live availability. Every weapon still requires an individual evidence review.
