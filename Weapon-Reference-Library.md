@@ -122,3 +122,8 @@ The cloud authoring check found no NVIDIA device nodes or `nvidia-smi` executabl
 ## Create Armorer: actual released files
 
 [Direct Create Armorer study](Create-Armorer-Direct-Study) examines file 7598625 (v1.2.0.1-for117): 13 display records, actual geometry/animation files and four Lua scripts. It covers layered animation ownership, intentionally animated visual planes, a threshold-event boundary test and exact missing LOD references. Findings are source evidence, not native execution or performance acceptance.
+
+
+## Helldivers gunpack: actual hotfix files
+
+[Direct hotfix archive study](Helldivers-Gunpack-Direct-Study) follows actual data-to-script routing and inspects 57 displays, attachment-dependent clips and 49 resolved LOD pairs. Its Quasar script uses a magazine field to retain cooling time, making typed-state preservation essential for our upgrade/salvage integrations. No native compatibility or frame-time pass is claimed.
