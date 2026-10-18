@@ -235,8 +235,18 @@ These original-bytecode fixtures do not certify original Minecraft, native world
 - [x] Exercise Krasaun's Dawn's eight native power programs, all ten emitted entities, one resource/durability transaction, cooldown repeat prevention, insufficient energy and creative behavior.
 - [x] Independently reject eight generated corrupt-result controls against the complete original programs and actual native capture.
 - [ ] Pass current native client/GPU, detailed visual behavior and mandatory Hari checks for this cohort.
-- [ ] Verify shared projectile context saves across the full native gun/blaster family, including registry identity, lifetime, piercing and unknown NBT.
+- [x] Verify shared projectile context saves across all 237 registered native guns/blasters: 252 factory plus 18 volley projectile round trips, preserving registry identity, age/lifetime, piercing context, motion and unknown NBT. This does not certify every subclass-private field.
 - [ ] Admit natural dimension/biome/ground/rarity policies, active-player spawner encounters, station acquisition in the newer Clunkhead Arena and full survival progression.
 - [ ] Complete native realms/portals, original AI, migration/multiplayer, optional compatibility, equivalent-work performance and the entire historical/latest union.
 
 Current playable remains v93. No new candidate is promoted; the full-merge warning remains valid. Controlled native placement and callback checks are not survival playthrough evidence. Game testing remains muted.
+
+## Complete projectile base saves — October 18
+
+- [x] Pass the complete v96i native compile, packaging and server with all inherited temple/guardian/reward checks.
+- [x] Exercise all 237 registered guns/blasters and 270 real projectile save/load/save cases.
+- [x] Correct the observed native motion-load loss only for validated own-context saves; retain the failed v96h record.
+- [x] Independently reject all eleven generated corrupt-result controls with the exact frozen verifier.
+- [ ] Verify current native client/Hari, natural acquisition, subclass-private consumers, player travel, multiplayer/migration and full-union gameplay.
+
+[Complete scoped evidence](Projectile-Save-Family-2026-10-18). Current playable stays v93; the full-merge warning remains valid.
