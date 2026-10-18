@@ -13,6 +13,14 @@ This brings four reusable presentation primitives into one package. It does not 
 | EmissionClock | Per-emitter game-time scheduling, duplicate-timestamp suppression, visibility rebasing and bounded stall recovery | Cosmetic requests only; production visual budgets and native particle pools remain unvalidated |
 | FrameVisibilitySet | Pre-bound discrete frame visibility, duplicate-part validation, no-op repeated selections and explicit disposal | Native bone binding and pass ownership remain adapter responsibilities; discrete frames do not implement crossfade |
 
+## v3: explicit atlas layouts, including the new rooted fire
+
+[Download v3 source and tests](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-presentation-core-v3.zip). The legacy fifteen-frame/two-second default is retained. A validated immutable Atlas contract adds the sixteen-frame four-by-four rooted-fire layout, six frames per second, a 2048-square half-texel inset and an explicit top-origin UV convention. The native renderer must handle its own coordinate orientation and texture binding; Candle is not silently switched to the new flame asset.
+
+The new test covers 100,000 samples, all sixteen frames, loop boundaries including the preceding representable double, stable paused timestamps, reduced motion, invalid contracts and large finite times. All four prior component suites remain passing. Clean ZIP extraction, compilation with Java17 target and execution on Java17 and Java21 pass. The float blend factor is capped below one to avoid a rounded out-of-contract endpoint.
+
+This fixes a reusable source-level atlas mismatch. It does not implement the native focus morph, shader, crossfade, hands, alignment, game hooks or GPU path. No native FPS or visual acceptance is claimed.
+
 ## Visibility is different from zero scale
 
 The pinned [TaCZ BedrockPart render path](https://github.com/MCModderAnchor/TACZ/blob/b482eff8c94a733ac8d0910193fca3893954027c/src/main/java/com/tacz/guns/client/model/bedrock/BedrockPart.java) checks its visibility flag and then transforms/compiles nonempty parts. The inspected path has no equivalent early-out for a zero scale alone. A frame-bone effect should not assume that collapsing unused planes removes their CPU submission work.
