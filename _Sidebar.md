@@ -111,6 +111,7 @@
 - [Premium weapon overhaul](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Overhaul)
 - [Gun mods and authoring references](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Reference-Library)
 - [Weapon upgrade checklist](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Upgrade-Backlog)
+- [Weapon mechanisms and visual QA](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Mechanism-and-Animation-QA)
 
 </details>
 
