@@ -160,3 +160,16 @@ These scoped original/reference and diagnostic checks do not clear the full-merg
 
 The dimensions remain inactive and Current Playtest stays v93. Scoped green
 checks do not certify a completed full mod or a sustained FPS objective.
+
+
+## Scoped native entity dependency callback acceptance · October 18
+
+- [x] Pass whole native compile/AP/package/server and every inherited domain, plus 9 attributes, 128 Fade drop seeds, 700 Hunter reward-boundary cases and both projectile lifecycle/impact cases.
+- [x] Independently hash all 1,165 actual source owners and all 24 restored media files in the JAR; match the complete capture to its execution log and reject five generated bad-result controls.
+- [ ] Pass the corrected full native client, all 56 original trail particles, actual native model draws, detailed visual behavior and mandatory Hari checks.
+- [ ] Finish full entity AI/progression, wider historical Hunter UI/abilities/restrictions/sync, obstruction protection and save/multiplayer acceptance.
+- [ ] Admit the live dimension/biome/portal/progression cohort and finish the remaining historical/latest union and full release gates.
+
+The first particle-atlas client failure remains recorded. These server callback
+checks do not certify complete mob gameplay or a finished merged mod. Current
+Playtest stays v93 and the full-merge warning remains.
