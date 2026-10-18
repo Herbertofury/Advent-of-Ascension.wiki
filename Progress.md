@@ -315,3 +315,8 @@ The full 882-recipe candidate passes native server admission and preserves every
 ## Foraging native/client/production acceptance · October 18
 
 The cumulative Foraging candidate now passes full native client/server, ordinary signed-in production and required-Vulkan Hari62 checks and is promoted in place to Current Playtest. Every existing world/config file remains. [Exact scope and remaining gates](Foraging-2026-10-18). The complete historical/latest union and sustained performance remain unfinished.
+
+
+## Skill Master acquisition continuation · October 18
+
+The cumulative master-acquisition candidate passes native client/server, ordinary signed-in production and required-Vulkan Hari checks and is promoted in place to Current Playtest. [Exact scope and remaining gates](Skill-Master-Acquisition-2026-10-18). The full historical/latest union remains unfinished.

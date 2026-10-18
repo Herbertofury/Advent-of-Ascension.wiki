@@ -87,3 +87,14 @@ content, raster parity, multiplayer, the whole merge and 2,000 FPS remain open.
 - [ ] Reconcile later historical Foraging balance and complete natural armor/master-trader acquisition.
 
 The complete AoA union, multiplayer, migration, optional full-pack compatibility and sustained performance gates remain open.
+
+
+## Skill Master acquisition continuation · October 18
+
+[Exact scope](Skill-Master-Acquisition-2026-10-18).
+
+- [x] Retain the current nine offers and add all eight available original Anima/Foraging armor purchases in one complete-project candidate.
+- [x] Pass full native server offers/payments/NBT and unchanged complete-program/resource readback.
+- [x] Pass complete native client, ordinary production, required Vulkan and in-place promotion of the exact candidate.
+- [ ] Prove actual player trades, natural currency acquisition and complete survival progression.
+- [ ] Reconcile original infinite restocking/experience, every historical master variant and latest master improvements.
