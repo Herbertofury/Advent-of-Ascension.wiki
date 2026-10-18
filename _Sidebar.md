@@ -7,6 +7,8 @@
 
 ### Compatibility Targets
 
+- [Dimension mods and Extra Realmstones](Extra-Realmstones-and-Dimension-Compatibility)
+
 - [All mod compatibility targets and to-dos](Compatibility-Targets)
 - [Cataclysm combat and progression](Compatibility-Targets#l_enders-cataclysm)
 - [Apotheosis equipment and effects](Compatibility-Targets#apotheosis)
