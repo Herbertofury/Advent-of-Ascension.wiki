@@ -140,3 +140,12 @@ A separate local TripoSR trial successfully exported and reopened a 10,272-trian
 [Full trial, provenance and rejection reasons](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Local-CPU-Reconstruction-Study.md) · [Reproducible wrappers and reference meshes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/local-cpu-weapon-reconstruction-study.zip)
 
 ![Unaccepted CPU reconstruction, reference only](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-cpu-reference-unaccepted.png)
+
+
+## Confirmed-shot presentation core
+
+An original Java core now maps accepted shot ordinals to visual emitter indices while rejecting duplicate, stale, wrong-weapon and wrong-configuration events. Discharge’s proposed three visual channels remain separate from its original four-projectile burst. This component does not consume ammunition, deal damage or spawn projectiles.
+
+The same Java 17-targeted classes passed 80,031 assertions on each of Java 17 and Java 21, including deterministic emitter-count/ordinal sweeps. These are component checks, not native gameplay tests. Native event wiring, local prediction reconciliation, animation/bone binding and multiplayer/performance verification remain open.
+
+[Implementation, reproducible checks and integration limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Confirmed-Shot-Presentation.md).
