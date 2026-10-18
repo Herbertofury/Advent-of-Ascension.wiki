@@ -8,6 +8,10 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 [Reference library](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Reference-Library) · [Implementation checklist](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Upgrade-Backlog) · [Original item atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas)
 
+## Reproduce the authoring checks
+
+[Run the 21 scoped test suites from clean source archives](Weapon-Authoring-Reproducibility). Includes exact input hashes and the corrected Baronator fixture packaging. These are authoring checks, not native game or visual-quality acceptance.
+
 ## Explore the weapon profiles
 
 | Weapon | Read the original behavior and proposed upgrade |
