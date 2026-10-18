@@ -127,3 +127,14 @@ These are transport and encoding results for v15, not the later v16/v17 authorin
 - [Scoped checks](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-transport-checks.json)
 - [Configurable actual-released-baker harness v3](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tml-released-baker-v3.zip)
 - [Float32 compactor and regression tests](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tml-float32-export-v1.zip)
+
+
+## First-person hands are a separate integration contract
+
+Actual TaCZ 1.1.8-hotfix2 bytecode registers functional renderers at lefthand_pos and righthand_pos, then delegates to the local player arm renderer. The authoring placeholder cubes alone do not certify the displayed hand.
+
+Display-file resolution identifies 54 referenced primary models and 54 referenced LODs in the pinned default pack. All 54 referenced primary models pass the structural anchor audit; LODs are not required to carry first-person anchors. Two extra hk416d files are unclassified by these display fields and are not claimed to be broken. The published Soul Storm v15 transport intentionally lacks both hand anchors and is not first-person-ready.
+
+Do not add arbitrary zero-position bones to make the check green. Calibrate actual grip transforms, normal/slim player arms, sleeves, hands throughout every animation and attachment configuration, and separate third-person/GUI placement. Native fit, player-model compatibility and collisions remain open.
+
+[Direct released-file study and implementation checklist](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/TaCZ-Hand-Anchor-Study.md) · [Exact model-role evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/tacz-hand-anchor-evidence.json) · [Structural audit and regression fixtures](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tacz-hand-anchor-study.zip)
