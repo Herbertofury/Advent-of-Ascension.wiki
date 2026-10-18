@@ -173,3 +173,18 @@ checks do not certify a completed full mod or a sustained FPS objective.
 The first particle-atlas client failure remains recorded. These server callback
 checks do not certify complete mob gameplay or a finished merged mod. Current
 Playtest stays v93 and the full-merge warning remains.
+
+
+## Quiet native callback and client continuation — October 18
+
+- [x] Correct the actual original eye/pressure/movement callbacks and exact-threshold Hunter arithmetic; compare all 2,800 original cases, including four initial XP states.
+- [x] Pass complete native client/server and all inherited domains with 1,168 source owners; independently verify source/media/log membership and reject seven generated bad-result controls.
+- [x] Pass all 56 original trail particles and complete Fade/Evercron/banner native GPU draws, with no missing owned item or visible block-state models.
+- [x] Preserve all inherited block/art scenarios and JSON members when rebinding the exact current locale/sound resource context; retain both prior failed fixtures.
+- [x] Start the actual QA client muted and verify native master volume 0.0, final settings and execution log while preserving audio callbacks, ordinary play settings, vanilla hearts and all optional health modes.
+- [x] Compare all five original/projected noise programs through 350 complete arrays and 176,000 exact double values under target JDK 17; retain the one-bit generated regression control.
+- [ ] Verify full mob AI/progression, historical Hunter UI/abilities/restrictions/sync, obstruction protection, saves/multiplayer and required Hari compatibility for this cohort.
+- [ ] Activate and qualify the missing native worlds/biomes/portals/progression, finish the historical/latest union and pass complete release/performance acceptance.
+
+These scoped checks do not close full entity gameplay or missing-world gates.
+Current playable profiles remain v93; the full-merge warning remains valid.
