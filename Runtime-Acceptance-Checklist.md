@@ -120,3 +120,18 @@ The complete historical/latest union and sustained performance gates remain open
 - [ ] Finish every historical generation, latest modernization, natural progression, arbitrary save migration, multiplayer and sustained-performance acceptance.
 
 These marks do not certify complete gameplay equivalence or the full historical/latest union.
+
+
+## Whole Snapshot program continuation · October 18
+
+[Exact source/compile scope and open gates](Snapshot-Whole-Programs-2026-10-18).
+
+- [x] Bind source candidates to all 4,043 original classes and retain all 9,066 original archive entries.
+- [x] Compile all 74 original terrain/structure programs and three native API adapters against the complete accepted target classpath.
+- [x] Account for all 49 block fields, 13 implementation owners, 52 textures and original animation metadata.
+- [ ] Admit canonical native block bindings and complete physics/render/drop behavior.
+- [ ] Activate and verify the entire native dimension/portal/entity/progression cohort.
+- [ ] Finish the historical/latest union, migration, multiplayer, compatibility and sustained-performance gates.
+
+Source availability and diagnostic compilation are not gameplay acceptance.
+Current Playtest remains v93; the full-merge warning is not cleared.
