@@ -210,7 +210,7 @@ Current playable remains v93 and game testing stays muted.
 - [x] Pass 20 native attribute cases, 1,024 complete drop sequences and nine station inventory transactions, including full-inventory output preservation.
 - [x] Pass all seven whole native GPU draws, all 22 original screen image cases, all inherited effects/models/health checks and actual client master volume 0.0.
 - [x] Compare all 25,070 independently built JAR members, allowing only the explicit parsed build timestamp; reject seven generated bad-result controls.
-- [ ] Integrate all four complete fragment temples and their full spawner/guardian dependencies, preserve the newer Clunkhead Arena and restore its unique station acquisition/progression.
+- [ ] Integrate all five complete fragment temples (including Abyss/Fade) and their full spawner/guardian dependencies, preserve the newer Clunkhead Arena and restore its unique station acquisition/progression.
 - [ ] Verify complete classic AI/global weapon-handler equivalence, protection-hook rollback, multiplayer/migration and native worlds/portals.
 - [ ] Pass current-cohort production/Hari and equivalent-work performance plus the remaining complete living-union release gates.
 
