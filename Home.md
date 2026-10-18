@@ -132,3 +132,10 @@ Documentation snapshot: **2026-10-17**. Static reference work is not a new runti
 
 
 [Augury and all original tablet component progress](Augury-and-Tablets-2026-10-17). Native server acceptance passes; the full client and acquisition gates remain open. The current playable release is unchanged.
+
+
+October 17 continuation: [all 21 original tablets/Augury](Augury-and-Tablets-2026-10-17)
+now pass complete native client/server, normal signed-in production and 24 actual
+Hari Vulkan/24 OpenGL overlay cases. Current Playtest is updated in place with
+all existing worlds/configs/IDs retained. Full acquisition, historical/latest union
+and 2,000 FPS remain open.
