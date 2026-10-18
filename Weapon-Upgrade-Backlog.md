@@ -35,7 +35,7 @@
 - [ ] Publish actual screenshots and short motion captures, not concept renders as implementation proof.
 
 ## Complete the arsenal
-- [ ] Maintain a visible per-weapon coverage ledger including unfinished entries.
+- [x] Maintain the [first-lane 228-weapon production queue](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/arsenal-production-queue.json), including unfinished entries and six separate acceptance gates. Historical-only weapons and other families remain additional coverage work.
 - [ ] Add family-appropriate reload/recharge/rearm and inspection variety.
 - [ ] Test FOV, handedness, camera-motion options and supported shader/resource-pack combinations.
 - [ ] Test dedicated/integrated multiplayer, death, drops, dimension changes and item swaps mid-reload.
@@ -60,3 +60,14 @@ See [the complete researched design and acceptance checklist](Modular-Armory-and
 - [ ] Show visible assembly, every effect, before/after handling and clear incompatibility explanations.
 - [ ] Preserve optional reload behavior and native resources; validate TaCZ and Apotheosis adapters separately.
 - [ ] Test modular combinations, animation clearance, saves, multiplayer and measured performance before marking shipped.
+
+## Minigun rotary study — 2026-10-18
+
+[Open the interactive Minigun motion lab](https://herbertofury.github.io/Advent-of-Ascension/minigun-motion-lab.html) · [Original editable source](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/minigun-motion-study.zip) · [Scoped bore evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/minigun-bore-clearance-qa.json)
+
+- Original orange/charcoal model, currently 293 cuboids, 20 bones and 11 animation records; eight records enabled for inspection.
+- Removed six solid decorative bore caps. All six visual barrel corridors pass 438 sampled barrel/angle checks; the original cap defect is retained as a negative fixture. This is not a complete spatial acceptance test.
+- Added a frame-rate-independent cosmetic rotor controller with continuous phase through start, stop and resume. Standalone tests cover timestep subdivision, invalid inputs and stationary rest.
+- Hollowed the receiver and enlarged the carry-handle opening. The side-feed route, hand fit, moving cover/vent clearance and reload ownership still need work.
+- Native one-tick firing must not wait for cosmetic spin-up. Native ammo, resource costs and item identity stay authoritative.
+- No native runtime, gameplay, performance or final artistic acceptance is claimed. The arsenal remains in active production; a published study is not a completed weapon.
