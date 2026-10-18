@@ -87,3 +87,14 @@ Prefer original AoA-faithful models and animations, properly licensed dependenci
 The owner-selected [four-image gallery](https://www.curseforge.com/minecraft/customization/tacz-ars-armorer-koei/gallery) has now been inspected directly, alongside all eight weapon display/animation definitions and 36 attachment definitions in the pinned pack. Read the [detailed findings and AoA application checklist](Ars-Armorer-Direct-Study): semantic effect/delivery/modifier/capacity slots, rechargeable reserve handling, unconventional magical silhouettes, distinct blade groups and LOD authoring. Static inspection does not certify runtime behavior.
 
 The [ArsArms and IronsArms source-and-release study](Spell-Adapter-Source-and-Release-Study) now compares pinned GitHub source with the actual published JARs (17 released classes total), including impact events, stored-resource charging and workbench integration. It records preventive AoA QA requirements and keeps runtime validation open.
+
+
+## Mastercraft and Mythic animation collections
+
+Owner-selected major design references: the full BO6 Mastercraft collection and the supplied COD Mobile Mythic showcase, plus other playful COD weapons. Study distinctive inspections, transformation reveals, reactive materials, reload presentation, tracers and defeat effects.
+
+- [BO6 Mastercraft inspections](https://www.youtube.com/watch?v=qJkyqb7ycjo)
+- [COD Mobile Mythic inspections, reloads and kill effects](https://www.youtube.com/watch?v=pdK11eIggOI)
+- [Verified official examples, AoA storyboard proposals and review ledger](Mastercraft-and-Mythic-Animation-References)
+
+Video pages are verified; detailed frame review remains pending because playback buffered. Do not equate a dated showcase title with a permanently complete catalogue or copy protected game assets.
