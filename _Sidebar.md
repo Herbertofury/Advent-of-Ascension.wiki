@@ -5,6 +5,14 @@
 - [Beginner walkthrough](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Beginner-Walkthrough)
 - [Version atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Version-Matrix)
 
+### Compatibility Targets
+
+- [All mod compatibility targets and to-dos](Compatibility-Targets)
+- [Cataclysm combat and progression](Compatibility-Targets#l_enders-cataclysm)
+- [Apotheosis equipment and effects](Compatibility-Targets#apotheosis)
+- [TaCZ animated weapon integration](Compatibility-Targets#tacz-premium-presentation-without-losing-aoa-behavior)
+- [Curios and optional magic adapters](Compatibility-Targets#curios)
+
 ### Find an item or creature
 
 - [Loot tables and global modifiers · 1.21.1](https://herbertofury.github.io/Advent-of-Ascension/loot-reference.html?v=1.21.1)
