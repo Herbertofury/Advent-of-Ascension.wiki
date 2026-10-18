@@ -79,7 +79,17 @@ The generated sprite inset is a reconstruction; the separate original above is t
 
 A scan of this release's `data/aoa3` JSON files found no direct `aoa3:discharge_shotgun` reference. This does not prove there is no code-driven, creative, external-pack or other acquisition route. Do not invent a crafting recipe or label a historical route as current without verifying it.
 
-## Current modeled study: v7, still below the visual target
+## Current authoring study: v15, still unaccepted
+
+![Unaccepted Discharge v15 authoring render](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-authoring-v15-unaccepted.png)
+
+Three distinct dark muzzle housings now have narrow metallic edges and actual side openings. Visual review caught older overlapping walls behind the first vent cuts; those redundant pieces were removed. Enamel chips/roughness and quieter red chamber energy improve the authoring materials. The receiver, rear shaping and grip detail still fall short of the selected concept.
+
+The neutral-pose check reports 57,608 evaluated triangles with no flagged nonfinite, near-zero-area or negative closed-volume geometry. 297 frontal and 54 side-opening ray samples pass their defined regions. These limited checks do not certify continuous/animated clearance, hand fit, projectile paths or native gameplay. Chamber shader keys remain authoring-only. The existing capsule/four-projectile baseline is unchanged.
+
+[Editable source, rebuild chain, QA and remaining gaps](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Discharge-Authoring-Refinement.md). New geometry/materials require fresh native exports and bakes; earlier atlas studies are not automatically current.
+
+## Earlier modeled study: v7, still below the visual target
 
 ![Unaccepted Discharge v7 authoring prototype](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-sculpt-v7-prototype.png)
 
