@@ -85,6 +85,22 @@ The particle ageModifier is **not** a fixed3-tick lifetime. The inspected partic
 
 Generated concept views are illustrative; count, spacing and fit must be verified against the real mesh. The firing panels are sequence composites, not proof that all slots fire simultaneously. A volley attachment may deliberately introduce simultaneous fire as a separate declared mode.
 
+## Five- and six-emitter authored variants
+
+These are actual editable authoring models, still unaccepted as finished or playable weapons. The four-emitter base remains separate.
+
+![Five-emitter authoring study, unaccepted](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-5-stack-unaccepted.png)
+
+![Six-emitter authoring study with physical sight riser, unaccepted](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-6-stack-unaccepted.png)
+
+The taller front supports and rear manifold match the selected count. A physical riser raises the six-stack brazier, rooted fire and reticle together after review found only 0.005 authoring units of lower-reticle clearance. The corrected bound is 0.225; native first-person aim and hand fit remain untested.
+
+Independent recoil clips preserve each variant’s vertical offsets. Scoped checks cover 105/126 moving-emitter poses against the lower wing. Actual released parser classes accept eleven clips/462 keys on Java 17 and 21, and matching hardware bone contracts are checked. This does not implement damage/resource upgrades or certify native playback.
+
+The exported hardware fixtures deliberately omit vortex, plasma, fire and reticle effects shown in the authoring renders. Final materials, effects, animation integration, complete collision checks and native performance remain open.
+
+[Editable scenes, generators, clips, matching hardware files and exact evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Soul-Storm-Stack-Studies.md).
+
 ## Example numerical test fixture, not final balance
 
 This makes the upgrade intention concrete without pretending it is already implemented. Assume five pulses per emitter per second,1.5 damage per disc,2 Spirit per disc, every scheduled disc admitted,20TPS, no target mitigation or missed shots:
