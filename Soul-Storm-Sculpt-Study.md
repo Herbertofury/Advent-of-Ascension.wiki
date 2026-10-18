@@ -2,11 +2,23 @@
 
 **New authoring reconstruction · visual acceptance open · not a native TaCZ gunpack.**
 
-![Current modeled v15 authoring candidate, not native gameplay](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-hero.png)
+![Earlier v15 authoring candidate, not native gameplay](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-hero.png)
 
 [Earlier v9 sampled motion (historical)](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v9-motion.webp) · [Download editable sources, Blender files and retained v5–v9 iterations](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-reconstruction-v5-v9.zip)
 
 
+
+## v16: rooted flame, focus morph and grip correction
+
+![Unaccepted v16 authoring prototype](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v16-prototype.png)
+
+The grip is now continuous and curved; emitter proportions are rebalanced. A rooted sixteen-frame flame replaces the weak leaf-like plane. Four geometric filaments morph toward a focused reticle. A softly cleared center is an authoring experiment, not verified native aim alignment.
+
+QA caught and corrected integer-valued focus snapping and a collapsing intermediate ribbon. Final focus sampling covers 101 frames and 21 distinct values, with a 0.5 midpoint. The whole active scene check covers 4,552,768 triangle samples without active degeneracy. It separately records 776 object/frame instances of explicitly zero-scale inactive authoring projectiles; those are not treated as valid native visibility.
+
+**Still rejected for complete visual/native acceptance:** planar launcher surfaces, insufficient grip/material detail, missing finished UV textures and untested native effects/play feel. The sixteen-frame atlas needs an explicit adapter rather than the older fifteen-frame helper. Blender shader and shape-key behavior is not proof of native support.
+
+[Editable v16 scene, scripts, atlas and scoped QA](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-sculpt-v16-source.zip) · [Actual reference-pack texture study](TaCZ-Texture-Direct-Study) · [Complete weapon standard](Weapon-Completeness-Standard)
 
 ## v15: sculpted clasps, inscriptions and open muzzle glow
 
