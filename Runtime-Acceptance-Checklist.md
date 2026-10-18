@@ -147,3 +147,16 @@ Current Playtest remains v93; the full-merge warning is not cleared.
 - [ ] Restore Fade/Evercron dependencies and activate the full dimension/portal/entity/progression cohort.
 
 These scoped original/reference and diagnostic checks do not clear the full-merge warning.
+
+
+## Scoped native block and seeded terrain acceptance · October 18
+
+- [x] Pass whole native compile/AP/package/server for the 78-block batch; verify 780 normal drops, 1,248 metadata cases, 308 state codecs and all 333 resource hashes.
+- [x] Enter the native client world with every owned item/visible block-state model present, including the entire new block cohort; retain vanilla hearts and every optional mode.
+- [x] Pass 524,288 legacy Random API comparisons and nested-scope/eight-worker ownership checks.
+- [x] Compare all complete arrays for 60 serial and 60 shuffled parallel chunks across all four terrain programs; inspect 7,864,320 positions with no target output drift.
+- [ ] Finish inherited material/tool/interaction and detailed visual behavior acceptance.
+- [ ] Admit native dimension/biome/portal/entity/progression and original-world equivalence; finish the remaining historical/latest union and full release gates.
+
+The dimensions remain inactive and Current Playtest stays v93. Scoped green
+checks do not certify a completed full mod or a sustained FPS objective.
