@@ -26,7 +26,7 @@ These are scoped local proofs. The production observation includes 698 rendered 
 - [x] Compile all sixteen changed Java owners against the complete actual accepted target classpath.
 - [x] Retain the first failed native Anima case and correct its empty disable-marker configuration.
 - [x] Pass 96 native exact-XP/save cases across 12 skills and 20 Anima progression/sync cases, plus native growth and pickup checks; retain the later fixture failure and keep whole-run admission open.
-- [ ] Pass the corrected complete native server gameplay fixtures.
+- [x] Pass the corrected complete native server fixtures and independent whole-JAR readback for the Extraction/Anima candidate; full natural gameplay remains open.
 - [ ] Pass the corrected complete native client and ordinary production playtest before promotion.
 - [ ] Complete later Anima variants and all Soul Power/tablet/armour consumers.
 
