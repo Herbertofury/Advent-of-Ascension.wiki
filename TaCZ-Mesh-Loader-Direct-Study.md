@@ -138,3 +138,10 @@ Display-file resolution identifies 54 referenced primary models and 54 reference
 Do not add arbitrary zero-position bones to make the check green. Calibrate actual grip transforms, normal/slim player arms, sleeves, hands throughout every animation and attachment configuration, and separate third-person/GUI placement. Native fit, player-model compatibility and collisions remain open.
 
 [Direct released-file study and implementation checklist](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/TaCZ-Hand-Anchor-Study.md) · [Exact model-role evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/tacz-hand-anchor-evidence.json) · [Structural audit and regression fixtures](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tacz-hand-anchor-study.zip)
+
+
+## Corrected v19 hardware-only transport
+
+[Source and regression evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v19-hardware-transport.zip) rebuild the opaque hardware from the winding-corrected v19 source. This is not the old v15 geometry repackaged. It includes 46,316 triangles in 10 groups, and explicitly excludes vortex, reticle and living-fire surfaces pending their native material implementation. Six constant base-color swatches are technical placeholders, not finished texture art.
+
+The actual released TML 0.1.8 baker produces 185,264 vertices. Original and compact JSON match in all 1,482,112 baked float values on Java17 and21. JSON shrank from5,119,795 to3,946,341 bytes without changing those consumed values. These are isolated data tests; no native rendering, animation, hands, gameplay or FPS acceptance is claimed.
