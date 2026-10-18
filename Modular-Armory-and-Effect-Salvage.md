@@ -93,6 +93,18 @@ Separate physical compatibility from effect compatibility. A scope needs a mount
 - Version migrations must preserve the original item and effects. Test round trips and interrupted operations.
 - Optional TaCZ, Apotheosis, magic-provider and turret adapters must declare supported versions. A native AoA model replacement alone does not make a TaCZ turret weapon.
 
+## Pinned TaCZ integration feasibility
+
+Static inspection of TaCZ commit `b482eff8c94a733ac8d0910193fca3893954027c` confirms a useful foundation, with important gaps:
+
+- [`AttachmentType`](https://github.com/MCModderAnchor/TACZ/blob/b482eff8c94a733ac8d0910193fca3893954027c/src/main/java/com/tacz/guns/api/item/attachment/AttachmentType.java) names scope, muzzle, stock, grip, laser and extended-magazine slots. Independent barrel, receiver, resource-conduit and effect-core slots are **not** present in this enum. Our broader system therefore needs its own assembly layer and adapter, rather than a promise that a stock gunpack JSON can already do everything.
+- [`AttachmentPropertyManager`](https://github.com/MCModderAnchor/TACZ/blob/b482eff8c94a733ac8d0910193fca3893954027c/src/main/java/com/tacz/guns/resource/modifier/AttachmentPropertyManager.java) registers aim, recoil, silence, weight, movement and other game modifiers. It provides property-change event/caching integration points; this is a candidate bridge to validate, not an implemented AoA bridge.
+- [`AttachmentCacheProperty`](https://github.com/MCModderAnchor/TACZ/blob/b482eff8c94a733ac8d0910193fca3893954027c/src/main/java/com/tacz/guns/resource/modifier/AttachmentCacheProperty.java) aggregates attachment properties into cached values and clears temporary modifier lists. Reuse compatible mechanisms and profile the actual call sites instead of adding another repeated scan.
+
+The proposed architecture is an AoA assembly/effect contract above version-specific rendering and gameplay adapters. Preserve the native item and resource contract; expose supported TaCZ slots through that adapter and resolve authored composite models for additional parts. Do not patch the enum blindly or assume third-party packs accept new slots. Verify licenses, APIs, load order and save behavior before implementation.
+
+[Static-source receipt](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/modular-armory-tacz-source-evidence.json) lists file hashes and review limits; publication of that receipt accompanies the repository documentation update.
+
 ## Acceptance and implementation backlog
 
 - [ ] Pin AoA/TaCZ/loader versions and inventory actual native effects/resources.
