@@ -131,3 +131,12 @@ The v12 rebake fixes a modular-texture hazard: all-source projection can permane
 The Discharge reconstruction covers 143 parts and 100,160 UV loops, with zero position/UV error and maximum corner-normal vector error 0.00033557. Previous assembled v11 checks remain valid only for their stated scope; they do not prove isolated color ownership. Native material binding, mip safety, animation and final texture art remain unaccepted.
 
 [Explanation and evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Texture-Owner-Isolation.md) · [Corrected source/maps and regression bundle](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-texture-owner-isolation-study.zip)
+
+
+## Local CPU reconstruction result
+
+A separate local TripoSR trial successfully exported and reopened a 10,272-triangle Discharge reference mesh. It remains rejected as a finished weapon: blurred colors, soft edges, invented hidden geometry and absent moving-part ownership still fail the visual and gameplay requirements. The editable authored source and selected concept remain authoritative.
+
+[Full trial, provenance and rejection reasons](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Local-CPU-Reconstruction-Study.md) · [Reproducible wrappers and reference meshes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/local-cpu-weapon-reconstruction-study.zip)
+
+![Unaccepted CPU reconstruction, reference only](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-cpu-reference-unaccepted.png)
