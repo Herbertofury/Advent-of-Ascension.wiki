@@ -14,6 +14,8 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 [Search all 228 first-target weapon implementations](Weapon-Implementation-Map): actual class chains, declared methods and source hashes. Structural coverage is not finished model/gameplay coverage.
 
+[Reusable Java presentation core](Weapon-Presentation-Core): sight timing, branch-aware cosmetic events and bounded game-time emission. Pure-core tests pass; native integration and visual acceptance remain open.
+
 ## Explore the weapon profiles
 
 | Weapon | Read the original behavior and proposed upgrade |
