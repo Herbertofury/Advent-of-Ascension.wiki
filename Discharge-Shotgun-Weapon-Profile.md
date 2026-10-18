@@ -89,6 +89,16 @@ The neutral-pose check reports 57,608 evaluated triangles with no flagged nonfin
 
 [Editable source, rebuild chain, QA and remaining gaps](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Discharge-Authoring-Refinement.md). New geometry/materials require fresh native exports and bakes; earlier atlas studies are not automatically current.
 
+
+
+### v15-based texture and recoil exports
+
+The new owner-isolated export includes base color, emission color and linear roughness maps for 142 parts. Rest-pose position/UV reconstruction errors are zero; corner-normal vector error remains below 0.000336. The chamber is frozen at the source frame and its local render error remains larger than the overall image average. Normal/bump export, animated energy and native material binding remain open.
+
+Three independently owned muzzle-channel recoil clips now exist. A 340-frame authoring check covers 6,120 part transforms; actual released TaCZ parser classes accept all three clips and 111 keys on Java 17 and 21 with documented helper stand-ins. This does not prove native playback, bone binding, hand clearance or firing behavior.
+
+[Source, maps, editable animation and exact QA limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Discharge-Material-and-Recoil-Study.md).
+
 ## Earlier modeled study: v7, still below the visual target
 
 ![Unaccepted Discharge v7 authoring prototype](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-sculpt-v7-prototype.png)
