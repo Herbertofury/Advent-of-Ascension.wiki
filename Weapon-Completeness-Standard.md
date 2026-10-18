@@ -165,3 +165,8 @@ The initial Apoco generic long-rifle concept and v1/v2 blockouts are owner-rejec
 Every weapon needs a source-pinned origin and lore review covering upgrade lineage, environmental identity, confirmed statements, visual interpretations and unknowns. [Lore and provenance requirements](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Lore-and-Provenance.md). Both visual treatments must preserve that identity. Do not invent an official maker, material or damage effect from a visual motif.
 
 [Lore-aware validator and checklist v3](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/aoa-weapon-completeness-standard-v3.zip): 19 synthetic evidence regressions pass; unknown lore stays unknown and cannot silently become a confirmed claim. No weapon receives native or artistic acceptance from these checks.
+
+
+## Whole-arsenal scope reconciliation
+
+[What every weapon finished means](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Completion-Scope.md) reconciles the 228 first-target firearm registrations with the broader 412-registration historical census. Three class/family-matched rename candidates explain raw-ID differences; they are not automatically new weapons or verified save migrations. Later/earlier versions and other families still require reconciliation. Fully accepted native upgrades remain zero.
