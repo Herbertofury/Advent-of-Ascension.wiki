@@ -188,3 +188,17 @@ Playtest stays v93 and the full-merge warning remains.
 
 These scoped checks do not close full entity gameplay or missing-world gates.
 Current playable profiles remain v93; the full-merge warning remains valid.
+
+
+## Native generator lifecycle — October 18 continuation
+
+- [x] Compile all complete native noise/surface/lifecycle sources and preserve all existing generator registrations.
+- [x] Pass the complete native server and muted client, all 1,176 source owners and every inherited domain.
+- [x] Compare every position in 16 detached native column/prototype chunks: 1,048,576 cells, eight registered-codec round trips, eight seed-ownership rejections and caller-mutation isolation.
+- [x] Independently verify all eight new source/class owners and exact execution/capture/workload membership; reject six generated bad-result controls.
+- [ ] Finish reviewed canonical surface bindings, full native realm/biome/visual behavior, portals and complete acquisition/progression.
+- [ ] Restore and verify the whole five-fragment mob/station/Labricon-realmstone chain, preserving newer equivalents and unique older behavior.
+- [ ] Pass live-world, migration/multiplayer, Hari/equivalent-work performance and all remaining full-union release gates.
+
+Detached fixtures do not activate realms or clear the full-merge warning.
+Current playable remains v93 and game testing stays muted.
