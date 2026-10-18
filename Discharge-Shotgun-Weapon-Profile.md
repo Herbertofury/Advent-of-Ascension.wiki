@@ -115,3 +115,10 @@ Static world-space QA caught 108 degenerate triangles on four thin beveled inlay
 [Released class and asset evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-shotgun-released-evidence.json) · [Repeatable audit tool and concept prompts](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-shotgun-audit-tool-v1.zip) · [Functional upgrades](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Functional-Weapon-Upgrades)
 
 Original AoA assets and identity: Tslat and contributors. Concept work: original project exploration generated with the built-in image tool.
+
+
+## Concept-to-mesh research and rejection record
+
+[Direct trial report](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Concept-to-Mesh-Discharge-Study.md) · [Reproducible reference-volume study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-concept-mesh-study.zip)
+
+TRELLIS.2 produced preview images but its GLB export failed. The older community demo also returned empty error outputs. A separate local silhouette reconstruction improved the reference-volume silhouette, but front/oblique texture tearing, missing concavities and absent component rigging keep it rejected as a finished asset. It is not the original generated mesh. The authored v7 source and canonical concept are preserved separately. No native or artistic acceptance is claimed.
