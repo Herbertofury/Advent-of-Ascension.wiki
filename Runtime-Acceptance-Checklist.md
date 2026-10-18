@@ -98,3 +98,14 @@ The complete AoA union, multiplayer, migration, optional full-pack compatibility
 - [x] Pass complete native client, ordinary production, required Vulkan and in-place promotion of the exact candidate.
 - [ ] Prove actual player trades, natural currency acquisition and complete survival progression.
 - [ ] Reconcile original infinite restocking/experience, every historical master variant and latest master improvements.
+
+## Saved Skill Master continuation · October 18
+
+[Exact implementation, preserved choices and limits](Saved-Skill-Master-Offers-2026-10-18).
+
+- [x] Upgrade the recognized original/partial saved offers without duplicating armor rewards.
+- [x] Retain customized trades/prices, empty lists and future/unknown schemas in all nine native save/reload fixtures.
+- [x] Pass the full candidate's native client/server, inherited families, ordinary production, required Vulkan and in-place promotion.
+- [ ] Prove actual player trade screens, natural progression, remaining legacy master behavior, arbitrary user-world migration and multiplayer.
+
+The complete historical/latest union and sustained performance gates remain open.

@@ -120,6 +120,7 @@
 
 ### Restoration and testing
 
+- [Saved Skill Master offers and custom-trade preservation](Saved-Skill-Master-Offers-2026-10-18)
 - [Roaming trader coordinate audit](Roaming-Trader-Spawn-Geometry)
 
 - [Progress & evidence](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Progress)
@@ -149,3 +150,4 @@
 - [Sources & credits](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits)
 - [Repository](https://github.com/Herbertofury/Advent-of-Ascension)
 - [Official AoA](https://github.com/Tslat/Advent-Of-Ascension)
+
