@@ -120,3 +120,12 @@ At each meaningful iteration, answer these questions with evidence and specific 
 Record observation type: concept inspection, authoring render, offline animation, or native playtest. A render can establish an art defect; it cannot establish that a weapon is fun to play. Native play-feel remains untested until actual interaction is observed. A failed answer stays a tracked defect and prevents complete acceptance where relevant. Do not increase praise to match effort spent.
 
 For the full-set announcement, reconcile all 228 first-target IDs plus the separately inventoried historical/version-exclusive scope. Report exact version coverage, remaining unsupported combinations and evidence. Never announce every AoA weapon complete from the first-target count alone.
+
+
+## Reviewed per-weapon feature manifests
+
+- [Soul Storm: published v16 feature status](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-feature-status.json)
+- [Discharge Shotgun: published v3 feature status](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-shotgun-feature-status.json)
+- [Scope and reproduction notes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Feature-Status.md)
+
+All 31 rows remain visible in each manifest. Evidence points to exact files by SHA-256. Both are incomplete and fail the release-complete gate as intended; source studies, concept approval and scoped tests are not complete gameplay acceptance.
