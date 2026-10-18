@@ -40,3 +40,10 @@ Native resource loading, attachment registration, actual model rendering, transf
 The harness rejects sound-effect inputs and does not pretend to execute them. It pins every input file and refuses an empty/missing fixture set. Upstream classes and third-party JARs are fetched or supplied locally, not redistributed in the tool archive.
 
 [Earlier source-based parser checks](TaCZ-Isolated-Model-Parser-Check) · [Versioned native adapters](Versioned-Weapon-Adapters) · [Weapon authoring reproducibility](Weapon-Authoring-Reproducibility)
+
+
+## Version 2: polygon payload boundary
+
+[The native mesh route study](https://github.com/Herbertofury/Advent-of-Ascension/wiki/TaCZ-Native-Mesh-Route) adds an executed released-class test: poly_mesh is silently ignored, while an actual cuboid in the same bone survives. Java 17/21 and clean-source extraction pass. This prevents a successful parse from being mistaken for arbitrary Blender mesh support. It also records a candidate custom-geometry seam and accelerated-rendering cache risks.
+
+[Source tool v2](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tacz-released-parser-check-tool-v2.zip) · [Exact v2 results](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/tacz-released-parser-check-v2.json). The older v1 tool/results remain preserved.
