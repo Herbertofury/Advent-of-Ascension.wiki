@@ -33,3 +33,8 @@ Later Anima variants and Soul Power/tablet/armour consumers, remaining deity/dun
 ## Later same-day renderer promotion
 
 The Extraction/Anima foundation above is preserved in the current v87 renderer repair. [Renderer acceptance and limits](Renderer-Compatibility-2026-10-17) records the new exact artifact, complete member retention, native GUI state checks and still-open full-merge/performance gates. The earlier v86 profile and worlds remain intact.
+
+
+## Current Pixon spawning continuation
+
+[Whole-policy/native/production acceptance and remaining gates](Pixon-Spawning-2026-10-17). Current Playtest is updated in place; all existing world/config files and launch choices remain. This does not close the complete AoA merge.

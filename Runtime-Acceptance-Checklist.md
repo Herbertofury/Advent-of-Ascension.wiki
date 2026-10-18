@@ -69,3 +69,8 @@ earlier development-seed qualification does not apply to this clean run; the old
 failure and original worlds are retained. Save migration, representative full
 content, raster parity, multiplayer, the whole merge and 2,000 FPS remain open.
 [Receipt hashes and limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/renderer-compatibility-2026-10-17.json).
+
+
+## Current Pixon spawning continuation
+
+[Whole-policy/native/production acceptance and remaining gates](Pixon-Spawning-2026-10-17). Current Playtest is updated in place; all existing world/config files and launch choices remain. This does not close the complete AoA merge.
