@@ -108,6 +108,9 @@
 
 <details><summary>Optional weapon upgrade</summary>
 
+- [Modular armory, handling and effect salvage](Modular-Armory-and-Effect-Salvage)
+- [Weapon physics and speculative technology](Weapon-Physics-and-Speculative-Technology)
+
 - [Premium weapon overhaul](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Overhaul)
 - [Gun mods and authoring references](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Reference-Library)
 - [Weapon upgrade checklist](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Upgrade-Backlog)
