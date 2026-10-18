@@ -1,5 +1,14 @@
 # Discharge Shotgun — a close-range explosive scattercaster
 
+## Owner-selected visual target
+
+![Approved Discharge Shotgun concept target](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-shotgun-owner-target-v1.png)
+
+The owner explicitly selected this design as the target for a close, high-quality model realization. Match the silhouette, proportions, red/white/dark materials, central energy chamber, grip, raised capacitor forms and muzzle details. Preserve A as the core design and develop the depicted B/C configurations as separately documented craftable variants. Concept approval does not approve any model or runtime behavior.
+
+Every variant needs the [full weapon feature package](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Completeness-Standard): projectile/tracer/muzzle/impact/decal/death art and implementation, crafting, attachments, textures, animation, audio and independent concept-fidelity/native QA. Keep the exact-version original baseline below; proposed energy-looking visuals do not silently rewrite its resource or damage rules.
+
+
 **Baseline: AoA 3.7.1 / Minecraft 1.20.1. Released-file analysis and upgrade concepts; native upgraded weapon not yet accepted.**
 
 ## What it actually does
