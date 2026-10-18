@@ -7,6 +7,12 @@
 
 [Concept art](Soul-Storm-Art-Direction) · [Functional upgrade policy](Functional-Weapon-Upgrades) · [Attachment gallery](Attachment-Concept-Gallery)
 
+## Lore and material provenance
+
+The pinned infusion recipe uses a Blaster Frame, two Ghoulasm entries, three Ghostly Powder entries and the Ghastly ingot tag. Ghoulasm appears in the packaged Greckon world loot table; spectral creature tables reference Ghostly Powder. Preserve this haunted material identity in both visual treatments. Original maker and artist intent remain unknown, and retained world data is not proof of current dimension availability.
+
+The soul-flame sight and plasma-disc treatment are our adaptations. They must not erase the original Spirit resource or be misrepresented as original projectile visuals. [Recipe, ingredient provenance and evidence boundaries](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Soul-Storm-Lore-and-Materials.md).
+
 ## What the original weapon is and does
 
 Soul Storm is a Spirit-powered rapid-fire blaster. Its identity is a compact indigo/cyan weapon with a circular side motif and a striped emitter stack. It fires SoulStormEntity projectiles, rather than conventional bullets or the newer generic straight beam path. The original projectile renderer produces a cluster of cyan and blue sparkler particles; it does not draw the large plasma-disc mesh imagined for our upgrade.
