@@ -2,7 +2,7 @@
 
 **Original engine-independent Java source · compiled and tested on Java 17/21 · native integration pending.**
 
-[Download the consolidated source package](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/weapon-presentation-core-v2.zip) · [Exact test output and archive hash](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/weapon-presentation-core-v2-tests.json).
+[Download current v4 source and tests](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-presentation-core-v4.zip) · [Historical v2 test output and archive hash](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/weapon-presentation-core-v2-tests.json).
 
 This brings four reusable presentation primitives into one package. It does not contain a Minecraft mod entry point or native hooks, and is not a file to put in the Mods folder. Earlier standalone studies remain available for provenance.
 
@@ -12,6 +12,12 @@ This brings four reusable presentation primitives into one package. It does not 
 | ImpactVisualLedger | Bounded cosmetic event identity with separate weapon/projectile branches, actor/weapon/world separation | Finite window; evicted events can be accepted again; never server damage validation |
 | EmissionClock | Per-emitter game-time scheduling, duplicate-timestamp suppression, visibility rebasing and bounded stall recovery | Cosmetic requests only; production visual budgets and native particle pools remain unvalidated |
 | FrameVisibilitySet | Pre-bound discrete frame visibility, duplicate-part validation, no-op repeated selections and explicit disposal | Native bone binding and pass ownership remain adapter responsibilities; discrete frames do not implement crossfade |
+
+## v4: verified authoring timing
+
+[Current source, tests and timing receipt](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-presentation-core-v4.zip). Inspection of the actual Soul Storm scene confirms 60 fps with fps_base 1, and the atlas index changes every four authoring frames. The correct sixteen-cell rate is 15 cells/second, with a 16/15-second cycle. All 64 sampled indices match the expected four-frame holds.
+
+The earlier v3 six-cell/second duration was an assumption and did not match this scene. v4 corrects that default; the legacy fifteen-frame/two-second option stays unchanged. The JVM timing test now receives the expected cycle from the actual authoring receipt. All five suites pass on Java17/21, including a clean ZIP extraction. Native rendering, game-clock binding and artistic loop review remain open.
 
 ## v3: explicit atlas layouts, including the new rooted fire
 
