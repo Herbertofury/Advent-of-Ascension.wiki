@@ -91,3 +91,16 @@ A 2048×2048 atlas preserves the original reservoir texture and all 15 flame cel
 ![Offline Blender reconstruction from actual exported JSON and atlas, not native Minecraft](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-transport-roundtrip.png)
 
 This **offline Blender roundtrip** rebuilds meshes from the exported JSON and samples the packed atlas. It preserves recognizable component placement and textured core/flame, while clearly showing the flatter generic materials and faceting. It is not a native TML screenshot or visual acceptance. The import reverses the authoring coordinate transform; it does not emulate the complete Minecraft model stack. [Reproduction script](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/render-soul-storm-transport-roundtrip.py).
+
+
+### Separate emitter recoil clips
+
+![Offline reconstruction of exported geometry plus source-sampled recoil clips; not Minecraft footage](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-transport-recoil.webp)
+
+Four nonlooping clips now separately address each emitter’s body and illuminated mesh-bone pair. The actual released TaCZ 1.1.8-hotfix2 animation parser accepts **4 clips / 168 position keys** on Java 17 and 21. Each clip starts/ends at zero and matches existing exported bone names; no root or unrelated emitter motion is included.
+
+The clips sample the original Blender curves at quarter-frame intervals. Per-clip presentation duration is 5/60 seconds, peak displacement 1.12 model units, and maximum linear approximation error is below 0.012 model units over 201 comparison samples. This does not set the weapon’s firing rate. The preview reconstructs exported geometry and sequentially schedules these clips in Blender, with a pause at the end; core/flame animation and projectile effects are not part of this transport preview.
+
+**Integration gate:** choose one emitter only after an authoritative successful shot, deduplicate repeated events, and retain authoritative resource cost/cadence. Do not trigger all four clips from a single shot or advance on blocked input. Native animation playback, hands, cancellation, shot networking and in-game QA remain open.
+
+[Recoil clips, source sampler and scoped evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-recoil-transport-v1.zip) · [Offline motion reconstruction script](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/render-soul-storm-recoil-roundtrip.py)
