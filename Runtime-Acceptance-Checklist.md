@@ -127,11 +127,23 @@ These marks do not certify complete gameplay equivalence or the full historical/
 [Exact source/compile scope and open gates](Snapshot-Whole-Programs-2026-10-18).
 
 - [x] Bind source candidates to all 4,043 original classes and retain all 9,066 original archive entries.
-- [x] Compile all 74 original terrain/structure programs and three native API adapters against the complete accepted target classpath.
-- [x] Account for all 49 block fields, 13 implementation owners, 52 textures and original animation metadata.
+- [x] Compile all 249 original terrain/structure programs and three native API adapters against the complete accepted target classpath.
+- [x] Account for all 79 block fields, 23 implementation owners, 89 textures and original animation metadata.
 - [ ] Admit canonical native block bindings and complete physics/render/drop behavior.
 - [ ] Activate and verify the entire native dimension/portal/entity/progression cohort.
 - [ ] Finish the historical/latest union, migration, multiplayer, compatibility and sustained-performance gates.
 
 Source availability and diagnostic compilation are not gameplay acceptance.
 Current Playtest remains v93; the full-merge warning is not cleared.
+
+
+## Original Snapshot native reference and whole block candidate · October 18
+
+- [x] Run unchanged original Snapshot on its actual native server: all 29 registered worlds load, 200 ticks, clean close.
+- [x] Capture 79 actual original block observations and 790 normal drop queries; retain native material/sound/tool/silk observations.
+- [x] Compile all 257 changed target source files, including 78 new block registrations and the complete terrain/structure cohort.
+- [x] Verify all 333 resource members, recursive native dependencies and 149 declared model states without altering original texture/animation bytes.
+- [ ] Pass full native target callback/state comparisons, whole build and client baking.
+- [ ] Restore Fade/Evercron dependencies and activate the full dimension/portal/entity/progression cohort.
+
+These scoped original/reference and diagnostic checks do not clear the full-merge warning.
