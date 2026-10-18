@@ -6,6 +6,25 @@
 
 [Play the sampled four-emitter motion](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v9-motion.webp) · [Download editable sources, Blender files and retained v5–v9 iterations](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-reconstruction-v5-v9.zip)
 
+
+## Targeted full-detail geometry correction
+
+The original four/five/six-emitter source variants now have a separate **targeted correction** for the objects that failed world-space triangle QA. It does not reduce bevel segmentation or decimate the full-detail geometry. The unchanged original files remain available.
+
+| Emitters | Corrected objects | Collapsed triangles before → after | Evaluated triangles retained |
+|---|---:|---:|---:|
+| Four | 9 | 264 → 0 | 53,952 |
+| Five | 11 | 328 → 0 | 61,304 |
+| Six | 13 | 408 → 0 | 68,656 |
+
+All three variants pass **17 sampled scene frames**, with animation and core-UV digests unchanged. Intentionally zero-scaled projectile cues are counted separately. This is a sampled geometry fix, not continuous collision, hand, native visual or gameplay acceptance. The reviewed previews preserve the broad source design; further artistic polish remains open.
+
+| Four emitters | Five emitters | Six emitters |
+|---|---|---|
+| ![Corrected four](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-clearance-4.png) | ![Corrected five](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-clearance-5.png) | ![Corrected six](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-clearance-6.png) |
+
+[Small reproducible targeted correction](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-targeted-clearance-v1.zip) · [Complete scoped receipts](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-targeted-clearance-qa.json). This reuses v14 rather than distributing another set of packed-scene backups.
+
 ## v14: modular four, five and six emitter layouts
 
 ![Six-emitter Soul Storm authored burst](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v14-motion.webp)
