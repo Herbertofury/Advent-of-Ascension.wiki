@@ -310,3 +310,8 @@ Five exact gallery cards carry relevant source-review notices. Ghastly scan freq
 ## Whole-mod Foraging native server · October 18
 
 The full 882-recipe candidate passes native server admission and preserves every previous archive member. Complete original loot/armor/XP fixtures and actual survival mining dispatch pass; client and production checks are running. Current Playtest remains on its previously accepted artifact. [Exact scope and remaining work](Foraging-2026-10-18).
+
+
+## Foraging native/client/production acceptance · October 18
+
+The cumulative Foraging candidate now passes full native client/server, ordinary signed-in production and required-Vulkan Hari62 checks and is promoted in place to Current Playtest. Every existing world/config file remains. [Exact scope and remaining gates](Foraging-2026-10-18). The complete historical/latest union and sustained performance remain unfinished.
