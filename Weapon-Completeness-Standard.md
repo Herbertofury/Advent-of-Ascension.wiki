@@ -158,3 +158,10 @@ These checks supplement concept fidelity, real hand fit, native gameplay and per
 Start with one AAA-quality canonical concept faithful to original AoA silhouette and identity, then personally author the model and textures for both [Minecraft-fit and concept-faithful presentation](Weapon-Visual-Profiles). Both represent the same weapon and resolved build. Later attachments and craftable variants still receive their own derived art and QA.
 
 The initial Apoco generic long-rifle concept and v1/v2 blockouts are owner-rejected history. The replacement candidate preserves the compact identity; it is not native acceptance. Color resemblance alone cannot pass the visual gate.
+
+
+## 11. Lore before canonical concept approval
+
+Every weapon needs a source-pinned origin and lore review covering upgrade lineage, environmental identity, confirmed statements, visual interpretations and unknowns. [Lore and provenance requirements](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Lore-and-Provenance.md). Both visual treatments must preserve that identity. Do not invent an official maker, material or damage effect from a visual motif.
+
+[Lore-aware validator and checklist v3](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/aoa-weapon-completeness-standard-v3.zip): 19 synthetic evidence regressions pass; unknown lore stays unknown and cannot silently become a confirmed claim. No weapon receives native or artistic acceptance from these checks.
