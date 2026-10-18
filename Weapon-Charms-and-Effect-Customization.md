@@ -63,3 +63,11 @@ When an attachment is removed, preserve its saved decal layout for later reinsta
 - [ ] Run actual game tests, multiplayer tests and performance comparisons.
 
 [Alternate barrels and skins](Alternate-Barrels-and-Skins) · [Functional upgrades](Functional-Weapon-Upgrades) · [Weapon profile standard](Weapon-Profile-Standard)
+
+## Original concept exploration
+
+![Original charm and decal concepts](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/charms-and-decals-concepts-v1.png)
+
+Six original collectible silhouettes and decal/animation/glow directions. Concept art does not prove grip clearance: the illustrated hanging pennant still needs full movement and reload clearance tests on the actual model.
+
+[Actual Charmsy release study](Charmsy-Direct-Study) records the inspected pack separately from our proposed gameplay.
