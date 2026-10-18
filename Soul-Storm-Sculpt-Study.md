@@ -7,6 +7,29 @@
 [Play the sampled four-emitter motion](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v9-motion.webp) · [Download editable sources, Blender files and retained v5–v9 iterations](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-reconstruction-v5-v9.zip)
 
 
+
+## v15: sculpted clasps, inscriptions and open muzzle glow
+
+![Actual v15 modeled authoring render, not Minecraft footage](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-hero.png)
+
+The four-emitter candidate gains sculpted silver/indigo core clasps, branching cyan inscriptions, layered metal inlays, an open glowing muzzle border and a heel crest. The Soul Flame remains the default sight. This is an actual modeled/rendered revision toward the retained concept, not a generated concept passed off as finished geometry. It is still short of final artistic/native acceptance.
+
+The first muzzle glow placement was buried in the housing, so it was moved onto the visible border without filling the disc aperture. Final scoped QA checks **73 added objects / 1,704 triangles**, **69,696 sampled moving-decoration vs stationary-saddle AABB pairs**, and **16 glow-border aperture checks** with no recorded violations. New triangles pass the neutral-pose transformed-space degeneracy check. Seated decorative contact, full hand fit and continuous whole-weapon collision are separate open gates.
+
+[Reproducible v15 refinement and QA scripts](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-sculpt-v15-source.zip) · [Exact scoped receipt](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-qa.json)
+
+### Six-view inspection
+
+These inspection renders add camera-facing light; they do not represent native shading. Top/bottom framing was corrected after the first camera cropped the body. The angle-dependent flame card remains an open native-presentation issue.
+
+| Front | Rear |
+|---|---|
+| ![Front](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-front.png) | ![Rear](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-rear.png) |
+| Left | Right |
+| ![Left](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-left.png) | ![Right](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-right.png) |
+| Top | Bottom |
+| ![Top](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-top.png) | ![Bottom](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-bottom.png) |
+
 ## Targeted full-detail geometry correction
 
 The original four/five/six-emitter source variants now have a separate **targeted correction** for the objects that failed world-space triangle QA. It does not reduce bevel segmentation or decimate the full-detail geometry. The unchanged original files remain available.
