@@ -121,6 +121,8 @@ The 1.12.2 recipe explorer distinguishes 28 explicit vanilla item variants: sixt
 
 ## Divine Station weapon upgrades
 
+[All 70 illustrated 1.20.1 upgrade routes](Divine-Station-Weapon-Upgrades-1.20.1), covering 18 named kits plus Weapon Parts. This separate catalog uses released AoA3.7.1 data and checks the output-template/NBT transfer limitation. Every matching 1.20.1 recipe-browser card now links to this version-specific guide.
+
 [All 36 illustrated 1.21.1 upgrade routes](Divine-Station-Weapon-Upgrades-1.21.1), covering 17 named kits plus Weapon Parts. Check positional inputs and the configured-output component policy before upgrading customized weapons. Active acquisition remains pack-specific.
 
 ## Original trophies and gold crafting
