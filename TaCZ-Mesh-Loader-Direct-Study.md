@@ -63,3 +63,22 @@ This tool reads data only. It does not execute TML, install a mod, run a game or
 ### Editor verification boundary
 
 The cloud Blockbench web app reported “Error creating WebGL context” on launch and one ordinary reload. No successful Blockbench GUI import/export or plugin execution is claimed. Blender/offline source and schema work can continue, but an actual editor and in-game round trip remain required.
+
+
+## Executed released mesh-baker checks
+
+The exact released **PolyMesh and PolyMesh$1 class files** now pass an isolated constructor/data-baking harness on **Java 17 and Java 21**. A clean archive extraction also passes. The harness checks the official JAR SHA-512 and both class SHA-256 values before extraction; upstream bytecode and dependency binaries are not redistributed.
+
+Verified: pivot subtraction, model-unit /16 scaling, Y/V flips, normalized and pixel UVs, triangle expansion, Meshy ABCA padding, retained five-corner input length (not automatic triangulation), and invalid-index rejection. Narrow graphics/logging stand-ins replace unavailable Minecraft classes. No mod entrypoint, GPU draw, native cache upload or game session was executed.
+
+[Reproducible isolated baker harness](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tml-released-baker-v1.zip)
+
+### Soul Storm static transport fixture
+
+The corrected four-emitter LOD now exports **13 mesh bones / 20,288 triangles / 81,152 baked vertices**. Running this actual geometry through the released baker on both runtimes verifies finite attribute arrays, bounded UVs and empty GPU caches. Animated/customizable emitter domains remain separate; eight authoring projectile meshes are excluded.
+
+A 2048×2048 atlas preserves the original reservoir texture and all 15 flame cells pixel-for-pixel with four-pixel gutters. The static geometry currently maps flame frame zero. Palette colors derive from source linear base values; metallic/roughness shaders have not been translated. Source alpha-border cleanup remains open.
+
+[Static geometry, atlas, exporter and receipts](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-tml-transport-v1.zip) · [World-space geometry correction](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Soul-Storm-Sculpt-Study#v2-corrected-world-space-bevel-degeneracy)
+
+**This is not an installable gunpack.** Winding/full normal correctness, native shading/transparency, hands/aim anchors, recoil and flame animation, gameplay/resource integration, mixins, shaders/Vulkan and frame-time acceptance remain unverified. Passing the data-baker is an integration checkpoint, not a rendered-game or FPS claim.
