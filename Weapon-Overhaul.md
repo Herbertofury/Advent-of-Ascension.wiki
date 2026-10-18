@@ -1,5 +1,7 @@
 ![The Ascension Armory](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/weapon-upgrade-banner.svg)
 
+**Mandatory for every weapon:** [Complete feature, concept-fidelity and QA standard](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Completeness-Standard). All 31 feature groups require separate concept/design, implementation and QA status; no silent omissions or concept-mismatch passes.
+
 # Every weapon, elevated
 
 **Owner-approved project goal · implementation pending · no runtime performance claim.**
