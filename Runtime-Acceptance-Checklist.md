@@ -215,3 +215,11 @@ Current playable remains v93 and game testing stays muted.
 - [ ] Pass current-cohort production/Hari and equivalent-work performance plus the remaining complete living-union release gates.
 
 Current playable stays v93. These scoped native checks do not clear the full-merge warning. Every game test remains muted.
+
+## Complete temple program analysis — generated boundary fixtures
+
+- [x] Execute all five unchanged original temple classes and helper methods on 35 labelled fixtures, retaining every ordered event and final written state.
+- [x] Expand one exact shared geometry and explicit source-field bindings into all 23,410 operations; reject all four generated destructive representation controls.
+- [ ] Bind and qualify actual native blocks/spawners, complete MegaGuardian/Krasaun weapon dependencies, natural placement, station acquisition and complete survival progression.
+
+These original-bytecode fixtures do not certify original Minecraft, native world placement, full gameplay or the complete merge.
