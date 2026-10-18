@@ -2,7 +2,19 @@
 
 **New authoring reconstruction · visual acceptance open · not a native TaCZ gunpack.**
 
-![Earlier v15 authoring candidate, not native gameplay](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-hero.png)
+## v19: open energy channels, fitted grip and orientation repairs
+
+![Current v19 authoring prototype, not native gameplay](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v19-prototype.png)
+
+The latest source adds a fitted faceted heel, a swept lower receiver/guard and real side-wall openings exposing the contained energy. Runes move onto the front armor rather than floating across the new windows. It still lacks the concept’s full surface treatment and living-plasma richness; artistic acceptance remains open.
+
+A deeper audit found 36 inward-facing closed parts in the prior source. v19 corrects their winding while preserving unoriented faces, UVs, material assignments and transforms. The current closed-volume audit has no negative closed volumes. The 101-frame active-geometry check covers 5,000,400 triangle samples with no degeneracy. Open surfaces, native culling, hand fit and continuous collision remain separate gates. Earlier exports need rebuilding from corrected sources before release.
+
+The actual scene runs at 60 authoring fps and holds each atlas cell for four frames: 15 cells/second, not the earlier assumed six. The [presentation-core timing correction](Weapon-Presentation-Core) is tested against the inspected timing receipt; this is not native game-clock integration.
+
+[Current editable source and correction tools](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/aoa-authoring-corrections-v19-v7.zip) · [Surface QA findings and limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Surface-QA.md)
+
+[Earlier v15 hero retained](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v15-hero.png)
 
 [Earlier v9 sampled motion (historical)](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v9-motion.webp) · [Download editable sources, Blender files and retained v5–v9 iterations](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-reconstruction-v5-v9.zip)
 
