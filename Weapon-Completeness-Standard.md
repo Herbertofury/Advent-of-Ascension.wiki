@@ -124,8 +124,23 @@ For the full-set announcement, reconcile all 228 first-target IDs plus the separ
 
 ## Reviewed per-weapon feature manifests
 
-- [Soul Storm: published v16 feature status](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-feature-status.json)
-- [Discharge Shotgun: published v3 feature status](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-shotgun-feature-status.json)
+- [Soul Storm: published v19 feature status](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-feature-status.json)
+- [Discharge Shotgun: published v7 feature status](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-shotgun-feature-status.json)
 - [Scope and reproduction notes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Feature-Status.md)
 
 All 31 rows remain visible in each manifest. Evidence points to exact files by SHA-256. Both are incomplete and fail the release-complete gate as intended; source studies, concept approval and scoped tests are not complete gameplay acceptance.
+
+
+## 9. Source-to-export regressions that must be caught
+
+- Measure the actual authoring FPS, frame hold and atlas sequence. Do not assume a default scene rate. Test the presentation sampler against the recorded timing data.
+- Evaluate modifiers, curves and transforms before geometry checks. Triangle area and unit-normal length do not prove outward winding. Check intended closed-solid orientation and review open surfaces/culling separately.
+- Detect exact duplicated surfaces; review intended overlays instead of blindly deleting them. Stress-test the actual thin-part constructors so new inlays and indicators do not repeat old bevel-collapse defects.
+- Compare authoring and exported material appearance using matched camera, lighting, sample count and seed. Preserve procedural coordinate meaning, raw color and emission intensity. A diffuse BSDF contribution is not automatically the intended raw metallic color.
+- Preserve per-part ownership through UV packing/baking. Verify positions, UVs, material mapping, corner-normal error and controlled owner motion. A merged still image cannot pass animation ownership.
+- Turn critical measured limits into failing tests. Logging a large normal error while returning success is not a pass.
+- Prioritize texel density where detail needs it before increasing every texture. Report local error regions, memory assumptions and native limits; background-heavy image averages can hide defects.
+- Fail unsupported material/alpha/rig cases explicitly. Do not silently apply an opaque-material pipeline to transparent flame or mixed shaders.
+- Keep source revisions and evidence hashes aligned. A corrected authoring scene does not repair an older exported fixture automatically.
+
+These checks supplement concept fidelity, real hand fit, native gameplay and performance testing. They do not replace them.
