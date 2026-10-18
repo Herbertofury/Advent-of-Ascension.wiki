@@ -79,6 +79,18 @@ The generated sprite inset is a reconstruction; the separate original above is t
 
 A scan of this release's `data/aoa3` JSON files found no direct `aoa3:discharge_shotgun` reference. This does not prove there is no code-driven, creative, external-pack or other acquisition route. Do not invent a crafting recipe or label a historical route as current without verifying it.
 
+## Modeled progress: v3 remains below the visual target
+
+![Discharge v3 unaccepted authoring study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-sculpt-v3-prototype.png)
+
+Actual editable geometry now includes a stepped forward shield, thinner crown shells, an integrated notched lower plate, a rear capacitor crest and fitted grip details. Earlier solid box-like fins and handle-like lower loops failed visual review and were replaced.
+
+The model is still too simple compared with the chosen concept, particularly the rear structure, crown contour, shaped surfaces and texture work. It has no native firing/animation/play-feel acceptance. The original four-projectile/capsule behavior above remains the baseline; the three visible front channels are not a change to damaging projectile count.
+
+Static world-space QA caught 108 degenerate triangles on four thin beveled inlays. Narrowing only those bevels leaves zero degenerate triangles across 32,004 evaluated triangles. This does not certify collisions, hand fit or runtime behavior.
+
+[Editable Blender source, rebuild script, before/final QA and defect review](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-sculpt-v3-source.zip) · [Texture reference-file study](TaCZ-Texture-Direct-Study)
+
 ## Acceptance checklist
 
 - [ ] Capture original flight, entity impact and block impact in the exact release.
