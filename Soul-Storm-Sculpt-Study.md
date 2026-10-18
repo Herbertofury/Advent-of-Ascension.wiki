@@ -16,7 +16,7 @@ The requested emitter-count upgrade now has **three editable authoring variants*
 |---|---|---|
 | ![Four](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v14-4-emitters.png) | ![Five](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v14-5-emitters.png) | ![Six](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-sculpt-v14-6-emitters.png) |
 
-**What is checked:** 121 / 125 / 149 recoil samples respectively; selected emitter-envelope spacing; horizontal disc aperture clearances; 968 / 1,250 / 1,788 sampled energy-connection checks; all 15 flame-atlas cells; finite poses; zero-area mesh faces; and packed textures. The six-emitter scene also passes from a clean extraction of the published source archive. The strict runner makes Blender Python failures return a failing exit code rather than accepting stale receipts.
+**What is checked:** 121 / 125 / 149 recoil samples respectively; selected emitter-envelope spacing; horizontal disc aperture clearances; 968 / 1,250 / 1,788 sampled energy-connection checks; all 15 flame-atlas cells; finite poses; local-space zero-area mesh faces; and packed textures. See the later world-space correction below. The six-emitter scene also passes from a clean extraction of the published source archive. The strict runner makes Blender Python failures return a failing exit code rather than accepting stale receipts.
 
 **What remains open:** actual hands and aim, continuous whole-weapon collisions, richer ornament/materials, atmospheric trails, alpha cleanup, native mesh/export/shader performance, and in-game gameplay. The preview's cadence is a display fixture. Extra emitters do not yet implement a damage multiplier: the authoritative gameplay adapter must define volley, resource cost and cadence together and show those effective values to the player.
 
@@ -97,10 +97,21 @@ New v10–v12 source archive SHA-256: `612a0555cb840c40ce3ff4568b82ec4b17f94be77
 
 ![Lower-tessellation world-LOD candidate, not native gameplay](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-world-lod-candidate.png)
 
-A separate four-emitter candidate reduces **evaluated triangles from 53,952 to 25,664 (52.4%)**. The inventory includes 185 mesh-convertible objects, including curves and hidden-by-scale VFX meshes; these are not native draw calls or an FPS benchmark. The neutral-pose evaluated meshes contain no zero-area triangles in this check.
+A separate four-emitter candidate reduces **evaluated triangles from 53,952 to 25,664 (52.4%)**. The inventory includes 185 mesh-convertible objects, including curves and hidden-by-scale VFX meshes; these are not native draw calls or an FPS benchmark. The original v1 check covered local evaluated areas only; the stronger world-space correction below supersedes that geometry gate.
 
 The script lowers bevel segmentation, curve bevel resolution and selected ring topology. It leaves the original high-detail source available and preserves core-surface UV topology and animation data. The reviewed image keeps the broad silhouette and layout recognizable, while grip ribs and edge highlights visibly change. Native materials, actual distance transitions, all views/motion and frame-time behavior remain acceptance gates. This candidate does not replace the first-person default or establish visual equivalence.
 
 [Small reproducible LOD script](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-world-lod-tool-v1.zip) · [Exact per-object budget comparison](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-world-lod-budget.json). It reuses the preserved v14 archive instead of adding another duplicate packed Blender backup.
 
 For native export, prioritize the [existing TML integration route and actual Meshy schema study](https://github.com/Herbertofury/Advent-of-Ascension/wiki/TaCZ-Mesh-Loader-Direct-Study). Keep independently animated or customizable attachment domains separate, and consider merging purely rigid pieces at export to control submission cost; native batching/performance has not yet been measured.
+
+
+### v2: corrected world-space bevel degeneracy
+
+![Corrected four-emitter world-LOD authoring candidate](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-world-lod-candidate-v2.png)
+
+Export validation caught **264 collapsed world-space triangles in the original v14 body and 144 in the v1 reduced candidate**, despite their local-space area checks. Oversized bevels on eight thin cyan rune pieces and the touch inset were capped while retaining the pieces’ raw dimensions. The corrected v2 candidate has **zero collapsed body triangles at the checked neutral pose**. Its 5,376 intentionally zero-scaled projectile-cue triangles are tracked separately, not passed as valid body surfaces. This is not all-pose collision acceptance.
+
+The 53,952 → 25,664 inventory reduction, animation digest and core UV digest remain unchanged. The reviewed v2 render retains the broad layout; native rendering, first-person visual acceptance, actual hands and performance remain open. Earlier v1 files are preserved as history and superseded for export.
+
+[Reproducible v2 correction](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-world-lod-tool-v2.zip) · [Per-object v2 evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-world-lod-budget-v2.json)
