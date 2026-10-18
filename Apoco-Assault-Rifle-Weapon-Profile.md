@@ -69,3 +69,10 @@ Original AoA identity/assets: Tslat and contributors. Concept candidate: generat
 ![Side, top and front concept study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/apoco-exterior-study-v4.png)
 
 This generated sheet guides hand-authored geometry, but its views retain perspective and detail differences. It is not a validated orthographic blueprint or native model. Compare against the retained hero concept and exact original sprite. [Review and limitations](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Apoco-Exterior-Study-v4.md).
+
+
+## Local reconstruction reference
+
+The local CPU trial produced actual editable reference meshes. A 256-grid extraction reused saved scene code and produced 56,708 triangles; it still has soft detail, invented hidden surfaces and ten disconnected components that are not authored animation parts. Three faces fall below the chosen near-zero-area threshold, although none have exactly zero area. It remains unaccepted for canonical/native use.
+
+[Study and editable reference bundle](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Local-CPU-Reconstruction-Study.md). Use it for volume inspection and deliberate retopology alongside the preserved concepts, never as a finished weapon.
