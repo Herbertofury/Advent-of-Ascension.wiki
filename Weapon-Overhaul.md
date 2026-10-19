@@ -24,6 +24,9 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 ## Explore the weapon profiles
 
+[Browse the illustrated Ascension Armory](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?revision=fae99f4): searchable concept cards beside the actual released sprites, full-size artwork, source profiles and available interactive authoring studies. The gallery explicitly distinguishes design coverage from native weapon acceptance.
+
+
 | Weapon | Read the original behavior and proposed upgrade |
 |---|---|
 | Soul Storm | [Full profile](Soul-Storm-Weapon-Profile) · [Soul Flame default sight](Soul-Storm-Sights) |
