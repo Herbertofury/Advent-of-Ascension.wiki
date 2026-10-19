@@ -67,6 +67,16 @@ Keep the orange/green botanical ends, central metal structure and root-like deta
 - **Projectile and impact:** retain a recognizable orange carrot silhouette and golden/yellow trail. Pulp, petals and soil-like flecks are cosmetic unless a separate declared upgrade changes the world.
 - **Customization:** both Minecraft-fit and concept-faithful visual profiles, skins, stickers, charms, tracers, impact/decal and finisher variants remain in the full feature checklist.
 
+## Editable authoring study, still below the concept target
+
+The current original model has separated shell, collar, leaf and grip parts; a painted orange surface; a trigger pivot and recovery animation. QA caught and corrected a shifted trigger, collapsed thin geometry and inward-facing closed metal surfaces. The latest study has 49,616 evaluated triangles, with 193 sampled motion poses checked for the listed control surfaces. The released animation parser accepts its one clip on Java 17 and Java 21; this does not establish native playback, hand fit or gameplay.
+
+The body remains too uniformly segmented, the grip needs richer root/bark work, and the model still falls short of the preserved concept. **It is not an accepted final weapon or a playable gunpack.**
+
+![Current unaccepted authoring render](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/carrot-cannon-authoring-unaccepted-v12.png)
+
+[Editable source, texture, rig and scoped QA](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/carrot-cannon-authoring-study-v1.zip) · [Study details and rebuild steps](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Carrot-Cannon-Authoring-Study.md).
+
 ## A real renderer performance concern
 
 The released CarrotBallRenderer calls its base renderer, then loops eight times with two particle requests per iteration: **16 requests per render invocation**. One is SPARKLER with RGB 223,153,0 at Y+0.2; the other is FLICKERING_SPARKLER with the named yellow color at Y−0.2. This is a source-level count, not measured particles per second or a benchmark.
