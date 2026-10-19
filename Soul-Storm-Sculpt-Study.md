@@ -189,3 +189,16 @@ Export validation caught **264 collapsed world-space triangles in the original v
 The 53,952 → 25,664 inventory reduction, animation digest and core UV digest remain unchanged. The reviewed v2 render retains the broad layout; native rendering, first-person visual acceptance, actual hands and performance remain open. Earlier v1 files are preserved as history and superseded for export.
 
 [Reproducible v2 correction](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-world-lod-tool-v2.zip) · [Per-object v2 evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-world-lod-budget-v2.json)
+
+
+## Opaque grip texture and export study, v25
+
+![Actual GLB-reimported grip close-up, not native gameplay](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-grip-v25-reimport.png)
+
+The grip now has a separate **UV-mapped opaque material study**: dark indigo base color, tangent normal detail and five gently diagonal wraps. Six static grip pieces are combined into one material domain; the original v22 whole-weapon source remains preserved. The exported grip contains **1,176 triangles, one material and two embedded 1024px PNG maps**.
+
+The exported GLB was actually imported back into Blender. Its world-space triangle multiset agrees at the recorded 0.0001-unit rounding; the supported-subset preflight reports no degenerate or collapsed-UV triangles. A same-camera render comparison records mean absolute RGB difference of approximately **0.000008871** against the pre-export baked-material view. That full-frame measurement includes non-grip pixels and sampling noise; it is neither an artistic score nor native renderer proof.
+
+**Visual review remains open:** the grip still reads smoother and more rubber-like than the concept's richer hand wrapping. Heel detailing, surrounding ornament, actual player hands, native normal-map conventions and performance remain unfinished. This opaque-grip test does not validate the transparent Soul Flame or the complete weapon's materials.
+
+[Editable GLB, bake scripts and scoped evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-grip-texture-study-v25.zip) · [Machine-readable review](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/soul-storm-grip-v25-evidence.json). Regeneration reuses the existing v22 source archive rather than duplicating another complete packed weapon scene. The GLB alone is not an installable TaCZ pack.
