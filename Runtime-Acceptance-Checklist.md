@@ -263,3 +263,16 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [ ] Complete natural acquisition, active-player encounters, detailed visual behavior, player travel/UI, current Hari, migration/multiplayer and the full union.
 
 [Complete scoped evidence](Cage-Art-Canonical-Portals-2026-10-18). The full-merge warning remains valid; current playable stays v93.
+
+## Complete natural temple generation — October 18
+
+- [x] Pass complete v96k3b native compile/AP, packaging, server and muted client with every inherited domain retained.
+- [x] Generate all five complete temples through actual native chunks and verify all 23,410 final blocks and 60 spawner tiles.
+- [x] Retain the original rarity/short-circuit policies with explicit modern seeded scheduling and source-bound Haven/Borean placement.
+- [x] Preserve all prior whole-chunk and grid/guardian-region jobs while adding the independently verified rare starts.
+- [x] Compare all 25,129 server/client product members; permit only the parsed main build timestamp.
+- [x] Independently bind server and integrated-client captures, actual zero native audio and ten rejected generated bad-record controls.
+- [x] Separately pass v96j2 ordinary production/Hari Vulkan smoke with 24 GUI states and verified native master volume zero; preserve source preferences.
+- [ ] Verify current natural-generation cohort on ordinary production/Hari, active-player and underwater encounters, station acquisition, four missing realms, full survival, migration/multiplayer, optional compatibility, performance and full union.
+
+[Complete scoped evidence](Natural-Temple-Generation-2026-10-18). Current playable stays v93. The full-merge warning remains valid; no 2000 FPS or complete gameplay claim is made.
