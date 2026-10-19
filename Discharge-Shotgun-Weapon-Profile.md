@@ -169,3 +169,16 @@ An original Java core now maps accepted shot ordinals to visual emitter indices 
 The same Java 17-targeted classes passed 80,031 assertions on each of Java 17 and Java 21, including deterministic emitter-count/ordinal sweeps. These are component checks, not native gameplay tests. Native event wiring, local prediction reconciliation, animation/bone binding and multiplayer/performance verification remain open.
 
 [Implementation, reproducible checks and integration limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Confirmed-Shot-Presentation.md).
+
+
+## Current grip and surface refinement
+
+![Unaccepted Discharge authoring study with contoured grip](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-surface-study-v22.png)
+
+The latest editable study adds three shallow grip contours, matte patterned panels, a smaller branching crest and armor traces seated against the curved surface. It still needs much stronger receiver/front-assembly sculpting to match the owner concept. The thin ornament geometry is high-resolution authoring detail for later bake/LOD work.
+
+![Grip texture and comfortable control-space study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-grip-study-v21.png)
+
+The v21 trigger and guard exactly preserve the prior evaluated static geometry; 21 new parts have no static triangle-surface intersections with the trigger. V21 has 70,228 triangles; v22 has 74,132, both with zero degenerate triangles in the scoped check. This does not prove hand fit, swept animation clearance, native materials, performance or a completed weapon. Earlier export evidence does not transfer automatically.
+
+[Editable Blender scenes, input checkpoint and rebuild/QA scripts](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-grip-and-surface-study-v1.zip) · [Scope and rebuild instructions](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Discharge-Grip-and-Surface-Study.md).
