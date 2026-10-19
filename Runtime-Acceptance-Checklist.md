@@ -276,3 +276,16 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [ ] Verify current natural-generation cohort on ordinary production/Hari, active-player and underwater encounters, station acquisition, four missing realms, full survival, migration/multiplayer, optional compatibility, performance and full union.
 
 [Complete scoped evidence](Natural-Temple-Generation-2026-10-18). Current playable stays v93. The full-merge warning remains valid; no 2000 FPS or complete gameplay claim is made.
+
+## Four distinct restored worlds and complete temple spacing — October 18
+
+- [x] Pass complete v96l5c native compile/AP, packaging and server with all inherited source.
+- [x] Load all four complete restored world programs and verify 524,288 FULL-chunk/column positions and sixteen fixed-angle cases.
+- [x] Repair all 19 null canonical realmstone references; retain the stable Labricon collectible's 64-stack count and unknown data through native reload.
+- [x] Exercise all 26 portal owners and 25 entity round trips, retaining Nowhere and every existing control.
+- [x] Retain the exact prior 25 loaded levels plus all four new ones and pass 522 Charger entity/egg/attack cases.
+- [x] Verify the non-overlap policy over 800,000 chunks, preserve the original raw rarity, disclose changed final admitted density and reproduce the exact native failed pair using the existing dimension seed projection.
+- [x] Retain all five natural temples and verify full chunks in all 26 AoA dimensions plus 71 targeted structure contexts.
+- [ ] Verify this cohort's native client/GPU, ordinary production/Hari, natural station placement/playthrough, underwater encounters, original AI, player travel/UI, full survival, migration/multiplayer, optional compatibility, performance and full union.
+
+[Complete scoped evidence](Four-Restored-Worlds-2026-10-18). Current playable remains v93 and the full-merge warning remains valid.
