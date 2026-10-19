@@ -77,6 +77,10 @@ An intentional omission requires a reason and explicit owner approval. Never def
 
 Check keyframes, dense samples, extrema, transitions and known-bad regression fixtures. Sampled AABB clearance is only that; it is not continuous triangle collision proof. Inspect moving parts at normal and slow speed. Keep authored defaults, optional variants and all supported attachment combinations identifiable; disclose which combinations were actually exercised.
 
+### Native hand geometry is the reference
+
+[Released TaCZ hand-render contract](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/TaCZ-Native-Hand-Contract.md): the functional hand nodes delegate to the current player renderer. Example authoring cubes do not prove the final rendered arm dimensions. Test actual wide/slim variants, both main hands, the complete transform chain and first/third-person animation. Never shrink a proxy, hand or trigger simply to turn a clearance failure into a pass.
+
 ## 5. Performance without hiding losses
 
 Maintain high-detail and LOD sources separately. Benchmark startup, frame times and lows, memory and effects costs in comparable native scenes. Do not call fewer triangles or smaller JSON an FPS result. Preserve resource/animation/visual correctness while optimizing. Exact float32 export equivalence is useful evidence, but it is not native rendering or loading acceptance.
