@@ -68,6 +68,8 @@ World damage must respect the existing permission/game-rule path. Decorative deb
 
 ![Actual generated Apoco Rifle reference, not an in-game screenshot](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/apoco-rifle-trellis-rear.png)
 
+[Subsequent geometry and UV repair](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Apoco-Rifle-Mesh-Repair.md) removes the detected non-manifold edges and collapsed UVs while preserving the generated reference silhouette. Final concept fidelity, part ownership and native acceptance remain open.
+
 ## Completion gates
 
 - [ ] Native baseline capture: firing cadence, direct hit, explosion, ammo, flight and block/entity impacts.
