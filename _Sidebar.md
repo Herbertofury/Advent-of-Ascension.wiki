@@ -88,6 +88,7 @@
 - [Trading, prices and restocking · 1.21.1](Trading-and-Traders-1.21.1)
 - [Mining and ore generation · 1.21.1](Mining-and-Ore-Generation-1.21.1)
 - [Crafting and recipes](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crafting-and-Recipes)
+- [All 70 Divine Station upgrades, pictured](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Divine-Station-Upgrade-Atlas)
 - [1.16.5 Rune Posts and Randomizer handbook](Rune-Production-and-Randomizer-1.16.5)
 - [Crops and growth stages](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crops-and-Growth-Stages)
 - [Modern skill training](Skill-Training-Walkthrough-1.21.1)
