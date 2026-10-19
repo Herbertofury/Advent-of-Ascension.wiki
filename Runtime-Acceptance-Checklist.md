@@ -250,3 +250,16 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [ ] Verify current native client/Hari, natural acquisition, subclass-private consumers, player travel, multiplayer/migration and full-union gameplay.
 
 [Complete scoped evidence](Projectile-Save-Family-2026-10-18). Current playable stays v93; the full-merge warning remains valid.
+
+## Exact cage art and native canonical portals — October 18
+
+- [x] Pass complete v96j2 native server and muted client, retaining all 1,211 complete source recipes, original sources and inherited domains.
+- [x] Load all six exact original cage PNGs, verify each six-face sprite set/cutout layer, and complete six actual native GPU draws.
+- [x] Complete the eight living/banner native GPU draws including Mega Guardian; verify vanilla hearts and actual master volume zero.
+- [x] Exercise 21 actual native entity portal round trips and retain the specialized Nowhere lobby/player-only behavior across all 22 canonical portals.
+- [x] Retain native cooldown/configuration choices, UUID/Forge NBT, correct chunk cache keys and immutable coordinates.
+- [x] Independently compare every member of both 25,122-member native products, allowing only the main build timestamp.
+- [x] Reject ten generated bad portal records and all eleven inherited temple/projectile corrupt-result controls.
+- [ ] Complete natural acquisition, active-player encounters, detailed visual behavior, player travel/UI, current Hari, migration/multiplayer and the full union.
+
+[Complete scoped evidence](Cage-Art-Canonical-Portals-2026-10-18). The full-merge warning remains valid; current playable stays v93.
