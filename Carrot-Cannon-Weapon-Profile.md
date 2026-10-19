@@ -73,6 +73,12 @@ The released CarrotBallRenderer calls its base renderer, then loops eight times 
 
 The upgraded effect should have a separate, per-projectile game-time emission policy so repeated render passes do not create duplicate trails. Preserve the orange/yellow character and evaluate perceived richness with native captures. Pooling, batching and bounded scheduling are candidates; none has yet proved a no-loss performance improvement for this weapon.
 
+## Tested scheduling component
+
+An original per-projectile game-time clock now has 57,662 assertions passing on both Java 17 and Java 21. Repeated/stale callbacks, pauses and removed projectiles cannot request extra emissions; missed ticks are reported explicitly without an unbounded catch-up burst. This is tested standalone logic, not an installed game hook or verified FPS improvement. The test budget of 16 per tick is not visually equivalent to 16 per render invocation and still needs native density tuning.
+
+[Design and integration gates](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Projectile-Trail-Clock.md) · [Original source and repeatable tests](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/projectile-trail-clock-v1.zip).
+
 ## Still required
 
 Full concept-fidelity model and texture work; comfortable native hands; loading/inspection/firing interruption checks; projectile and impact capture; complete attachment, charm and cosmetic implementation; exact native ammo/resource behavior; crafting/progression; multiplayer/mod compatibility; measured frame/tick/memory costs. A concept image and released-file audit do not satisfy these gates.
