@@ -77,6 +77,16 @@ The body remains too uniformly segmented, the grip needs richer root/bark work, 
 
 [Editable source, texture, rig and scoped QA](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/carrot-cannon-authoring-study-v1.zip) · [Study details and rebuild steps](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Carrot-Cannon-Authoring-Study.md).
 
+## Inspect the textured model
+
+[Open the interactive authoring preview](https://herbertofury.github.io/Advent-of-Ascension/carrot-cannon-preview.html?revision=4e59c6f): orbit, zoom, inspect the 0–0.8 second clip, or disable motion. The full model has 49,616 triangles; the software fallback uses a separately reduced 15,443-triangle model with per-pixel depth testing. Its texture colors and lighting are simplified.
+
+The shared atlas preserves the original material regions without the black patches seen in rejected per-part bakes. The fallback initially showed curved-surface occlusion errors; replacing average-depth sorting with a per-pixel depth buffer corrected those in the live browser review. Recoil completion, reset, disabled motion, timeline, zoom and keyboard orbit were checked in the software path. WebGL and native Minecraft behavior remain separate, unverified gates.
+
+![Shared-atlas authoring render, not an accepted final weapon](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/carrot-cannon-shared-atlas-v17.png)
+
+[Texture/export evidence and source](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Carrot-Cannon-Texture-Transport.md) · [Editable texture transport study](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/carrot-cannon-texture-transport-v1.zip). The body and grip still need substantial concept-fidelity art work.
+
 ## A real renderer performance concern
 
 The released CarrotBallRenderer calls its base renderer, then loops eight times with two particle requests per iteration: **16 requests per render invocation**. One is SPARKLER with RGB 223,153,0 at Y+0.2; the other is FLICKERING_SPARKLER with the named yellow color at Y−0.2. This is a source-level count, not measured particles per second or a benchmark.
