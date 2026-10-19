@@ -289,3 +289,16 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [ ] Verify this cohort's native client/GPU, ordinary production/Hari, natural station placement/playthrough, underwater encounters, original AI, player travel/UI, full survival, migration/multiplayer, optional compatibility, performance and full union.
 
 [Complete scoped evidence](Four-Restored-Worlds-2026-10-18). Current playable remains v93 and the full-merge warning remains valid.
+
+
+## Native arena and complete connected-player cage pass — October 18
+
+[Exact scoped evidence](Native-Arena-And-Fog-2026-10-18). Current playable remains v93.
+
+- [x] Native v96m2 arena: all twelve rotation/mirror cases compare 25,800 original-plus-station positions.
+- [x] Actual generated Runandor arena: original altar, both guardian cages and one station with three open player neighbours.
+- [x] Original typed arena NBT, ordered entries, unknown fields and primitive bits retained.
+- [x] Actual whole connected-player cage failure recorded: all sixty cases, eighty admitted mobs, twenty-six failed cages, restored player state and unchanged game mode. This checks the test coverage, not encounter acceptance.
+- [ ] Corrected current-cohort full client accepted, including all language/assets and sixty working natural cages; v96m2/v96n failures remain failed.
+- [ ] Versioned new-natural-temple habitats accepted in native runtime, water AI and normal production/Hari. Compilation alone is insufficient.
+- [ ] Complete latest/historical union, survival, migration, multiplayer, optional compatibility and representative performance accepted; full-merge warning still valid.
