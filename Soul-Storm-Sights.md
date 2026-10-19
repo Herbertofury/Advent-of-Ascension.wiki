@@ -36,3 +36,7 @@ The lower strip illustrates animation key poses, not an actual animation clip. T
 
 
 [Controlled aiming-transition correction](Soul-Storm-Aiming-Flame-Readability) follows the flame mask through 101 sampled frames and preserves relaxed/full-focus renders. [Coordinated effect storyboard](Soul-Storm-Effects-Storyboard) covers the wider proposed feedback; both retain native acceptance gates.
+
+## Editable optional-sight study
+
+[Flame, Candle and Gem workshop](Soul-Storm-Optional-Sight-Workshop) includes the source patch, closeups, clean rebuild and preservation evidence. These authoring variants still require artistic and native acceptance.
