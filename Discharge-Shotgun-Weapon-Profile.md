@@ -1,5 +1,8 @@
 # Discharge Shotgun — a close-range explosive scattercaster
 
+
+**Quick status:** source behavior is documented; the newest grip/surface model is still an unaccepted authoring study. Native gameplay, hand fit and the full feature set remain open. Earlier texture and recoil checks apply only to their named source revisions.
+
 ## Owner-selected visual target
 
 ![Approved Discharge Shotgun concept target](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-shotgun-owner-target-v1.png)
@@ -79,7 +82,45 @@ The generated sprite inset is a reconstruction; the separate original above is t
 
 A scan of this release's `data/aoa3` JSON files found no direct `aoa3:discharge_shotgun` reference. This does not prove there is no code-driven, creative, external-pack or other acquisition route. Do not invent a crafting recipe or label a historical route as current without verifying it.
 
-## Current authoring study: v15, still unaccepted
+## Current grip and surface refinement
+
+![Unaccepted Discharge authoring study with contoured grip](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-surface-study-v22.png)
+
+The latest editable study adds three shallow grip contours, matte patterned panels, a smaller branching crest and armor traces seated against the curved surface. It still needs much stronger receiver/front-assembly sculpting to match the owner concept. The thin ornament geometry is high-resolution authoring detail for later bake/LOD work.
+
+![Grip texture and comfortable control-space study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-grip-study-v21.png)
+
+The v21 trigger and guard exactly preserve the prior evaluated static geometry; 21 new parts have no static triangle-surface intersections with the trigger. V21 has 70,228 triangles; v22 has 74,132, both with zero degenerate triangles in the scoped check. This does not prove hand fit, swept animation clearance, native materials, performance or a completed weapon. Earlier export evidence does not transfer automatically.
+
+[Editable Blender scenes, input checkpoint and rebuild/QA scripts](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-grip-and-surface-study-v1.zip) · [Scope and rebuild instructions](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Discharge-Grip-and-Surface-Study.md).
+## Acceptance checklist
+
+- [ ] Capture original flight, entity impact and block impact in the exact release.
+- [ ] Test both entity-hit explosion stages, final damage, immunity behavior and environmental rules.
+- [ ] Test single ammo check versus the four-projectile burst and all relevant enchantments.
+- [ ] Build the model, capsules, fins, comfortable hands and interruption-safe animations.
+- [ ] Make every functional module's appearance agree with its declared projectile/resource behavior.
+- [ ] Validate native export, multiplayer, saved builds, combat-mod compatibility and measured frame/tick costs.
+
+[Released class and asset evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-shotgun-released-evidence.json) · [Repeatable audit tool and concept prompts](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-shotgun-audit-tool-v1.zip) · [Functional upgrades](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Functional-Weapon-Upgrades)
+
+Original AoA assets and identity: Tslat and contributors. Concept work: original project exploration generated with the built-in image tool.
+
+
+## Confirmed-shot presentation core
+
+An original Java core now maps accepted shot ordinals to visual emitter indices while rejecting duplicate, stale, wrong-weapon and wrong-configuration events. Discharge’s proposed three visual channels remain separate from its original four-projectile burst. This component does not consume ammunition, deal damage or spawn projectiles.
+
+The same Java 17-targeted classes passed 80,031 assertions on each of Java 17 and Java 21, including deterministic emitter-count/ordinal sweeps. These are component checks, not native gameplay tests. Native event wiring, local prediction reconciliation, animation/bone binding and multiplayer/performance verification remain open.
+
+[Implementation, reproducible checks and integration limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Confirmed-Shot-Presentation.md).
+
+
+
+<details>
+<summary>Earlier authoring revisions, rejected reconstructions and technical evidence</summary>
+
+## Earlier v15 authoring and export baseline, still unaccepted
 
 ![Unaccepted Discharge v15 authoring render](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-authoring-v15-unaccepted.png)
 
@@ -123,20 +164,6 @@ Static world-space QA caught 108 degenerate triangles on four thin beveled inlay
 
 [Editable Blender source, rebuild script, before/final QA and defect review](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-sculpt-v3-source.zip) · [Texture reference-file study](TaCZ-Texture-Direct-Study)
 
-## Acceptance checklist
-
-- [ ] Capture original flight, entity impact and block impact in the exact release.
-- [ ] Test both entity-hit explosion stages, final damage, immunity behavior and environmental rules.
-- [ ] Test single ammo check versus the four-projectile burst and all relevant enchantments.
-- [ ] Build the model, capsules, fins, comfortable hands and interruption-safe animations.
-- [ ] Make every functional module's appearance agree with its declared projectile/resource behavior.
-- [ ] Validate native export, multiplayer, saved builds, combat-mod compatibility and measured frame/tick costs.
-
-[Released class and asset evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-shotgun-released-evidence.json) · [Repeatable audit tool and concept prompts](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-shotgun-audit-tool-v1.zip) · [Functional upgrades](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Functional-Weapon-Upgrades)
-
-Original AoA assets and identity: Tslat and contributors. Concept work: original project exploration generated with the built-in image tool.
-
-
 ## Concept-to-mesh research and rejection record
 
 [Direct trial report](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Concept-to-Mesh-Discharge-Study.md) · [Reproducible reference-volume study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-concept-mesh-study.zip)
@@ -162,23 +189,5 @@ A separate local TripoSR trial successfully exported and reopened a 10,272-trian
 ![Unaccepted CPU reconstruction, reference only](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-cpu-reference-unaccepted.png)
 
 
-## Confirmed-shot presentation core
 
-An original Java core now maps accepted shot ordinals to visual emitter indices while rejecting duplicate, stale, wrong-weapon and wrong-configuration events. Discharge’s proposed three visual channels remain separate from its original four-projectile burst. This component does not consume ammunition, deal damage or spawn projectiles.
-
-The same Java 17-targeted classes passed 80,031 assertions on each of Java 17 and Java 21, including deterministic emitter-count/ordinal sweeps. These are component checks, not native gameplay tests. Native event wiring, local prediction reconciliation, animation/bone binding and multiplayer/performance verification remain open.
-
-[Implementation, reproducible checks and integration limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Confirmed-Shot-Presentation.md).
-
-
-## Current grip and surface refinement
-
-![Unaccepted Discharge authoring study with contoured grip](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-surface-study-v22.png)
-
-The latest editable study adds three shallow grip contours, matte patterned panels, a smaller branching crest and armor traces seated against the curved surface. It still needs much stronger receiver/front-assembly sculpting to match the owner concept. The thin ornament geometry is high-resolution authoring detail for later bake/LOD work.
-
-![Grip texture and comfortable control-space study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/discharge-grip-study-v21.png)
-
-The v21 trigger and guard exactly preserve the prior evaluated static geometry; 21 new parts have no static triangle-surface intersections with the trigger. V21 has 70,228 triangles; v22 has 74,132, both with zero degenerate triangles in the scoped check. This does not prove hand fit, swept animation clearance, native materials, performance or a completed weapon. Earlier export evidence does not transfer automatically.
-
-[Editable Blender scenes, input checkpoint and rebuild/QA scripts](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/discharge-grip-and-surface-study-v1.zip) · [Scope and rebuild instructions](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Discharge-Grip-and-Surface-Study.md).
+</details>
