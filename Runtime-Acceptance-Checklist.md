@@ -313,3 +313,15 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [ ] Pass ordinary current-candidate production, Hari, complete survival, migration, multiplayer, optional integrations and representative performance.
 
 [Scoped acceptance and retained actual failures](Native-Temple-And-Arena-Repairs-2026-10-20). The full historical/latest union remains unfinished; these checks do not remove the full-merge warning.
+
+
+## October 20 complete temple client cohort (v96t3)
+
+- [x] Complete native server and muted connected-player client accepted; all sixty natural cages activate, admitting 132 mobs across the five original temple families.
+- [x] All 87 underwater save-choice cases, original cage artwork and native portal/effects rendering pass; all original player/config choices are restored.
+- [x] Compare all 25,170 packaged server/client members, with only the main build timestamp differing; reject generated incomplete/corrupted captures.
+- [x] Retain the ordinary production refmap failure and the next cohort's actual portal failure as failures; diagnostic replays do not certify whole-build admission.
+- [ ] Accept the corrected production-refmap cohort through a fresh whole native server/client build and ordinary production/Hari tests.
+- [ ] Complete survival, multiplayer, migrations, optional compatibility, representative performance and every remaining historical/latest reconciliation gate.
+
+[Full scoped evidence and follow-up](Native-Temple-And-Arena-Repairs-2026-10-20). Earlier unchecked entries describe their original cohorts; this section records the newer exact cohort and does not assert that the entire merge is finished.
