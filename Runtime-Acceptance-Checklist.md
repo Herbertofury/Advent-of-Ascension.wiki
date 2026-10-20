@@ -325,3 +325,13 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [ ] Complete survival, multiplayer, migrations, optional compatibility, representative performance and every remaining historical/latest reconciliation gate.
 
 [Full scoped evidence and follow-up](Native-Temple-And-Arena-Repairs-2026-10-20). Earlier unchecked entries describe their original cohorts; this section records the newer exact cohort and does not assert that the entire merge is finished.
+
+
+## October 20 production mapping cohort (v96u3)
+
+- [x] Whole native server/client accepted; all sixty natural cages and complete packaged-member conservation checked.
+- [x] Correct production refmap selection; two real ordinary startup/save/restart runs pass.
+- [x] Required Hari62 production client: twenty-four native GUI cases, movement, actual master zero, original settings/world bytes retained and temporary client removed.
+- [x] Retain and diagnose eight real native log errors, including the first observer's missed-context result.
+- [ ] Accept the next structure-entity data repair through full native/production tests.
+- [ ] Complete existing-save, multiplayer, optional integration, sustained performance and full historical/latest reconciliation gates.
