@@ -51,7 +51,7 @@ Its explosion branch requires captured attackCooldown >0.85, not >=0.85. The req
 
 ## Retained native fixture correction
 
-The first combined AoA + TaCZ native server run passed four fixtures and rejected the Electron independence assumption: writing 0.25 through NORTH changed the unkeyed attribute result from 5.0 to 0.625. Inspection of the actual capability provider confirmed that it returns one implContainer regardless of direction. The failed fixture is retained; corrected routing tests are a separate checkpoint. This does not certify ordinary client input or multiplayer behavior.
+The first combined AoA + TaCZ native server run passed four fixtures and rejected the Electron independence assumption: writing 0.25 through NORTH changed the unkeyed attribute result from 5.0 to 0.625. Inspection of the actual capability provider confirmed that it returns one implContainer regardless of direction. The failed fixture is retained. The corrected native run passed all five required server fixtures: all five registered maul attribute/durability inputs; Crystal at zero captured charge; Horizon near-full versus exact-full charge and invulnerability; Electron capability identity plus its actual inherited left-click hook using a Forge fake player; and Vulcammer at 0.85 versus 1.0 in the default non-destructive rule branch. The Electron fixture verified that the original left-click hook overwrites the shared value with captured attack strength. This does not certify ordinary client input or multiplayer behavior.
 
 ## Native acceptance still required
 
