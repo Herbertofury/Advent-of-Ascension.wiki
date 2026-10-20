@@ -109,6 +109,7 @@
 
 <details><summary>Optional weapon upgrade</summary>
 
+- [Search weapons across three releases](https://herbertofury.github.io/Advent-of-Ascension/weapon-coverage-atlas.html)
 - [All 411 first-target weapons: family coverage](All-Weapon-Family-Coverage)
 - [Effective recoil routes, not constructor guesses](Effective-Recoil-Routing-1.20.1)
 
