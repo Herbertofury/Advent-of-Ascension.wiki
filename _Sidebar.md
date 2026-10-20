@@ -113,6 +113,7 @@
 - [All 411 first-target weapons: family coverage](All-Weapon-Family-Coverage)
 - [Effective recoil routes, not constructor guesses](Effective-Recoil-Routing-1.20.1)
 - [All five mauls: charge, reach and effects · 1.20.1](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Maul%E2%80%90Inputs%E2%80%90and%E2%80%90Effects%E2%80%901.20.1)
+- [Coralstone Maul: concept, recipe and evidence](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Coralstone%E2%80%90Maul%E2%80%90Weapon%E2%80%90Profile)
 
 
 - [Modular armory, handling and effect salvage](Modular-Armory-and-Effect-Salvage)
