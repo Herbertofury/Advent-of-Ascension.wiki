@@ -27,6 +27,8 @@ Damage and knockback here are attribute additions, not guaranteed final damage o
 
 ### Coralstone Maul
 
+[Illustrated Coralstone profile: concept, exact recipe and remaining gates](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Coralstone%E2%80%90Maul%E2%80%90Weapon%E2%80%90Profile).
+
 Uses BaseMaul directly in the inspected registry. No specialized effect override is introduced by its factory. Preserve its constructor inputs and the shared input/attribute contract.
 
 ### Crystal Maul
