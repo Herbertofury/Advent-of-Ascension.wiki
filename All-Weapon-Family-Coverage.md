@@ -1,5 +1,7 @@
 # Every weapon family stays in scope
 
+[Open the searchable weapon atlas](https://herbertofury.github.io/Advent-of-Ascension/weapon-coverage-atlas.html). Filter by name, weapon family, version and linked profile. It retains all 434 raw identities across the three inspected releases.
+
 **First implementation target: Minecraft 1.20.1 / AoA 3.7.1, tested with TaCZ alongside AoA. Updated October 20, 2026.**
 
 A firearm-only list is not complete AoA weapon coverage. The pinned first-target registry has **411 weapon registrations across 13 families**. The earlier 228-row firearm map is preserved; the remaining 183 are now explicit review work, not silently omitted. A mapped registration is not a completed model, preserved behavior or accepted port.
