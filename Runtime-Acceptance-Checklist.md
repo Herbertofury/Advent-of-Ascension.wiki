@@ -335,3 +335,13 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [x] Retain and diagnose eight real native log errors, including the first observer's missed-context result.
 - [ ] Accept the next structure-entity data repair through full native/production tests.
 - [ ] Complete existing-save, multiplayer, optional integration, sustained performance and full historical/latest reconciliation gates.
+
+
+## October 20 complete template entity repair candidate
+
+- [x] Compile all three complete changed Java owners in the 1,227-recipe source candidate.
+- [x] Diagnose the initial too-narrow fixture; retain all thirty-four authored entities and cover 816 complete transform cases, including 336 unaffected-resident cases.
+- [x] Pass the exact original seed through diagnostic native replay, with the same complete observer reporting zero events instead of eight.
+- [ ] Accept the separate fresh whole server/client, production, required Vulkan and remaining complete-experience gates.
+
+The diagnostic does not replace full-build admission, and the full-merge warning remains valid.
