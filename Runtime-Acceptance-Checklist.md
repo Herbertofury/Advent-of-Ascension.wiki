@@ -302,3 +302,14 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [ ] Corrected current-cohort full client accepted, including all language/assets and sixty working natural cages; v96m2/v96n failures remain failed.
 - [ ] Versioned new-natural-temple habitats accepted in native runtime, water AI and normal production/Hari. Compilation alone is insufficient.
 - [ ] Complete latest/historical union, survival, migration, multiplayer, optional compatibility and representative performance accepted; full-merge warning still valid.
+
+
+## October 20 native arena repair
+
+- [x] Pass the complete v96r2 normal native server and five independent verifiers for the exact candidate JAR.
+- [x] Preserve all 2,149 original typed arena blocks and validate all 4,094 final positions, twelve transforms, native adjacent-chunk protection and all five original tree generators.
+- [x] Retain outside/manual tree writes, thread context cleanup and complete controlled block/entity-tag restoration.
+- [ ] Pass the current candidate muted native client and all sixty connected-player temple cages, including water movement/save choices.
+- [ ] Pass ordinary current-candidate production, Hari, complete survival, migration, multiplayer, optional integrations and representative performance.
+
+[Scoped acceptance and retained actual failures](Native-Temple-And-Arena-Repairs-2026-10-20). The full historical/latest union remains unfinished; these checks do not remove the full-merge warning.
