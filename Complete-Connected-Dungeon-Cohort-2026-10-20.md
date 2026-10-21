@@ -14,3 +14,10 @@
 - [ ] Complete the remaining historical/latest union and performance gates before clearing the full-merge warning.
 
 The existing accepted v96v2 Current Playtest is unchanged. Original-runtime observations, source composition, compiler diagnostics and complete gameplay acceptance are separate evidence states.
+
+
+### Access-dependency continuation
+
+The connected candidate adds complete original Automaton and Death Hunter dependency families, both dungeon realmstones, access drops, cavern tribute links and world-owned Death Day state. The two complete models contain 46 cuboids; all five Automaton skins and seventeen original media files remain exact. Original server observation verifies ten creature attributes and both realmstone identities. All 44 changed Java owners pass the target compiler and emit 71 classes. Full target server, muted client, survival, Hari/Vulkan and existing-save acceptance remain pending; the current playable product is unchanged.
+
+The first access-cohort server starts with both new dimensions, then stops at an inherited 26-portal test assumption. The expanded test verifies all original identities plus both new portals and their fixed lobbies. The full-merge warning remains valid. See [the scoped source/compiler record](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/dungeon-access-cohort-2026-10-20.json).
