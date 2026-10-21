@@ -107,7 +107,7 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 | Shyre Blaster | [Gold/cyan cannon identity, inherited zero-gravity parameter and five-slot infusion](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Shyre-Blaster-Weapon-Profile) |
 | Vortex Blaster | [Spirit-powered repulsion and readable vortex-focused feedback](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Vortex-Blaster-Weapon-Profile) |
 
-**Published collection snapshot, 21 October 2026:** 345 selected concept entries across 434 audited raw release-union weapon IDs, including 411 first-target IDs. These are not 434 proven distinct designs or 345 accepted models. Eighty-nine identities still have no selected concept, including recorded image-generation blocks and related references awaiting their own selection/review. No upgraded weapon has passed full native acceptance. The profile table above is a detailed-profile subset, not the complete artwork inventory.
+**Published collection snapshot, 21 October 2026:** 351 selected concept entries across 434 audited raw release-union weapon IDs, including 411 first-target IDs. These are not 434 proven distinct designs or 351 accepted models. Eighty-three identities still have no selected concept, including recorded image-generation blocks and related references awaiting their own selection/review. No upgraded weapon has passed full native acceptance. The profile table above is a detailed-profile subset, not the complete artwork inventory.
 
 ### Latest concept corrections and preserved alternatives
 
@@ -238,3 +238,7 @@ One traceable record per accepted weapon and source version: registry ID, origin
 ### Share an exact concept or filtered collection
 
 The armory now provides a permanent link inside each concept view and a link for the current search/family filters. Opening a valid weapon link restores that concept directly; unknown or unpublished IDs do not invent a profile. Slow-loading data must preserve any search or reset you make while it arrives. The collection still fetches its catalogue once and loads images lazily.
+
+### Source-matched melee revisions
+
+Six new visual studies replace the earlier Creepoid, Lelyetian, Lyonic, Noxious, Shroomic and Underworld sheets. Each is selected for its first-target Greatblade name and its later Greataxe/Ranseur/Bardiche/Partizan/Glaive name after released texture pixels, model shape and display transforms were verified equal across 1.20.1 and 1.21.1. This is six artworks serving twelve release identities, not twelve new designs. Older concepts remain linked. Shared art does not merge registry IDs or establish gameplay equivalence, save migration, final art approval or native acceptance. Fine silhouette details and grip fit remain under review.
