@@ -107,7 +107,7 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 | Shyre Blaster | [Gold/cyan cannon identity, inherited zero-gravity parameter and five-slot infusion](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Shyre-Blaster-Weapon-Profile) |
 | Vortex Blaster | [Spirit-powered repulsion and readable vortex-focused feedback](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Vortex-Blaster-Weapon-Profile) |
 
-**Published collection snapshot, 21 October 2026:** 351 selected concept entries across 434 audited raw release-union weapon IDs, including 411 first-target IDs. These are not 434 proven distinct designs or 351 accepted models. Eighty-three identities still have no selected concept, including recorded image-generation blocks and related references awaiting their own selection/review. No upgraded weapon has passed full native acceptance. The profile table above is a detailed-profile subset, not the complete artwork inventory.
+**Published collection snapshot, 21 October 2026:** 352 selected concept entries across 434 audited raw release-union weapon IDs, including 411 first-target IDs. These are not 434 proven distinct designs or 352 accepted models. Eighty-two identities still have no selected concept, covering recorded image-generation blocks, deferred related designs and one rejected design with a blocked replacement. No upgraded weapon has passed full native acceptance. The profile table above is a detailed-profile subset, not the complete artwork inventory.
 
 ### Latest concept corrections and preserved alternatives
 
@@ -242,3 +242,7 @@ The armory now provides a permanent link inside each concept view and a link for
 ### Source-matched melee revisions
 
 Six new visual studies replace the earlier Creepoid, Lelyetian, Lyonic, Noxious, Shroomic and Underworld sheets. Each is selected for its first-target Greatblade name and its later Greataxe/Ranseur/Bardiche/Partizan/Glaive name after released texture pixels, model shape and display transforms were verified equal across 1.20.1 and 1.21.1. This is six artworks serving twelve release identities, not twelve new designs. Older concepts remain linked. Shared art does not merge registry IDs or establish gameplay equivalence, save migration, final art approval or native acceptance. Fine silhouette details and grip fit remain under review.
+
+### Historical Experiment W801
+
+The 1.12.2 Experiment W801 now has its own dedicated yellow/cyan visual candidate, with twin forward prongs and distinct lower fixtures. It is not assigned the later Experiment W-801 artwork by assumption. The later release entry is unchanged. Exact proportions, native hand fit, gameplay parity and save migration remain open.
