@@ -320,3 +320,8 @@ The cumulative Foraging candidate now passes full native client/server, ordinary
 ## Skill Master acquisition continuation · October 18
 
 The cumulative master-acquisition candidate passes native client/server, ordinary signed-in production and required-Vulkan Hari checks and is promoted in place to Current Playtest. [Exact scope and remaining gates](Skill-Master-Acquisition-2026-10-18). The full historical/latest union remains unfinished.
+
+
+## Cumulative dungeon playable qualification · October 21
+
+Both existing AoA playtest profiles now use the qualified full-source dungeon build, preserving their worlds/settings and all earlier content. Complete native rendering, 28-world multiplayer, inventory restart and the actual 2,025-chunk existing-save checks pass, muted. Hunter/natural survival and the remaining full union/performance gates remain open. [Exact scope](Complete-Connected-Dungeon-Cohort-2026-10-20).

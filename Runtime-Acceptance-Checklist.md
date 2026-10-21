@@ -375,3 +375,14 @@ The complete historical/latest union and full-merge warning are not cleared by t
 ## Complete connected dungeon candidate
 
 [Full program/native-original census, corrected missing dependency and pending native qualification](Complete-Connected-Dungeon-Cohort-2026-10-20). No broader acceptance gate is cleared by these source/diagnostic checks.
+
+
+## October 21 cumulative dungeon qualification
+
+- [x] Complete native server/client and all 25,404 JAR members, preserving every old key/path.
+- [x] Verify both fixed dungeons, forty cages, nine stages and nineteen Realmshifter buybacks.
+- [x] Verify muted required-Vulkan rendering, all 28 real multiplayer worlds, inventory restart and the actual 2,025-chunk older save.
+- [x] Promote both existing playtest profiles in place without backup copies or world/config loss.
+- [ ] Complete Hunter and all natural survival/remaining union/performance gates.
+
+[Scope and evidence](Complete-Connected-Dungeon-Cohort-2026-10-20).
