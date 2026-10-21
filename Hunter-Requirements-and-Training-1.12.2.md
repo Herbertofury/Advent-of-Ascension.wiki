@@ -129,3 +129,16 @@ All 71 entries below were matched to exact released entity-registration class bi
 [Pinned official source context](https://github.com/Tslat/Advent-Of-Ascension/tree/29dd8a8a20642ee182b851e34ef58b65f68e68bf/source). Released bytes determine the inspected defaults and gates. AoA assets and designs belong to Tslat and contributors.
 
 [Combat pickups and Rage](Butchery-Innervation-and-Combat-Pickups-1.12.2) · [Skill Crystal targeting](Reward-Boxes-and-Skill-Crystals-1.12.2) · [Runtime acceptance](Runtime-Acceptance-Checklist)
+
+
+## Target-native policy acceptance — October 21
+
+These target-native checks apply to the canonical skill core, not to the entire original creature, armor or natural-survival family. Current native XP rounding and vanity boundaries take precedence for new saves; exact historical compatibility remains explicitly identified.
+
+- [x] Retain every released configuration default, with missing current actors explicitly reported.
+- [x] Verify every current native progression threshold through level 1,000 and complete progression/save/client-sync cases.
+- [x] Verify all 57 currently available later exact-class reward owners and their complete level/creative gate domain.
+- [x] Retain the complete earlier float, integer Snapshot, save, existing-skill and gate regression domains.
+- [ ] Complete fourteen unresolved later actors, original-only Hunter identities, armor and acquisition.
+- [ ] Verify the new candidate in the native rendered client, production/Hari environment, old saves and multiplayer.
+- [ ] Certify the whole Hunter family through natural survival and the full AoA living union.
