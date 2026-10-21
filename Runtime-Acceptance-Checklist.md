@@ -1,5 +1,7 @@
 # Runtime acceptance checklist
 
+> **Current overall status:** [AoA completion dashboard](Progress). This page preserves dated detailed acceptance entries; old current-build labels are historical, not the current overview.
+
 Updated 2026-10-16 from the owner's real Enderloom worktree. Advent of Ascension is created by Tslat and contributors. This page is the current implementation checklist; the player atlas remains a version-specific reference.
 
 [Current facts and receipt hashes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/current-playtest.json) · [Upstream reconciliation](Upstream-Reconciliation) · [Progress](Progress) · [Complete checklist intake](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/wiki-checklist.json)

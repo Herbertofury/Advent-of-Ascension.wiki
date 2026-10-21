@@ -8,6 +8,8 @@
 
 **Follow a checked route:** [Open the visual tutorial library](https://herbertofury.github.io/Advent-of-Ascension/tutorials.html) and filter by release, goal or topic.
 
+> **Following the complete AoA merge?** [Open the single progress dashboard: what is playable, what passed, and exactly what still remains.](Progress) Updated October 21; includes actual terrain checks in all 28 visited dimensions.
+
 ## What do you want to do?
 
 | Your goal | Start here |

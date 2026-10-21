@@ -1,337 +1,197 @@
-[Home](Home) · [Versions](Version-Matrix) · [Worlds](Dimensions) · [Systems](Systems) · [Progress](Progress)
+# Advent of Ascension · Road to the complete edition
 
-# Progress · what is proven and what remains
+![Advent of Ascension atlas](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/atlas-banner.svg)
 
-**Updated: 2026-10-18 UTC. A private owner-local playable candidate has scoped native/production acceptance; the complete historical/latest merge remains unfinished. No fabricated completion percentage.**
+**Current progress · October 21, 2026**
 
-<!-- owner-published-playtest-status-start -->
-## Latest owner-published playable update · 2026-10-18
+**Primary playable target:** Minecraft **1.20.1 · Forge 47.4.23 · Java 17**
 
-The owner's report observed at **2026-10-18T00:14:07.831188+00:00** promotes the scoped Extraction/Anima playable update. It reports native client/server and ordinary signed-in production acceptance on **Minecraft 1.20.1 / Forge 47.4.23 / Java 17**. Vanilla hearts remain default and all health modes are retained.
+> **A working development build exists. The complete historical + latest AoA merge is not finished.**
+> The full-merge warning is still accurate. It will be cleared only after the missing gameplay is implemented and tested—not because the warning was hidden.
 
-**Current reported JAR:** `f7a6a96be9632f21f172187e66a2285d9362afed6afd772d5c09a942ae84aa3e` · **146,925,257 bytes**. This supersedes the earlier foundation hash preserved below. The modified JAR remains local; this is not a new public mod download.
+[What works](#what-works-now) · [What is left](#what-still-blocks-the-complete-mod) · [World generation](#are-the-dimensions-actually-generating-terrain) · [Latest evidence](#evidence-and-how-to-read-this-page)
 
-Reported scope includes 12 skills / 96 exact-threshold cases, 20 Anima progression/sync cases, 22 original Extraction outcomes and 46 actual inventory/device interactions. The plan reports 862 source recipes, 7,592 resource selections and 24,103 artifact members, with no inherited members removed.
+## The answer in one minute
 
-**Verification boundary:** these are the owner's published local acceptance results. The documentation work here did not independently rerun the private build. The reported 1,059 render intervals and 2.33 metres of movement are a short production observation, not a full playthrough or a performance benchmark. Full historical/latest union, natural progression, multiplayer, optional-pack compatibility, migration and equivalent-work performance remain open.
+- **You can launch and explore a playable development build.** The already qualified dungeon build is installed in the existing Current Playtest and Hari/Vulkan Playtest profiles.
+- **The next Hunter update has passed real game testing.** Its complete native server/client, production save/restart, required Vulkan, multiplayer transport and selected older-save checks pass. It is still a candidate until the remaining whole-cohort promotion checks pass; the ordinary play profiles have not silently switched.
+- **All 28 registered AoA dimensions were entered in the actual multiplayer client.** Terrain is independently checked below; this is more than a registration or teleport-only result.
+- **The largest unfinished work is connected content and progression:** the remaining historical/latest reconciliation, missing Hunter actors/armor and other outstanding gameplay chains, then complete survival, compatibility and release acceptance.
+- **There is no defensible “95% done” number yet.** The final unique-feature denominator has not been fully reconciled and accepted. Builds, wiki pages, screenshots and test-case counts are not a completion percentage.
 
-[Exact pinned owner report](https://github.com/Herbertofury/Advent-of-Ascension/blob/ca2d39601659b1345e56d17e471f539d61832dbb/development/current-playtest.json) · [Living current-playtest facts](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/current-playtest.json) · [Extraction/Anima implementation report](Merge-Implementation-2026-10-17) · [Runtime acceptance scope](Runtime-Acceptance-Checklist)
-<!-- owner-published-playtest-status-end -->
+## What works now
 
-<details><summary>Earlier foundation receipt · retained verbatim, superseded by the report above</summary>
+### ✅ The whole-mod build and playable foundation
 
-The older wording below is historical. Its live links can point to newer facts; the reported current artifact above takes precedence.
+- [x] Build and run the complete selected Forge project on its real native dedicated server and rendered client.
+- [x] Compare every **25,416 JAR member** between the new server/client products; only the recorded manifest build timestamp differs.
+- [x] Retain all prior archive paths and the five complete native registry contexts in the admitted candidate.
+- [x] Pass the current client's AoA-owned model/resource warning checks with **zero missing-resource warnings**.
+- [x] Preserve vanilla hearts as the default, with the optional AoA health displays retained.
 
-## Current owner-local playable candidate · 2026-10-16
+This covers the selected target and tested content. It does not mean every feature from every historical release is already merged.
 
-The owner's Desktop Enderloom worktree has now been inspected directly and reconciled with exact local runtime receipts. **Advent of Ascension · Current Playtest** runs on Minecraft 1.20.1 / Forge 47.4.23 / Java 17. Native client/server and ordinary signed-in production rendering/movement plus server save/restart pass. Vanilla hearts remain default. [Current evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/current-playtest.json) · [Full runtime checklist](Runtime-Acceptance-Checklist) · [Upstream reconciliation](Upstream-Reconciliation).
+### ✅ Restored realms, dungeons and important regressions
 
-The exact JAR is `57fd3b10d979e7567dc404b25a90eb38bf8ff6c9ac58b348ba712fa6bd48bca8`, 146,794,782 bytes. The native-client JAR differs only in its manifest build timestamp; all program/resource members match. Full historical/latest parity, remaining Extraction/Anima/deity consumers, all progression, optional compatibility, multiplayer, save migration and performance acceptance remain open. The modified JAR and original AoA files are local, not a new public mod download. Earlier documentation-only observations below are retained as history and are superseded by this section where they describe missing local access.
+The installed cumulative dungeon build includes **Ancient Cavern and Immortallis**, their restored access/progression work, and the earlier accepted world, block, entity, skill and merchant improvements. Its native dungeon checks cover **52,416 layout cells, 40 cages, 26 merchant offers and 12 progression cases**; Realmshifter checks include all **19 original buybacks**. The new Hunter candidate retains that source lineage.
 
-</details>
+The new candidate also passes **816 template-entity cases across 34 authored entities**, including the repaired special entity anchors and 336 unchanged resident cases. These are bounded native checks, not a claim that every boss has been beaten through natural survival progression.
 
-<!-- current-documentation-status-start -->
-## Current documentation at a glance
+### ✅ The new Hunter policy core
 
-**Checked 2026-10-18 UTC.** These counts describe source-backed documentation and local documentation checks. They do not extend the separate owner-local runtime acceptance above.
+One canonical Hunter skill preserves saved state, synchronization, UI and commands. Fresh players use the current native AoA XP/vanity policy. Recognized older saves retain their historical arithmetic and existing XP without silent rescaling.
 
-| What you can use | Current coverage | Open it |
-|---|---|---|
-| Illustrated walkthroughs | 139 version-scoped routes | [Tutorial library](https://herbertofury.github.io/Advent-of-Ascension/tutorials.html) |
-| Item/block reference | 10,133 release-specific resource candidates, with explicit preview limits | [Item browser](https://herbertofury.github.io/Advent-of-Ascension/inventory-explorer.html) |
-| Crafting reference | 6,837 recipe definitions; dynamic recipes explained separately | [Recipe browser](https://herbertofury.github.io/Advent-of-Ascension/recipe-explorer.html) |
-| Compact contextual guide index | 569 links across 528 item cards; 947 recipe cards, plus specialist links added directly to newer references |  [Find an item](https://herbertofury.github.io/Advent-of-Ascension/inventory-explorer.html) |
-| Equipment | 411 modern weapon references; 204 armor records; 48 ordinary set source reviews | [Armor effects](Armor-Set-Effects-and-Activation-1.21.1) |
-| Historical firearm panels | 328 release-specific panels: 172 in 1.12.2, 78 in 1.16.5 and 78 in 1.20.1 | [Historical item browser](https://herbertofury.github.io/Advent-of-Ascension/inventory-explorer.html?v=1.12.2&family=verified) |
-| Historical archergun panels | 9 source-checked 1.12.2 arrow-firing weapons | [Ammunition and special effects](Archergun-Ammunition-and-Special-Effects-1.12.2) |
-| Historical staff panels | 57 staves, 134 base rune-cost entries, 29 custom casting gates and 800 arithmetic-model cases | [Casting and hand safety](Staff-Runes-Casting-and-Hand-Safety-1.12.2) |
-| Historical blaster panels | 56 blasters; 4,144 cost-model and 3,618 timing-model cases | [Energy and Spark exceptions](Blaster-Energy-Timing-and-Spark-Exceptions-1.12.2) |
-| Historical vulcane panels | 8 revenge-target weapons and 7 additional effects | [Revenge and effects](Vulcanes-Revenge-Targets-and-Effects-1.12.2) |
-| Historical throwable panels | 7 weapons, 2 Grenade recipes and branch-specific impact guidance | [Throws and Runic Bombs](Throwable-Weapons-Impacts-and-Runic-Bombs-1.12.2) |
-| Historical melee panels | 36 swords, 29 greatblades and 5 mauls, with distinct input labels | [Melee material inputs](Sword-Materials-and-Attack-Inputs-1.12.2) |
-| Historical weapon registration coverage | All 412 direct constructors in the checked 1.12.2 WeaponRegister method are matched to cards and portraits | [Exact census](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/historical-weapon-census-1.12.2.json) |
-| Illustrated historical weapon tables | 412 inline source-model portraits across 13 family guides | [Historical gun table](Gun-Constructor-Inputs-and-Recoil-1.12.2) |
-| Worn armor previews | 48 ordinary set studies plus 18 special/standalone studies | [Armor Atelier](https://herbertofury.github.io/Advent-of-Ascension/armour-gallery.html) · [Special helmets](Special-Armor-and-Skill-Helmets-1.21.1) |
-| Trading | 363 candidate definitions for 1.12.2, 207 for 1.16.5 and 55 for 1.21.1; Herald contexts resolve to four or five offers | [Trading Desk](https://herbertofury.github.io/Advent-of-Ascension/trade-explorer.html) |
-| Modern loot | 1,315 table resources and 25 global modifier definitions | [Loot reference](https://herbertofury.github.io/Advent-of-Ascension/loot-reference.html?v=1.21.1) |
-| Version-aware fish meal planner | 113 food entries across four pinned releases; 26,103 bounded saturation cases | [Plan a meal](https://herbertofury.github.io/Advent-of-Ascension/fish-food-planner.html) |
-| Movement and void recovery | 3 utility behaviors, 4 item references, exact artifact recipe and bounded safety models | [Equipment and limitations](Movement-and-Void-Recovery-Utilities-1.21.1) |
-| Books and starter recovery | 7 declared books, 53 English entries/190 page definitions, integration and language troubleshooting | [Books and recovery](Books-Lore-and-Blank-Realmstone-Recovery-1.21.1) |
-| Controls and client presentation | 4 key defaults, 15 settings and 4 exact enum lists | [Controls and HUD](Controls-HUD-and-Client-Settings-1.21.1) |
-| Multiplayer boss rewards | 4 allocation modes, 32 health cases and 800 scoped copied-stack checks | [Rewards and inventory safety](Nowhere-Boss-Rewards-and-Multiplayer-Scaling-1.21.1) |
-| Local-JAR Observatory | 130 geometry resources independently checked; bounded entry reads, latest-request-wins selection and keyboard controls | [Local archive guide](Model-Observatory-Local-Archives-and-Troubleshooting) |
-| Creature spawn checks | 18 Overworld and seven Precasia creature panels; 348 custom-branch cases for Precasia | [Height and habitat gates](Precasia-Habitat-and-Height-Checks-1.21.1) |
-| Shared viewer checks | Three synchronized software renderers; 4,848 unchanged command traces; bounded cache and drawing-failure tests | [Renderer architecture](Model-Viewer-Architecture-and-Checks) |
-| Interactive plant states | 18 plants, 179 explicit states and 14 transparent Thorny states; fixed per-plant scale | [Compare plant states](Interactive-Plant-Growth-States-1.21.1) |
-| Interactive block models | 1,026 JSON-element item-model references; 17,537 quads in 33 on-demand chunks; 183 explicit exclusions | [Explore block models](Block-Model-Coverage-1.21.1) |
-| Interactive workstations | 7 static item meshes, 240 quads and 14 source textures; orbit controls and keyboard views | [Inspect in 3D](Interactive-Workstation-Models-1.21.1) |
-| Reading routes | 4 release-specific six-stop routes; browser-local reading checklists | [Choose a route](Reading-Routes-and-Local-Checklists) |
-| Local documentation validation | 228 checks passing; not Minecraft game tests | [Test receipt](https://herbertofury.github.io/Advent-of-Ascension/documentation-regression-suite.json) |
+- [x] Current policy: all **1,000 threshold levels**, **4,000 progression/save/sync cases**, **11,400 attack gates** and **57 registered later reward owners**.
+- [x] Older behavior: **3,200 float-XP cases**, **2,800 Snapshot integer cases**, **8,400 older gates** and all **112 preceding skill-boundary cases** retained.
+- [x] Native client, ordinary production, required Hari/Vulkan and the selected prior-save check pass for this exact candidate.
+- [ ] The complete Hunter family: remaining actors, armor, acquisition, interaction coverage and natural progression.
 
-### Recent useful additions
+[Hunter implementation and limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/HUNTER-POLICY-NATIVE-ADMISSION-2026-10-21.md)
 
-- [Portable artifice](Portable-Artifice-Anvil-and-Respawn-1.21.1): Temporal Anvil menu behavior, Anchoring Crystal start/completion gates, vanilla fallback limits and explicit acquisition gaps.
-- [Special pickaxes](Special-Pickaxes-Charging-and-Mining-Safety-1.21.1): eight effects, four illustrated recipes, Spirit charging, area-mining safety and verified bundled random-helper bounds.
-- [Overworld spawn checks](Overworld-Spawn-Checks-1.21.1) and [Precasia habitat gates](Precasia-Habitat-and-Height-Checks-1.21.1): 25 creature panels with exact height/light/chance limits and labeled custom branches.
+### ✅ Real rendering, multiplayer and one existing save
 
-<details><summary>Earlier illustrated topic guides</summary>
+- [x] **24 actual OpenGL + 24 actual required Vulkan overlay cases**, with graphics state restored.
+- [x] Ordinary server starts, saves and restarts cleanly.
+- [x] A signed-in multiplayer client visits **all 28 registered AoA dimensions**; inventory survives dedicated-server save/restart/rejoin.
+- [x] The new build natively reads all **2,025 chunks** of the selected older playable save and opens its test copy under required Vulkan; all **69 original source files** stay unchanged.
+- [x] Every automated client starts muted; actual native master volume is verified at **zero**. Normal player audio choices and all audio assets remain.
 
-- [Herald banner exchanges](Undead-Herald-Banner-Exchanges-1.12.2): 22 conditional and four common offers, 26 illustrated banners and a realm-aware Trading Desk.
-- [Historical farming](Crop-Growth-Planting-and-Harvesting-1.12.2): 16 crops, 128 growth-state previews and checked planting/harvest rules. [Seed acquisition](Finding-Seeds-and-Starting-a-Farm-1.12.2) connects exact recipes, loot references, trades and callbacks while keeping Thorny Plant Seeds unresolved.
+The selected save is not every possible world, and transport/render checks are not a complete multiplayer survival playthrough. **A sustained 2,000 FPS result has not been established.**
 
-- [Resolved historical declarations](Registered-Blocks-and-Items-1.12.2): 34 restored entries, six crystal-block model repairs and exact-ID aliases that preserve existing links.
+## Are the dimensions actually generating terrain?
 
-- [Historical 1.12.2 guns](Gun-Constructor-Inputs-and-Recoil-1.12.2): 78 exact constructor references, lazy item panels, source portraits, recoil-field behavior and the AoA hardcoreMode damage branch.
+**Yes, in the tested areas of all 28 registered dimensions.** This is now checked beyond simply entering each world:
 
-- [Historical Exp Flask](Exp-Flask-Storage-and-Recovery-1.12.2): automatic orb capture, inventory priority, withdrawal tiers, actual empty/filled textures and float storage/capability limits.
+1. The whole-build native generation test produces **56 FULL chunks**, two per registered dimension, and inspects complete block-state counts.
+2. A separate read-only inspection of the **actual saved multiplayer world** reads **252 FULL chunks**: the nine chunks around each actual dimension visit.
+3. Every visited area contains generated non-air terrain or its intended structure content. Saved block and biome palettes are read, and the source world files remain unchanged.
 
-- Inventory cards connect historical skills, crafting, recovery and modern special tools to their checked guides: 569 exact links across 528 cards, with a 11,980-byte inline index and no additional requests.
+Nowhere and dungeon dimensions can intentionally have empty space outside their authored structures. That is preserved; the test does not manufacture land to hide missing generation.
 
-- [Historical realmstone challenges](Realmstone-Progression-and-Challenges-1.12.2): 23 illustrated destination stones, exact acquisition predicates, two recipes and consumption/timing warnings.
+**Still open:** original-versus-target terrain shape, complete biome/ore/structure/decorator parity, more seeds and exploration distances, natural portal/key acquisition and return travel. Non-empty terrain alone does not close those checks.
 
-- [Historical skill availability](Historical-Skill-Training-and-Availability-1.12.2): all 15 skill routes, clear inactive/retained limits, and a bounded direct-reference audit across 3,451 released AoA classes.
+<details>
+<summary><strong>Expand all 28 checked dimensions</strong></summary>
 
-- [Companion abilities](Minion-Abilities-and-Choosing-Companions-1.12.2): 22 minion comparisons and bestiary summaries, status effects, healing, utility interactions and movement limits.
+- **Abyss** — 9 nearby FULL production chunks; 575,235 saved non-air block states; 2 separate native generation chunks.
+- **Ancient Cavern** — 9 nearby FULL production chunks; 6,097 saved non-air block states; 2 separate native generation chunks.
+- **Barathos** — 9 nearby FULL production chunks; 170,237 saved non-air block states; 2 separate native generation chunks.
+- **Candyland** — 9 nearby FULL production chunks; 159,960 saved non-air block states; 2 separate native generation chunks.
+- **Celeve** — 9 nearby FULL production chunks; 74,186 saved non-air block states; 2 separate native generation chunks.
+- **Creeponia** — 9 nearby FULL production chunks; 146,806 saved non-air block states; 2 separate native generation chunks.
+- **Crystevia** — 9 nearby FULL production chunks; 180,841 saved non-air block states; 2 separate native generation chunks.
+- **Deeplands** — 9 nearby FULL production chunks; 231,905 saved non-air block states; 2 separate native generation chunks.
+- **Dustopia** — 9 nearby FULL production chunks; 139,448 saved non-air block states; 2 separate native generation chunks.
+- **Ethereus** — 9 nearby FULL production chunks; 13,476 saved non-air block states; 2 separate native generation chunks.
+- **Everland** — 9 nearby FULL production chunks; 16,721 saved non-air block states; 2 separate native generation chunks.
+- **Gardencia** — 9 nearby FULL production chunks; 170,228 saved non-air block states; 2 separate native generation chunks.
+- **Greckon** — 9 nearby FULL production chunks; 210,352 saved non-air block states; 2 separate native generation chunks.
+- **Haven** — 9 nearby FULL production chunks; 84,788 saved non-air block states; 2 separate native generation chunks.
+- **Immortallis** — 9 nearby FULL production chunks; 4,151 saved non-air block states; 2 separate native generation chunks.
+- **Iromine** — 9 nearby FULL production chunks; 170,111 saved non-air block states; 2 separate native generation chunks.
+- **Labricon** — 9 nearby FULL production chunks; 53,496 saved non-air block states; 2 separate native generation chunks.
+- **Lborean** — 9 nearby FULL production chunks; 884,703 saved non-air block states; 2 separate native generation chunks.
+- **Lelyetia** — 9 nearby FULL production chunks; 121,610 saved non-air block states; 2 separate native generation chunks.
+- **Lunalus** — 9 nearby FULL production chunks; 13,977 saved non-air block states; 2 separate native generation chunks.
+- **Mysterium** — 9 nearby FULL production chunks; 179,654 saved non-air block states; 2 separate native generation chunks.
+- **Nowhere** — 9 nearby FULL production chunks; 29,118 saved non-air block states; 2 separate native generation chunks.
+- **Playtopia** — 9 nearby FULL production chunks; 44,174 saved non-air block states; 2 separate native generation chunks.
+- **Precasia** — 9 nearby FULL production chunks; 287,933 saved non-air block states; 2 separate native generation chunks.
+- **Precasia Backup** — 9 nearby FULL production chunks; 283,211 saved non-air block states; 2 separate native generation chunks.
+- **Runandor** — 9 nearby FULL production chunks; 229,083 saved non-air block states; 2 separate native generation chunks.
+- **Shyrelands** — 9 nearby FULL production chunks; 116,548 saved non-air block states; 2 separate native generation chunks.
+- **Vox Ponds** — 9 nearby FULL production chunks; 112,490 saved non-air block states; 2 separate native generation chunks.
 
-- [Creation minions and forge](Creation-Minions-Slabs-and-Forge-1.12.2): 22 illustrated minions,21 slab recipes, summon/sacrifice values on bestiary cards and checked spawn/ownership test targets.
-
-- [Expedition training](Expedition-Sprinting-Bonuses-and-Falls-1.12.2): grounded sprint timing, three selectable bonuses, twenty XP tiers, fall multipliers and armor/configuration test targets.
-
-- [Hunter requirements and training](Hunter-Requirements-and-Training-1.12.2): 71 illustrated released defaults, bestiary level/XP sorting, and distinct attack, death-XP and ordinary-drop checks.
-
-- [Butchery and Innervation](Butchery-Innervation-and-Combat-Pickups-1.12.2): temporary pickup models, checked combat gates, Rage criticals, health tiers and displayed-level XP boundaries.
-
-- [Pixon harvest rewards](Infusion-Pixon-Harvesting-and-Stones-1.12.2): sixteen illustrated interaction rewards and their XP now open directly inside eight bestiary cards, sharing the existing on-demand loot cache.
-
-- [Historical Runation shrines](Runation-Rune-Shrines-and-Inputs-1.12.2): exact four-post layout, fourteen illustrated tiers, input-rune recipes and destructive practice/post-removal warnings.
-
-- [Exact recipe links](Crafting-and-Recipes): all 6,837 recipe cards can be shared individually; historical enchantment names are clearer and neighboring search matches stay distinct.
-
-- [Historical Infusion crafting and enchanting](Infusion-Table-Crafting-and-Enchanting-1.12.2): all 386 shipped recipes, 37 enchantment families, exact slot layout and visible recipe-browser requirements.
-
-- [Worlds and travel atlas](Dimensions): 24 comparison identities, 22 code-era declarations and exact 21/7/10 data-definition counts, with biome references and travel links kept release-specific.
-- The larger how-to coverage now uses **11,980 inline bytes** for inventory links and **8,461 bytes** for recipe links. Common wiki prefixes are stored once; links are decoded once with no extra requests. Existing associations are preserved. These are payload measurements, not measured Minecraft FPS gains.
+These are actual observed counts for the tested regions, not unique-content totals or a guarantee that every biome and structure is complete.
 
 </details>
 
-### What still prevents a “complete AoA” claim
+## What still blocks the complete mod?
 
-1. Full historical/latest content parity, later Anima and Soul Power/tablet/armour consumers, and remaining deity/dungeon chains, as scoped by the owner-published acceptance report.
-2. Authentic 1.7.10 visual coverage and the explicit 1.20.1 renderer/placeholder gaps. Historical reference images are not repaired modern runtime models.
-3. Unresolved acquisition and activation routes, including modern Petal progression and the inspected Rosidian/Spaceking summon paths.
-4. Target-build acceptance for the recorded source findings, including equipment transitions, storage/delivery, multiplayer, saves, compatibility and measured performance.
+These are the **seven remaining work packages**, not seven equally sized tasks. Each needs its own implementation and acceptance evidence.
 
-[Runtime checklist](Runtime-Acceptance-Checklist) · [Version matrix](Version-Matrix) · [Render limits](Render-Coverage) · [Source findings](Source-Findings-and-Fixes) · [Restoration roadmap](Roadmap)
-<!-- current-documentation-status-end -->
+### 1 · Finish the historical + latest content reconciliation
 
-<details><summary>Earlier documentation milestones and receipts · historical counts</summary>
+- [ ] Account for every unique accepted feature from Nevermine 2.5 Snapshot, AoA-Tslat 1.1.3, mature AoA3 3.6.11 and the execution-time latest official AoA.
+- [ ] Use proven newer equivalents for shared mobs, models, textures and worldgen; restore unique older features without duplicate playable identities.
+- [ ] Resolve renamed/hidden/unfinished content, dependencies and save mappings with source evidence.
 
-## Tutorial and equipment reference snapshot · 2026-10-17
+The mature-baseline registered-identity work is already accounted for in earlier native checks. That does **not** finish every older experiment, latest improvement or full behavior comparison. The complete remaining unique-feature count is still unquantified.
 
-The [visual tutorial library](https://herbertofury.github.io/Advent-of-Ascension/tutorials.html) now contains **55 illustrated, release-scoped guides**. **81 local documentation/source-analysis checks pass**; these are not game tests. New equipment panels are lazy, reuse the selected inventory release and do not fetch statistics separately.
+### 2 · Finish the connected gameplay families
 
-- **Crafting route completed in documentation:** [Frame Bench and eight armor Infusion sets](Frame-Bench-and-Armor-Infusion-1.21.1) links ten menu-driven frame choices, two shapeless preparation recipes and 32 exact Infusion recipes. Full-set totals preserve repeated ingredients and active tags.
-- **204 armor references:** 48 four-piece sets and 12 individual pieces, with material inputs, matching-slot links, 11 any-set headpieces and six explicit unbreakable/max-damage overrides. [Armor preparation](Armor-Materials-and-Set-Preparation-1.21.1). [48 neutral worn-armor studies](Worn-Armor-Gallery-1.21.1) now cover the ordinary sets; [12 custom Skill Helmet variants and six standalone-piece studies](Special-Armor-and-Skill-Helmets-1.21.1) complete the current armor-registration visual associations. Animation, special-effect walkthroughs and runtime acceptance remain open.
-- **411 modern equipment references:** 78 direct guns, 17 shotguns, 50 cannons, 27 snipers, 33 bows, nine crossbows, 57 staves, 56 blasters, eight Vulcanes, eight throwables and 68 melee weapons. [Gun defaults](Gun-Statistics-and-Ammunition-1.21.1), [wrapped gun families](Shotgun-Cannon-and-Sniper-Statistics-1.21.1), [archery preparation](Bows-and-Crossbows-1.21.1), [illustrated staff rune planner](Staff-Rune-Costs-and-Preparation-1.21.1), [blasters and Spirit recovery](Blasters-and-Spirit-1.21.1), [Vulcanes and Rage](Vulcanes-and-Rage-1.21.1), [throwable preparation](Throwable-Weapons-1.21.1), [melee property routing and repairs](Melee-Weapons-and-Property-Routing-1.21.1). The panel IDs exactly match the 411 registrations in the inspected released AoAWeapons class; this is not a census of every runtime/addon item.
-- **156 historical gun references:** 78 each for 1.16.5 and 1.20.1, with constructor recoil kept distinct from the base getter. [Historical comparison](Historical-Gun-Constructor-References).
-- **Practical encounter guides:** King BamBamBam’s gold/energy loop, Nethengeic Wither’s aura branches, Tyrosaur’s armour/roar behavior, and six exact Dryad Sprite hoe matches. These preserve unresolved runtime and loot-condition limits.
-- **Find and share a route:** ten normal/elite modern boss arena routes are separately labeled in the bestiary’s dimension filter. Inventory, recipe and bestiary filters have shareable links and refuse unsupported releases instead of silently substituting data.
-- **Cache correctness:** explorer resource URLs carry content revisions, with release caching and stale-request guards retained. This prevents a freshly published interface from silently receiving the previous dataset under an unchanged URL.
+- [ ] Restore the **14 known missing actor identities in the later historical Hunter configuration**, plus any distinct original-only identities that reconciliation requires.
+- [ ] Restore and qualify Hunter armor, rewards/acquisition, pet/projectile/drop interactions and the complete natural training route.
+- [ ] Finish the outstanding Extraction/Anima/deity consumers, later Foraging balance, master-trader behavior/acquisition and remaining crafting/progression chains.
+- [ ] Prove the accepted mobs, equipment, bosses, drops, costs and abilities in real connected play—not just models or isolated callbacks.
 
-Still open: authentic 1.7.10 asset access, remaining 1.20.1 renderer gaps, additional equipment families and subclass-specific effects, and exact-build runtime validation. Documentation coverage does not close the owner-local merge, migration, multiplayer or performance acceptance work above.
+<details>
+<summary><strong>The 14 known Hunter actor identities</strong></summary>
 
-## Current verified documentation status · 2026-10-16
+Bloodmist · Dark Beast · Irkling · Linger · Rammerhead · Roloscope · Skellox · Vertebron · Walker · Headless Destroyer · Reaper Twins · Triclops · Phantom · Shyre Troll.
 
-Counts below describe inspected rosters and documentation, not a playable merged Enderloom build. They supersede older intermediate appearance counts later on this page.
+This is a concrete known missing subset, not an assertion that only fourteen things remain in the entire mod. A same-named weapon or unrelated entity is not treated as the missing creature.
 
-| Selected release | Inspected roster | Current appearance result |
-|---|---:|---|
-| 1.12.2 / 3.3.6 | 525 source-mapped classes | 513 static-body entries; three dynamic references; nine particle/empty-body cases |
-| 1.16.5 / 3.6.11 | 419 living-source entries | 409 body portraits; eight particle previews; Shadow invisible; Doppelganger player-skin behavior |
-| 1.20.1 / 3.7.1 | 285 living-source entries | 107 portraits/resource studies; 178 explicit renderer-gap/target-mismatch explanations |
-| 1.21.1 / 3.7.16.1 | 83 living-source entries | All 83 have source-mapped static portraits; selected variants and state galleries included |
+</details>
 
-The 1.20.1 picture count includes nine released NPC atlas diagnostics and a Coratee intended-texture study. They are labeled clearly, not presented as repaired runtime rendering. Zero unclassified entries in an inspected roster does not establish a complete runtime registry.
+### 3 · Finish complete world generation and adventure routes
 
-- [1.16.5 appearance census](Legacy-Bestiary-Coverage-1.16.5)
-- [1.20.1 appearance census and variants](Bestiary-Coverage-1.20.1)
-- [Nine released NPC texture-atlas mismatches and proposed repairs](NPC-Texture-Atlas-Mismatch-1.20.1)
-- [Modern portraits](Modern-Bestiary-Portraits)
-- [Historical realmstone progression: 22 routes](Realmstone-Progression-Walkthrough-1.16.5)
-- [Practical modern skill training](Skill-Training-Walkthrough-1.21.1)
+- [ ] Compare historical and newer terrain, biomes, ores, structures, vegetation and spawn behavior; test additional seeds and exploration distances.
+- [ ] Reach every accepted realm through its real obtainable key/portal, complete its intended progression and return safely.
+- [ ] Confirm all accepted dimensions/features are represented; “28 registered and tested” is not a claim that the entire historical union contains only 28 dimensions.
+- [ ] Apply newer generation to new chunks. Preserve existing chunks; any deliberate conversion needs an explicit backed-up migration and rollback.
 
-The searchable bestiary supports release, dimension and biome-selector filters, exact creature links, 787 modern artifact stat-builder records, and lazy illustrated loot. Reverse drop lookup links items back to creatures. Selected-release loading avoids fetching every roster at startup, with caching, retry and stale-result tests.
+### 4 · Complete the end-to-end survival and multiplayer acceptance
 
-The recipe explorer covers **6,781 definitions**: 1,172 on 1.12.2; 2,296 on 1.16.5; 1,781 on 1.20.1; 1,532 on 1.21.1. Dynamic recipes are explained separately rather than flattened into invented fixed recipes. Ten modern skill data files and all 201 default ability records now match the inspected released artifact semantically.
+- [ ] Run the connected adventure from a fresh survival world through equipment, skills, realms, bosses and rewards.
+- [ ] Exercise death/recovery, reconnect, server restart, inventories, containers, custom entity/block-entity data and additional existing saves.
+- [ ] Close remaining visual/audio/animation/effect comparisons and regression failures with the final exact JAR.
 
+The current multiplayer, earlier family checks and selected 2,025-chunk save are valuable passed foundations, not substitutes for this final playthrough.
 
+### 5 · Qualify optional compatibility and requested presentation choices
 
-<!-- practical-coverage-start -->
-### Practical walkthrough and navigation coverage
+- [ ] Curios, Apotheosis, L_Ender's Cataclysm and the relevant actual Noxviola mod set, with optional integrations that do not become mandatory dependencies.
+- [ ] Full affected-content Hari/Vulkan rendering and interactions, beyond the passed overlay and travel checks.
+- [ ] The accepted optional premium weapon models/animations/handling, keeping original behavior and independently optional reloads.
 
-The [visual tutorial library](https://herbertofury.github.io/Advent-of-Ascension/tutorials.html) now contains **44 version-scoped illustrated walkthroughs**. Recent routes cover rune stations, Ashfern cooking, Tea Sink brewing, Infused Press operation, all 36 shipped weapon-upgrade definitions original-trophy elite progression King BamBamBam’s gold-interception combat loop the Nethengeic Wither’s aura-sensitive damage choices Tyrosaur’s armour/roar mechanics all six Dryad Sprite hoe matches with conditional rewards and 78 released gun-stat references. Acquisition gaps, component behavior and static-analysis limits are stated beside the instructions.
+The user's order remains **get the complete standalone AoA playable first, then finish the broader optional-mod compatibility target**. These requirements remain on the project; they have not been dropped.
 
-- **156** historical item cards now show independently extracted 1.16.5 / 1.20.1 gun-constructor inputs and literal fire-mode getters. The recoil argument is explicitly separated from the base recoil getter; matching numbers do not imply runtime parity.
-- **78** modern item cards now include lazy, version-checked gun-stat panels: damage inputs, tick intervals, durability, firing mode, modifiers and ammunition. These are registered defaults, not measured DPS; wrapped weapon categories remain separate work.
-- **250** exact-release item/block cards and **387** recipe cards have contextual how-to links. Eight modern boss cards link directly to the trophy progression guide. Ten modern token/altar arena routes are now separately labelled and included in the bestiary dimension filter without changing natural-spawn fields.
-- Item, recipe and bestiary result links preserve selected releases and filters; unsupported releases are not silently substituted in those three browsers. Selected-release caching and lazy pictures remain in place. Inventory, recipe, creature, drop, trade and loot JSON URLs now use dataset-specific content hashes. Changed references receive a fresh cache entry; existing in-page caches, lazy category loading and filter behavior remain intact. No extra manifest request or runtime file hashing is added. [Cache evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/explorer-data-revisions.json).
-- **59 passing local documentation/source/UI checks** cover the current build, including a public-metadata snapshot helper that shares one retrieval across audits and respects API cooldowns. These are not Minecraft gameplay tests.
-- The guide indexes were compacted without dropping their measured coverage; subsequent additions retain full regression checks. [Recipe-index measurement](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/recipe-guide-compaction-proof.json) · [Current test receipt](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/documentation-regression-suite.json).
+### 6 · Measure and improve real performance
 
-Remaining work includes authentic 1.7.10 visual coverage, the explicit 1.20.1 runtime-renderer gaps, unresolved acquisition routes and exact-build acceptance for the recorded source findings. Static previews and tutorial coverage do not mark those game implementation tasks complete. [Visual limits](Render-Coverage) · [Source findings and repair targets](Source-Findings-and-Fixes).
-<!-- practical-coverage-end -->
+- [ ] Benchmark representative terrain exploration, dense combat, bosses, multiplayer and effect-heavy scenes under equivalent workloads.
+- [ ] Profile CPU, rendering, allocations, storage and synchronization; improve bottlenecks while retaining the same content and behavior.
+- [ ] Verify frame-time consistency and the sustained Hari/Vulkan FPS goal on a stated workload and hardware.
 
-## Verified by this documentation pass
+Short movement tests and sampled FPS are not a 2,000 FPS certification.
 
-- [x] Existing destination repository identified and preserved.
-- [x] Published Enderloom AoA requirements located at commit `67a7881`.
-- [x] Upstream branches and official release metadata inspected and pinned.
-- [x] Cross-version source census created, with comments excluded from registration counts.
-- [x] Version, world, skill, combat, conversion and testing guides authored.
-- [x] Original documentation artwork and attributed upstream visual references organized.
-- [x] Current Desktop Enderloom worktree and accepted generated artifacts reconciled directly with the 2026-10-16 owner-local runtime evidence above.
-- [ ] A completed owner-specific AoA build certified by this pass.
+### 7 · Deliver and qualify the final exact product
 
-## Published visual and recipe deliverables
+- [ ] Complete the current candidate's remaining inherited whole-cohort checks before promoting it into the existing playtest profiles.
+- [ ] Rebuild the final complete mod from retained authorities through the normal whole-project Enderloom workflow; keep focused diagnostic controls available.
+- [ ] Verify install/update/rollback, package provenance and every advertised version/loader cell; unsupported cells stay explicitly labeled.
+- [ ] Update the player-facing completion status only when the full agreed experience passes. Do not publish restricted original assets or a modified JAR without the appropriate redistribution permission.
 
-Initial deliverables verified on 2026-10-15, extended by the current-status section above. Counts are version-specific records, not unique cross-version content or converted gameplay.
+## What happens next?
 
-- [x] Modern item/block atlas: 2,328 initial previews; 137 entity model/texture presentations after source-mapping supplements, including explicitly labeled unused resource studies.
-- [x] Historical item/block galleries: 7,600 regular previews across 1.20.1, 1.16.5 and 1.12.2, plus seven documented 1.12.2 edge cases.
-- [x] 1.12.2 entity atlas: 537 static model/texture presentations across 513 source entity IDs, with inherited-model, misc/variant and special-model supplements.
-- [x] 1.16.5 literal Java model gallery: 301 portraits; historical geometry galleries add 151 version-specific presentations. These categories can overlap entity identities.
-- [x] Live model viewer: local official-JAR geometry/texture viewing with orbit, zoom, variants and PNG export; CPU fallback visually tested.
-- [x] Artifact-backed legacy attribute dataset: 485 source-mapped entities and 2,221 literal getter values, with a compact searchable field guide and method provenance. Runtime final attributes remain unverified.
-- [x] Live recipe explorer: 6,781 extracted recipe definitions across four releases; local rendering tests pass for every card. Legacy metadata-specific dyes, saplings, wool and charcoal are correctly distinguished. Chest and Lapis Lazuli examples were verified in the deployed browser UI.
-- [x] First-portal illustrated walkthrough and 522 growth-stage references across 66 version-specific plant records in four releases.
-- [x] Optional premium weapon overhaul requirements and official authoring/compatibility references. Reloading remains optional independently of improved visuals.
-- [x] Static Coratee texture-helper mismatch documented with artifact bytecode evidence; runtime fix/test remains outstanding.
-- [ ] Obtain the blocked official 1.7.10 binary through an authorized available route or owner upload, then render that release's assets.
-- [ ] Finish interactive Java-coded legacy and item/block preview adapters.
-- [ ] Qualify dynamic effects, animations and rendering parity in actual target-game runs.
-- [ ] Complete all feature-by-feature gameplay, progression and migration acceptance checks against the owner-specific build.
+**Current execution:** complete the Hunter candidate's remaining whole-cohort acceptance/promotion, then continue the missing connected Hunter/content families and full world/progression reconciliation. Work proceeds in complete dependency-connected batches; isolated fixture success does not stand in for merging the whole mod.
 
-See [Render Coverage](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Render-Coverage), [Recipe Observatory](https://herbertofury.github.io/Advent-of-Ascension/recipe-explorer.html) and [Source Findings](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Source-Findings-and-Fixes) for evidence and limits.
+The Universal Minecraft/Studio runtime and other Enderloom UI work remain separate tool-development workstreams. Their documentation or implementation does not count as finishing AoA or justify delaying the core playable merge.
 
-## Existing Enderloom evidence
+**How much remains?** There are seven open completion work packages above, including at least the 14 explicitly identified Hunter actors and their connected systems. Their sizes vary, and the full unique-feature census is not yet accepted. A percentage or same-day completion guarantee would be invented; this page instead records concrete passed results and the work that must still close.
 
-The [September 22 v5 checkpoint](https://github.com/Herbertofury/Enderloom/blob/67a7881377ad4680936729efdf4b64f6abc5f931/docs/northpoint/ENDERLOOM_APEX_CONVERSION_V5_CHECKPOINT.md) records packaged-JVM linkage safeguards and targeted/self-test passes for the conversion toolkit. It covers checks such as invocation/descriptor drift, access rules, constructors, method handles and nested metadata. Those are valuable infrastructure receipts; they are **not** proof that every AoA feature has been converted and played.
+## Evidence and how to read this page
 
-The published [AoA requirements](https://github.com/Herbertofury/Enderloom/blob/67a7881377ad4680936729efdf4b64f6abc5f931/docs/knowledge/Advent-of-Ascension.md) and [detailed acceptance ledger](https://github.com/Herbertofury/Enderloom/blob/67a7881377ad4680936729efdf4b64f6abc5f931/docs/knowledge/Acceptance-AOA.md) explicitly distinguish source requirements from current certification. Preserve that distinction.
+**Green check:** the exact stated scope has implementation and verification evidence. **Open box:** incomplete or not yet proven. A successful build, a source file, a static picture or a wiki checkbox never certifies an entire gameplay feature.
 
-## AoA completion gates
+- [Current playability and terrain report](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/PLAYABILITY-AND-TERRAIN-2026-10-21.md)
+- [Exact factual summary, per-dimension results and local receipt hashes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/verified-playability-2026-10-21.json)
+- [Currently installed qualified playtest evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/current-playtest.json)
+- [Detailed historical acceptance entries](Runtime-Acceptance-Checklist) · [Content specification](Content-Specification) · [Compatibility targets](Compatibility-Targets)
+- [Earlier revisions of this progress page](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Progress/_history)
 
-| Gate | Required result | Current evidence status |
-|---|---|---|
-| AOA-01 · lineage | Accepted authoritative source/content union; identity and migrations | Published requirement found; final accepted local union pending verification |
-| AOA-02 · semantic port | Complete target code, registries, networking, integrations, persistence | Private 1.20.1 target artifact/native admission verified; complete semantic union open |
-| AOA-03 · content & assets | Every accepted feature and its real behavior/assets | Upstream census is a starting inventory; target parity pending |
-| AOA-04 · native proof | Packaged client/server, mechanics, travel, saves/migration | Owner-local native client/server and short production play pass; full gameplay/travel/migration open |
-| AOA-05 · clean replay | Rebuild from originals using reusable Enderloom transformations | Toolkit checkpoint exists; complete AoA replay pending |
-| AOA-06 · delivery | Installable output and normal Studio workflow | Private owner profile installed and signed-in play passes; finished public release open |
-
-## Local evidence boundary
-
-This retained paragraph describes the original documentation-only pass. The current owner-local candidate section above supersedes its lack of local access.
-
-The owner supplied `C:\Users\Owner\Desktop\Enderloom` as the local project. This no-new-agent documentation pass did not inspect that folder. These statuses mean **not verified here**, not “the work does not exist.” Do not overwrite or restart the local conversion to make it match this snapshot.
-
-Next reconcile: current Git commit/dirty changes, active session ID/target, accepted input hashes, generated source/output JAR hashes, build logs, packaged linkage results, native screenshots/test receipts, save migration and performance results. Add exact dates and links; keep historical receipts rather than replacing them with unqualified “done.”
-
+Raw runtime observations are owner-local and retained by hash; independent public game reproduction has not been performed. This page is the **single current overview**. Older dated entries remain useful evidence for their exact scope, but their old “current build” labels do not override this overview.
 
 ---
-Research snapshot: **2026-10-15**. Original documentation for the owner’s Enderloom project. Advent of Ascension is created by **Tslat** and its contributors. [Official mod/source](https://github.com/Tslat/Advent-Of-Ascension) · [Official wiki](https://adventofascension.fandom.com/wiki/Advent_of_Ascension_Wiki) · [Evidence and image credits](Sources-and-Credits). Source presence is not target runtime proof.
 
-## Searchable inventory and multi-state reconciliation
-
-The [Items & Blocks Observatory](https://herbertofury.github.io/Advent-of-Ascension/inventory-explorer.html) indexes all **10,077 version-specific archive-resource candidates**: 9,928 regular source-model previews and 149 separately classified initial exceptions. This is not a runtime registry count. Each exception links to an existing supplement or preserves the exact remaining limitation. [Record-by-record ledger](Inventory-Preview-Resolution-Ledger).
-
-The [multi-state supplement](Multi-State-Block-References) accounts for 135 Thorny Plant age/height states and six activity-portal axis states across three releases. Of the plant states, 93 have visible texture regions and 42 have verified fully transparent UV regions. These supplement the 522 earlier age-only references; they do not establish natural state transitions or world renderer parity.
-
-## Historical rune workflow regression targets
-
-Published the illustrated 1.16.5 Rune Post/Randomizer handbook with 14 mappings, released recipe/loot evidence and an exact bytecode-backed output-stack remainder finding. A standalone harness covers requested counts 1–128. Consume-before-loot and mixed-hand cases are documented as runtime regression targets. These are not applied game fixes or in-game test receipts. See [Rune production handbook](Rune-Production-and-Randomizer-1.16.5).
-
-## Interactive rendered turntables
-
-Added turntables for all 83 inspected modern source-roster entries with 24 fixed-framing camera views each (1,992 frames), keyboard/drag/scrub controls, opt-in rotation and a bounded four-image cache. These are selected static appearances; Shiny Squid uses a clearly labeled Java neutral-body adapter. This is a rendered rest-pose presentation, not a live geometry viewer, runtime animation test or encounter-completion proof. [Turntable guide](Model-Turntables).
-
-
-## Trading Desk and NPC location reference · 2026-10-16
-
-The illustrated Trading Desk covers **252 version-scoped offer definitions**: 207 in the inspected 1.16.5 custom-trader catalog and 45 in the inspected 1.21.1 catalog. The historical picker includes 21 named Lottoman variants sharing one verified pool, so aliases do not inflate offer counts. Two hundred forty-three version-specific item illustrations support the tables/cards. All 23 historical trader-pool portraits loaded in the live guide.
-
-The historical location pass joins 29 released/source special-spawner chains, all 258 released structure templates, 158 template pools, biome starts and dimension structure settings. It establishes **candidate acquisition evidence for 43 of 44 trader identities**: eight custom-spawner traders, 33 embedded-template identities and two crate-hook identities. Skill Master remains explicitly unresolved. Jigsaw reachability is an over-approximation and is not a live spawn/generation certification.
-
-The 419-entry historical bestiary now includes direct offer links for all 44 traders and candidate biome/dimension evidence where established. Regression checks cover all 252 offer cards, selected-release caching, stale-request/failure handling, locked/special-stack labels and shared-pool selection. The 1.16.5 roster remains release-lazy; its current uncompressed data size is 1,032,133 bytes, not a claimed network or FPS benchmark.
-
-- [Search the Trading Desk](https://herbertofury.github.io/Advent-of-Ascension/trade-explorer.html)
-- [Historical trading guide](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Trading-and-Traders-1.16.5)
-- [Modern trading guide](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Trading-and-Traders-1.21.1)
-- [Find historical traders](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Finding-Traders-1.16.5)
-
-No new runtime acceptance is asserted by this documentation pass. The earlier owner-local runtime section retains its independent scope.
-
-
-## Broader loot reference · 2026-10-16
-
-The modern reference now indexes all **1,315 loot-table resources** found in the inspected AoA3 3.7.16.1 archive (1,314 AoA namespace plus the bundled Minecraft Wither override), and all **25 registered global modifier definitions**. The 1,340 normalized records preserve source hashes, nested references, conditions and operations, with base image coverage for 1,472 referenced item IDs. Seventeen current-version image gaps were filled, including a separately checked neutral Wither Skeleton Skull model.
-
-The inventory explorer links 1,173 exact-ID block/item table resources and contextual searches for other modern entries. Tests cover every fact panel, source item-reference multisets, all resource hashes, lazy category/icon caches, exact links, failure recovery and unchanged 10,077-record inventory navigation. The UI loads one index first and fetches category facts only when inspected.
-
-The player guide explains Silk Touch/Fortune branches, global Ivory conditions, four explicit world-table mappings and the spawner/split-child flag checks. Vanilla Wither custom-death-loot evidence is kept separate from table entries, avoiding the false conclusion that an unlisted Nether Star was removed. No runtime drop-rate, loader-port or balance certification is inferred.
-
-- [Loot resource browser](https://herbertofury.github.io/Advent-of-Ascension/loot-reference.html?v=1.21.1)
-- [Illustrated conditions and modifier guide](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Loot-Tables-and-Global-Modifiers-1.21.1)
-
-## Skill Master acquisition walkthrough · 2026-10-17
-
-The modern trading reference now includes **55 base offers across seven vendor groups**, adding ten checked Skill Master definitions without changing the previous 45. The illustrated acquisition guide connects the Nowhere utility lobby to six Skill Helmets and four crystal sizes, exact base token shopping totals, five shipped parkour-course records, six reward-tier tables and eight boss-table references. Tier-five course availability is explicitly unresolved in this archive.
-
-The tutorial library now has **56 version-scoped illustrated routes**. Inventory cards retain prior how-to links and add this route: **306 links across 293 cards**, using a single precomputed inline lookup. All **82 local documentation regression checks pass**. These are documentation/source checks, not game tests or private-candidate certification.
-
-[Skill Master and Archaic Tokens](Skill-Master-and-Archaic-Tokens-1.21.1) · [Trading Desk](https://herbertofury.github.io/Advent-of-Ascension/trade-explorer.html?v=1.21.1&vendor=vendor%3Askill_master)
-
-## Armor effects beside the previews · 2026-10-17
-
-All **48 ordinary set studies** now carry expandable released-tooltip descriptions, covering **100 effect lines**. The Armor Atelier searches effect wording as well as set names, with one precomputed search index and no added data requests. The new [activation guide](Armor-Set-Effects-and-Activation-1.21.1) separates intended tooltip text from nine checked callback routes and documents the Alacrity partial-set source mismatch without claiming a reproduced game bug.
-
-The tutorial library contains **57 illustrated routes**, with **83 passing local documentation checks**. Full interpretation of the remaining set callbacks, equipment-transition behavior and actual target-build combat/performance tests remain open. The existing owner-local runtime receipts retain their independent scope.
-
-## All ordinary armor sets reviewed · 2026-10-17
-
-The [armor effects guide](Armor-Set-Effects-and-Activation-1.21.1) now reviews **all 48 ordinary sets**, retaining **194 released set methods**, **24 shared methods**, four selected external methods and 14 attribute modifier definitions. It distinguishes cross-class rune/Spirit/planting effects, equipment cleanup and damage-category exclusions. Rosidian and Spaceking summoning activation remains explicitly unresolved; the documentation does not substitute tooltip text for an implementation path.
-
-Five exact gallery cards carry relevant source-review notices. Ghastly scan frequency and Biogenic’s negative air write are bounded acceptance targets, not reproduced failures or measured performance regressions. All **84 local documentation checks pass**; the tutorial library remains at **57 illustrated routes**. No game execution or private-current-candidate certification is inferred.
-
-</details>
-
-
-## Whole-mod Foraging native server · October 18
-
-The full 882-recipe candidate passes native server admission and preserves every previous archive member. Complete original loot/armor/XP fixtures and actual survival mining dispatch pass; client and production checks are running. Current Playtest remains on its previously accepted artifact. [Exact scope and remaining work](Foraging-2026-10-18).
-
-
-## Foraging native/client/production acceptance · October 18
-
-The cumulative Foraging candidate now passes full native client/server, ordinary signed-in production and required-Vulkan Hari62 checks and is promoted in place to Current Playtest. Every existing world/config file remains. [Exact scope and remaining gates](Foraging-2026-10-18). The complete historical/latest union and sustained performance remain unfinished.
-
-
-## Skill Master acquisition continuation · October 18
-
-The cumulative master-acquisition candidate passes native client/server, ordinary signed-in production and required-Vulkan Hari checks and is promoted in place to Current Playtest. [Exact scope and remaining gates](Skill-Master-Acquisition-2026-10-18). The full historical/latest union remains unfinished.
-
-
-## Cumulative dungeon playable qualification · October 21
-
-Both existing AoA playtest profiles now use the qualified full-source dungeon build, preserving their worlds/settings and all earlier content. Complete native rendering, 28-world multiplayer, inventory restart and the actual 2,025-chunk existing-save checks pass, muted. Hunter/natural survival and the remaining full union/performance gates remain open. [Exact scope](Complete-Connected-Dungeon-Cohort-2026-10-20).
-
-
-## October 21 — native Hunter compatibility core and later-policy reconciliation
-
-Historical Hunter core passed a real target-native diagnostic replay: 3,200 float/save/sync cases, 2,800 Snapshot integer cases, 8,400 attack gates and 80 current reward owners, with all existing skill and resource checks retained. This does not promote the candidate: the later 1.12.2 release has 71 configurable defaults and newer armor/progression behavior which are being reconciled. Fourteen later Hunter identities remain absent from the current registry. The qualified dungeon playtest is unchanged. Full Hunter, natural survival, production/client acceptance and the complete AoA union remain open. See [native compatibility progress](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/HUNTER-NATIVE-COMPATIBILITY-CORE-2026-10-21.md).
-
-
-## October 21 — normal native Hunter policy admission
-
-The complete candidate passed normal compilation and dedicated-server admission. New saves retain the current native cached XP table and 1,000-level vanity domain; explicit historical saves retain their exact older arithmetic. Verified: all 1,000 modern threshold levels, 4,000 progression/save/sync cases, 11,400 later attack gates and 57 later registered reward owners, alongside all 3,200 older float cases, 2,800 Snapshot integer cases, 8,400 older gates and 112 existing skill boundaries. Fourteen later actors, armor, acquisition, native client/production acceptance and complete living-superset gameplay remain open. See [normal native policy evidence](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/HUNTER-POLICY-NATIVE-ADMISSION-2026-10-21.md). The full-merge warning remains valid.
+Advent of Ascension is created by **Tslat and contributors**. This independent owner-maintained Enderloom project preserves their credit, original authorities, player choices and save identities. [Official upstream](https://github.com/Tslat/Advent-Of-Ascension) · [Sources and credits](Sources-and-Credits).
