@@ -345,3 +345,28 @@ Current playable remains v93. No new candidate is promoted; the full-merge warni
 - [ ] Accept the separate fresh whole server/client, production, required Vulkan and remaining complete-experience gates.
 
 The diagnostic does not replace full-build admission, and the full-merge warning remains valid.
+
+
+## Accepted template entity cohort (v96v2)
+
+- [x] Fresh whole native server and muted client accepted; 816 complete entity cases preserve all 34 entities and every unrelated typed field.
+- [x] Same original seed: eight errors become zero under the unchanged complete observer; separate whole-build admission also reports zero captured errors.
+- [x] All sixty natural cages activate; 130 admitted mobs and 78 underwater saved-choice cases pass in this seed.
+- [x] Compare all 25,171 server/client members; every unrelated program/asset remains exact outside declared debug line shifts and build time.
+- [x] Ordinary production save/restart and required Vulkan/24 actual native GUI cases pass without another runtime/library installation.
+- [ ] Complete the dedicated all-dimension/reconnect test, old-save qualification and remaining complete-experience gates before ordinary-profile promotion.
+
+The complete historical/latest union and full-merge warning are not cleared by these scoped proofs.
+
+
+## v96v2 dedicated-client, actual-save and playable qualification
+
+- [x] Admit the signed-in client to a real dedicated server in all 26 AoA dimensions with loading screens cleared; record fresh native frames and sky/fog captures.
+- [x] Exercise all 24 required-Vulkan GUI cases on the remote peer, muted, and preserve its complete observed inventory through dedicated restart/rejoin.
+- [x] Read all 2,025 allocated chunks from a copy of the actual prior playable save; native tick/save/restart and required-Vulkan client open pass while all 69 original source files stay exact.
+- [x] Reject six generated network-evidence corruptions; retain failed telemetry/console harness attempts rather than calling them accepted.
+- [x] Update both original playable profiles in place; retain every prior registry key and archive path, all 69/732 user files, other mods, launch choices and vanilla-heart default, with zero new backup copies.
+- [ ] Finish the full historical/latest content union, all natural survival/progression and optional full-pack integration.
+- [ ] Prove arbitrary migrations, complete multiplayer survival, terrain/actor raster parity and sustained equivalent-work performance.
+
+[Exact qualification and product identity](Native-Temple-And-Arena-Repairs-2026-10-20). Earlier unchecked broad migration/network gates stay broad; these checks close only the stated actual cohort.
