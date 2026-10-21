@@ -370,3 +370,8 @@ The complete historical/latest union and full-merge warning are not cleared by t
 - [ ] Prove arbitrary migrations, complete multiplayer survival, terrain/actor raster parity and sustained equivalent-work performance.
 
 [Exact qualification and product identity](Native-Temple-And-Arena-Repairs-2026-10-20). Earlier unchecked broad migration/network gates stay broad; these checks close only the stated actual cohort.
+
+
+## Complete connected dungeon candidate
+
+[Full program/native-original census, corrected missing dependency and pending native qualification](Complete-Connected-Dungeon-Cohort-2026-10-20). No broader acceptance gate is cleared by these source/diagnostic checks.
