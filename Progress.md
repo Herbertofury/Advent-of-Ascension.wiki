@@ -13,8 +13,8 @@
 
 ## The answer in one minute
 
-- **You can launch and explore a playable development build.** The already qualified dungeon build is installed in the existing Current Playtest and Hari/Vulkan Playtest profiles.
-- **The next Hunter update has passed real game testing.** Its complete native server/client, production save/restart, required Vulkan, multiplayer transport and selected older-save checks pass. It is still a candidate until the remaining whole-cohort promotion checks pass; the ordinary play profiles have not silently switched.
+- **You can launch and explore a playable development build.** The cumulative Hunter-policy build, retaining the qualified dungeon work, is installed in the existing Current Playtest and Hari/Vulkan Playtest profiles.
+- **The Hunter update is qualified and installed.** Complete native server/client, inherited cage/model checks, production save/restart, required Vulkan, multiplayer transport and the selected older save pass. Updating the two existing profiles preserved all **69 + 732 world/config/user files**, with no new backup copies.
 - **All 28 registered AoA dimensions were entered in the actual multiplayer client.** Terrain is independently checked below; this is more than a registration or teleport-only result.
 - **The largest unfinished work is connected content and progression:** the remaining historical/latest reconciliation, missing Hunter actors/armor and other outstanding gameplay chains, then complete survival, compatibility and release acceptance.
 - **There is no defensible “95% done” number yet.** The final unique-feature denominator has not been fully reconciled and accepted. Builds, wiki pages, screenshots and test-case counts are not a completion percentage.
@@ -33,17 +33,19 @@ This covers the selected target and tested content. It does not mean every featu
 
 ### ✅ Restored realms, dungeons and important regressions
 
-The installed cumulative dungeon build includes **Ancient Cavern and Immortallis**, their restored access/progression work, and the earlier accepted world, block, entity, skill and merchant improvements. Its native dungeon checks cover **52,416 layout cells, 40 cages, 26 merchant offers and 12 progression cases**; Realmshifter checks include all **19 original buybacks**. The new Hunter candidate retains that source lineage.
+The installed cumulative dungeon build includes **Ancient Cavern and Immortallis**, their restored access/progression work, and the earlier accepted world, block, entity, skill and merchant improvements. Its native dungeon checks cover **52,416 layout cells, 40 cages, 26 merchant offers and 12 progression cases**; Realmshifter checks include all **19 original buybacks**. The installed Hunter update retains that source lineage.
 
-The new candidate also passes **816 template-entity cases across 34 authored entities**, including the repaired special entity anchors and 336 unchanged resident cases. These are bounded native checks, not a claim that every boss has been beaten through natural survival progression.
+The installed Hunter build also passes **816 template-entity cases across 34 authored entities**, including the repaired special entity anchors and 336 unchanged resident cases. These are bounded native checks, not a claim that every boss has been beaten through natural survival progression.
+
+The corrected final client suite additionally retains **all 60 natural cage scenarios and all six original cage appearances**, with unchanged native spawn rules. Randomized native batches produced 117 admitted mobs in this run; every original cage coordinate/type and every underwater save choice is checked. A previous run's random mob total is not used as a content target.
 
 ### ✅ The new Hunter policy core
 
-One canonical Hunter skill preserves saved state, synchronization, UI and commands. Fresh players use the current native AoA XP/vanity policy. Recognized older saves retain their historical arithmetic and existing XP without silent rescaling.
+One canonical Hunter skill in the installed qualified build preserves saved state, synchronization, UI and commands. Fresh players use the current native AoA XP/vanity policy. Recognized older saves retain their historical arithmetic and existing XP without silent rescaling.
 
 - [x] Current policy: all **1,000 threshold levels**, **4,000 progression/save/sync cases**, **11,400 attack gates** and **57 registered later reward owners**.
 - [x] Older behavior: **3,200 float-XP cases**, **2,800 Snapshot integer cases**, **8,400 older gates** and all **112 preceding skill-boundary cases** retained.
-- [x] Native client, ordinary production, required Hari/Vulkan and the selected prior-save check pass for this exact candidate.
+- [x] Native client, ordinary production, required Hari/Vulkan, multiplayer transport and the selected prior-save check pass for this exact installed build.
 - [ ] The complete Hunter family: remaining actors, armor, acquisition, interaction coverage and natural progression.
 
 [Hunter implementation and limits](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/HUNTER-POLICY-NATIVE-ADMISSION-2026-10-21.md)
@@ -167,14 +169,14 @@ Short movement tests and sampled FPS are not a 2,000 FPS certification.
 
 ### 7 · Deliver and qualify the final exact product
 
-- [ ] Complete the current candidate's remaining inherited whole-cohort checks before promoting it into the existing playtest profiles.
+- [x] Qualify and promote the cumulative Hunter-policy build into both existing playtest profiles, retaining all prior registry keys and archive paths.
 - [ ] Rebuild the final complete mod from retained authorities through the normal whole-project Enderloom workflow; keep focused diagnostic controls available.
 - [ ] Verify install/update/rollback, package provenance and every advertised version/loader cell; unsupported cells stay explicitly labeled.
 - [ ] Update the player-facing completion status only when the full agreed experience passes. Do not publish restricted original assets or a modified JAR without the appropriate redistribution permission.
 
 ## What happens next?
 
-**Current execution:** complete the Hunter candidate's remaining whole-cohort acceptance/promotion, then continue the missing connected Hunter/content families and full world/progression reconciliation. Work proceeds in complete dependency-connected batches; isolated fixture success does not stand in for merging the whole mod.
+**Current execution:** the cumulative Hunter update is qualified and installed. Continue the missing connected Hunter/content families and full world/progression reconciliation. Work proceeds in complete dependency-connected batches; isolated fixture success does not stand in for merging the whole mod.
 
 The Universal Minecraft/Studio runtime and other Enderloom UI work remain separate tool-development workstreams. Their documentation or implementation does not count as finishing AoA or justify delaying the core playable merge.
 
