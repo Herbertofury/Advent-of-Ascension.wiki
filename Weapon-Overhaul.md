@@ -14,7 +14,7 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 [Run the 21 scoped test suites from clean source archives](Weapon-Authoring-Reproducibility). Includes exact input hashes and the corrected Baronator fixture packaging. These are authoring checks, not native game or visual-quality acceptance.
 
-[Search all 228 first-target weapon implementations](Weapon-Implementation-Map): actual class chains, declared methods and source hashes. Structural coverage is not finished model/gameplay coverage.
+[Search the 228-entry first-target implementation map](Weapon-Implementation-Map): actual class chains, declared methods and source hashes. Structural coverage is not finished model/gameplay coverage.
 
 [Reusable Java presentation core](Weapon-Presentation-Core): sight timing, branch-aware cosmetic events and bounded game-time emission. Pure-core tests pass; native integration and visual acceptance remain open.
 
@@ -26,7 +26,7 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 ## Explore the weapon profiles
 
-[Browse the illustrated Ascension Armory](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?revision=fae99f4): searchable concept cards beside the actual released sprites, full-size artwork, source profiles and available interactive authoring studies. The gallery explicitly distinguishes design coverage from native weapon acceptance.
+[Browse the illustrated Ascension Armory](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html): searchable concept cards beside labeled released source-model previews, full-resolution artwork, source profiles and available interactive authoring studies. Current candidates, preserved alternates, past concepts and unresolved artwork are kept distinct.
 
 
 | Weapon | Read the original behavior and proposed upgrade |
@@ -46,8 +46,8 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 | Brown Blaster | [Three-pellet shotgun with illustrated infusion workflow and verified Seaside upgrade lineage](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Brown-Blaster-Weapon-Profile) |
 | Carrot Cannon | [Carrot ammunition, botanical shape and rootwork design](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Carrot-Cannon-Weapon-Profile) |
 | Clown Cracker | [Carnival-colored Metal Slug sniper, seven-slot infusion and optional confetti inspect concept](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Clown-Cracker-Weapon-Profile) |
-| Clownimator | [Three red crowns, corrected rear grip and maximum-health-based damage multiplier; pictured Decimator upgrade](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Clownimator-Weapon-Profile) |
-| Clowno-Pulse | [Three red crowns, playful inspect concept and shooter-centered defensive pulse](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Clowno-Pulse-Weapon-Profile) |
+| Clownimator | [Three inline red flags, removable ribbon-sight requirement and maximum-health-based damage multiplier; pictured Decimator upgrade](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Clownimator-Weapon-Profile) |
+| Clowno-Pulse | [Three inline red fabric flags, converging-ribbon sight proposal and shooter-centered defensive pulse](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Clowno-Pulse-Weapon-Profile) |
 | Crystaneer | [Jewel-cluster sniper with original scope overlay, illustrated conditional loot and inspect concepts](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Crystaneer-Weapon-Profile) |
 | Dark Beast | [Fork-jawed dark Metal Slug sniper, pictured Darkly upgrade and revised material/inspection proposals](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Dark-Beast-Weapon-Profile) |
 | Deadlock | [Crimson stepped sniper, pictured infusion and directional target-movement rule](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Deadlock-Weapon-Profile) |
@@ -107,7 +107,15 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 | Shyre Blaster | [Gold/cyan cannon identity, inherited zero-gravity parameter and five-slot infusion](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Shyre-Blaster-Weapon-Profile) |
 | Vortex Blaster | [Spirit-powered repulsion and readable vortex-focused feedback](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Vortex-Blaster-Weapon-Profile) |
 
-The gallery currently contains **75 published concept/source profiles out of 228 first-target firearm registrations**. No upgraded weapon has passed full native acceptance. Other families and historical releases remain additional scope.
+**Published collection snapshot, 21 October 2026:** 345 selected concept entries across 434 audited raw release-union weapon IDs, including 411 first-target IDs. These are not 434 proven distinct designs or 345 accepted models. Eighty-nine identities still have no selected concept, including recorded image-generation blocks and related references awaiting their own selection/review. No upgraded weapon has passed full native acceptance. The profile table above is a detailed-profile subset, not the complete artwork inventory.
+
+### Latest concept corrections and preserved alternatives
+
+The published collection includes the new Discharge Cannon/Rifle/Sniper family treatments; revised Blissful Blast, Blood Drainer, Blood Iron, Chilli Chugger, Colour Cannon, Confetti Cannon/Cluster, Darkener, Hive Cracker, Terminator and Bayonette SR; and corrected Clownimator/Clowno-Pulse flags. Earlier requested alternates remain linked separately, including Blood Drainer's armored design, Blood Iron's non-jaw design, Bayonette SR's earlier design, Skullette's sci-fi alternate and Moon Destroyer's spined variant. Hive Cracker's earlier sheet remains a past concept. Concept publication does not mean the corresponding model, effect or animation exists in game.
+
+### Flag and ribbon-sight gameplay requirement
+
+For clown-related weapons whose source identity includes flags, use red textile flags on black poles fixed in a longitudinal front-to-back row along the barrel. The attachment is required to be equipped by default and removable, preserving an explicit off choice through switching and saves. A converging-ribbon sight variant gathers the tethered cloth into one clear aiming opening without moving the pole anchors sideways. Removing it must leave usable aiming. This is a requested gameplay feature, not merely an illustration, but native rendering, UI/persistence, networking, sight alignment, hand fit and performance acceptance remain pending. Cosmetic cloth must not change authoritative shot direction, source ammunition, damage or cooldown.
 
 ## Build your own identity and play style
 
