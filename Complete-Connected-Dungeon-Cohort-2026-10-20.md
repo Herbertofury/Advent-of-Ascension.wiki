@@ -43,3 +43,8 @@ These checks do **not** finish the historical/latest union, natural survival or 
 
 - [x] Pass the complete muted item/block model and restored creature renderer/texture workload with zero missing models.
 - [x] Restore all nineteen Realmshifter buybacks while preserving native saved/newer/custom trades.
+
+
+## Whole Hunter family source/native reference continuation
+
+The original game now supplies the complete 48-creature Hunter census, 3,700 level-gate and 3,200 XP cases. Our isolated arithmetic matches every float bit and rejects four generated corruptions. Original bytecode confirms all 92 Hunter reward call sites across the 93-owner dependency family; Vulcane remains a Vulcanism XP source. This closes source/reference arithmetic checks, **not target Hunter gameplay or natural shrine access**. [Evidence and remaining integration](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/HUNTER-WHOLE-FAMILY-2026-10-21.md).
