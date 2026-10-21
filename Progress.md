@@ -9,7 +9,7 @@
 > **A working development build exists. The complete historical + latest AoA merge is not finished.**
 > The full-merge warning is still accurate. It will be cleared only after the missing gameplay is implemented and tested—not because the warning was hidden.
 
-[What works](#user-content-what-works-now) · [What is left](#user-content-what-still-blocks-the-complete-mod) · [World generation](#user-content-are-the-dimensions-actually-generating-terrain) · [Latest evidence](#user-content-evidence-and-how-to-read-this-page)
+[What works](#what-works-now) · [What is left](#what-still-blocks-the-complete-mod) · [World generation](#are-the-dimensions-actually-generating-terrain) · [Latest evidence](#evidence-and-how-to-read-this-page)
 
 ## The answer in one minute
 
