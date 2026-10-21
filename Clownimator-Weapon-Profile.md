@@ -1,4 +1,4 @@
-# Clownimator · three red crowns, one sniper identity
+# Clownimator · three red flags, one sniper identity
 
 **AoA 3.7.1 / Minecraft 1.20.1 · source profile and proposed visuals. No native upgrade acceptance.**
 
@@ -24,7 +24,7 @@ Constructor inputs and a conditional multiplier are not a measured final-damage 
 
 ![Released Clownimator sprite on a neutral alpha-composited background](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clownimator-original-preview.png)
 
-Keep the compact silver/charcoal body, red-and-pale-silver front/rear panels, short dark muzzle, gray rear grip, long dark upper sight and three red folded crown-like shapes. Treat the red shapes as distinctive visual anchors, not a reason to add extra shots.
+Keep the compact silver/charcoal body, red-and-pale-silver front/rear panels, short dark muzzle, gray rear grip, long dark upper sight and three red dorsal flag shapes. The owner-reviewed upgrade direction uses red fabric flags on black poles, fixed in one front-to-back row along the barrel. They are visual identity anchors, not a reason to add extra shots; this does not claim cloth simulation exists in the released sprite.
 
 ## Upgrade route
 
@@ -32,7 +32,19 @@ Keep the compact silver/charcoal body, red-and-pale-silver front/rear panels, sh
 
 **Decimator + Clown Upgrade Kit → Clownimator.** The bundled Divine Station recipe establishes the upgrade relationship. It does not by itself prove a maker, workshop or exact dimension of manufacture. Preserve legitimate customization during upgrades without duplicating items or copying incompatible properties. [Divine upgrade atlas](Divine-Station-Upgrade-Atlas).
 
-## Proposed premium treatment
+## Current fabric flags and ribbon-sight concept
+
+![Clownimator concept with fixed inline flagpoles and a converging ribbon-sight variant](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clownimator-inline-ribbon-concept-v4.png)
+
+[Compare the released original with the current concept](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Aclownimator).
+
+The three red textile flags remain tethered to black poles in a longitudinal row along the barrel. The sight variant gathers the cloth into one open aiming shape without moving the poles sideways. The aiming center must stay stable and clear; flutter belongs outside the aperture, not in the authoritative shot direction.
+
+**Required gameplay attachment, still pending integration:** equipped by default on eligible flagged clown weapons, removable, and able to preserve an explicit off state across switching, re-equipping and save/reload. Off must retain a usable aiming view. The converging-ribbon animation is an optional sight variant, with reduced-motion support, interruption recovery and multiplayer synchronization still to verify. It must not silently change Metal Slug costs, source scope behavior, damage conditions or firing cadence.
+
+**Status:** concept panels exist. Native cloth/rendering, attachment UI and persistence, networking, real hand fit, sight alignment and equivalent-work performance are not accepted. The earlier rigid-crown treatment is retained below as a past concept, not the current design target.
+
+### Earlier premium treatment (v2), preserved
 
 ![Revised Clownimator concept with one rear grip and three red crowns](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clownimator-concept-v2.png)
 
@@ -46,11 +58,12 @@ The hanging forward grip and ambiguous rear control arrangement do not pass hand
 
 </details>
 
+
 ## Complete feature plan
 
 - **Shape/materials:** original-fit and premium treatments with purposeful red enamel, pale metal and charcoal surfaces; exact concept/model comparisons, UVs, normals and small-scale readability.
-- **Motion:** equip, idle, movement, aim, firing/recovery, optional reload, inspection and interrupt recovery. Crown folding/bobbing is proposed cosmetic motion with explicit clearances, not another attack.
-- **Parts/variants:** optic casings, crown ornament sets, restrained shroud modules and grip skins. Any new shot behavior requires its own declared damage, resource, cadence and server authority.
+- **Motion:** equip, idle, movement, aim, firing/recovery, optional reload, inspection and interrupt recovery. Flag flutter and ribbon convergence are proposed cosmetic motion with fixed roots, explicit clearances and a stable aiming opening, not another attack.
+- **Parts/variants:** optic casings, removable flag/ribbon sight variants, restrained shroud modules and grip skins. Any new shot behavior requires its own declared damage, resource, cadence and server authority.
 - **Feedback:** original/new flight and impact captures, selectable muzzle/tracer/projectile/surface impact treatments, expiring decals and confirmed-kill finishers. Conditional feedback must follow the actual confirmed rule rather than assuming a wounded target qualifies.
 - **Personalization:** earned charms, gameplay bonuses only when declared, static/animated/glowing stickers, custom emblems, skins and effect selections.
 - **Progression:** all module recipes, salvage, returns and upgrade/save conservation; optional reload-off behavior preserves native resource rules.
