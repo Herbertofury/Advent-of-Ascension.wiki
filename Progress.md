@@ -325,3 +325,8 @@ The cumulative master-acquisition candidate passes native client/server, ordinar
 ## Cumulative dungeon playable qualification · October 21
 
 Both existing AoA playtest profiles now use the qualified full-source dungeon build, preserving their worlds/settings and all earlier content. Complete native rendering, 28-world multiplayer, inventory restart and the actual 2,025-chunk existing-save checks pass, muted. Hunter/natural survival and the remaining full union/performance gates remain open. [Exact scope](Complete-Connected-Dungeon-Cohort-2026-10-20).
+
+
+## October 21 — native Hunter compatibility core and later-policy reconciliation
+
+Historical Hunter core passed a real target-native diagnostic replay: 3,200 float/save/sync cases, 2,800 Snapshot integer cases, 8,400 attack gates and 80 current reward owners, with all existing skill and resource checks retained. This does not promote the candidate: the later 1.12.2 release has 71 configurable defaults and newer armor/progression behavior which are being reconciled. Fourteen later Hunter identities remain absent from the current registry. The qualified dungeon playtest is unchanged. Full Hunter, natural survival, production/client acceptance and the complete AoA union remain open. See [native compatibility progress](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/development/HUNTER-NATIVE-COMPATIBILITY-CORE-2026-10-21.md).
