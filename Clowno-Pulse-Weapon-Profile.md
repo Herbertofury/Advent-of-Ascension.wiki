@@ -4,6 +4,19 @@
 
 [Pulse Cannon predecessor](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Pulse-Cannon-Weapon-Profile) · [Full weapon requirements](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Completeness-Standard)
 
+## Current selected concept · 22 October 2026
+
+![Clowno-Pulse selected concept candidate, not an in-game screenshot](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clowno-pulse-clean-hero-concept-v5.png)
+
+Clean three-pole red/silver hero, with obsolete stretching panels removed. Same paired split-open, vertically aligning three-aperture sight proposal; not implemented.
+
+[Original-versus-concept comparison and preserved alternatives](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Aclowno_pulse). Earlier art below is preserved history or a separately labelled variant, not a replacement for this selected main. Original source behavior and all native acceptance gates remain unchanged.
+
+Dedicated supplemental studies (partial design candidates, not implemented features):
+
+- [Focused appearance reference ONLY; lower side transition superseded](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clown-ribbon-focused-view-study-v2.png).
+- [Geometry-guided three-pole alignment study; full weapon transition and cloth physics remain open](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clown-split-flag-alignment-study-v1.png).
+
 ## What it does
 
 Clowno-Pulse fires the inherited cannonball and applies a separate firing-time push-away operation to nearby hostile living entities around the shooter. The released tooltip says it pushes nearby enemies away when firing. Its inspected hook queries the shooter's AABB inflated by 2.5 and calls the push-away helper with input 0.75, after the parent firing effects.
@@ -31,7 +44,7 @@ The source sprite retains Pulse Cannon's rectangular frame but switches to pale 
 
 **Pulse Cannon + Clown Upgrade Kit → Clowno-Pulse**, using the released upgrade-kit recipe type. Do not replace the recipe with an invented vanilla grid. Native interaction and ingredient-acquisition screenshots remain part of the tutorial work.
 
-## Current flag and ribbon-sight concept
+## Earlier preserved art: flag and ribbon-sight concept
 
 ![Clowno-Pulse concept candidate with three inline flags and a converging ribbon sight](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clowno-pulse-inline-ribbon-concept-v4.png)
 
