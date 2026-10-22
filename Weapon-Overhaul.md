@@ -107,7 +107,15 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 | Shyre Blaster | [Gold/cyan cannon identity, inherited zero-gravity parameter and five-slot infusion](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Shyre-Blaster-Weapon-Profile) |
 | Vortex Blaster | [Spirit-powered repulsion and readable vortex-focused feedback](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Vortex-Blaster-Weapon-Profile) |
 
-**Published collection snapshot, 21 October 2026:** 352 selected concept entries across 434 audited raw release-union weapon IDs, including 411 first-target IDs. These are not 434 proven distinct designs or 352 accepted models. Eighty-two identities still have no selected concept, covering recorded image-generation blocks, deferred related designs and one rejected design with a blocked replacement. No upgraded weapon has passed full native acceptance. The profile table above is a detailed-profile subset, not the complete artwork inventory.
+**Living concept collection:** The [original-versus-concept gallery](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html) maintains the current artwork coverage and missing-artwork filters across 434 audited raw release-union weapon IDs, including 411 first-target IDs. These are not 434 proven distinct designs, and selected concept artwork is not an accepted native model. Missing entries remain active work; a failed individual image request is not evidence of a permanent generation or account blocker. No upgraded weapon has passed full native acceptance. The profile table above is a detailed-profile subset, not the complete artwork inventory.
+
+### Hive-family action and optional sight studies
+
+Hiver and Hive Cracker retain their separate main concepts. Additional state-panel sheets propose bees visibly moving and gathering energy inside translucent hive chambers during charging and firing. Two independently optional sight concepts are shown: bees forming an aiming aperture, or bees rapidly assembling a honey-made aperture on aim. These are visual proposals, not implemented gameplay, animation or performance evidence. Keep the aim center clear, preserve each weapon's released behavior, and provide removable attachments and reduced-motion options when implemented.
+
+- [Hiver action and sight sheet](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/hiver-bee-action-sights-study-v1.png)
+- [Hive Cracker action and sight sheet](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/hive-cracker-bee-action-sights-study-v1.png)
+
 
 ### Latest concept corrections and preserved alternatives
 
@@ -231,9 +239,9 @@ One traceable record per accepted weapon and source version: registry ID, origin
 
 [Source profile, illustrated Divine recipe and concept](Mineral-Weapon-Profile) retains the compact rose/silver/red silhouette and Metal Slug baseline. Optional lattice and red-dust effects are visual proposals, not inferred mining or loot mechanics.
 
-### Camo Rifle: source study while artwork is pending
+### Camo Rifle: source contract and new sci-fi candidate
 
-[Camouflage contract and pictured infusion](Camo-Rifle-Mechanics-Study) documents the server-only selected-slot, shift-held invisibility refresh. This source-only page is not counted as an illustrated upgrade concept and does not certify native behavior.
+[Camouflage contract, new sci-fi candidate and pictured infusion](Camo-Rifle-Mechanics-Study) documents the server-only selected-slot, shift-held invisibility refresh. The new sculpted concept replaces the rejected block-like first study; native behavior and final art acceptance remain open.
 
 ### Share an exact concept or filtered collection
 
