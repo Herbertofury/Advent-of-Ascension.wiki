@@ -6,7 +6,7 @@
 
 ## Released baseline to preserve
 
-Read-only inspection of the released AoA3 3.7.1 / Minecraft 1.20.1 classes confirms that the BaseBlaster firing wrapper calls Bubble Horn’s projectile hook, which creates BubbleShotEntity. The inherited energy consumption uses Spirit, and the class identifies its existing firing sound as ITEM_BUBBLE_GUN_FIRE. Its tooltip and impact hook also carry target-slowing intent. These are released-code findings, not native test footage.
+Read-only inspection of the released AoA3 3.7.1 / Minecraft 1.20.1 classes confirms that the BaseBlaster firing wrapper calls Bubble Horn’s projectile hook, which creates BubbleShotEntity. The inherited energy consumption uses Spirit, and the class identifies its existing firing sound as ITEM_BUBBLE_GUN_FIRE. Its tooltip and impact hook also carry target-slowing intent. These are released-code findings, not native test footage. [Released-class evidence and artifact hashes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/bubble-horn-released-baseline-evidence.json).
 
 The new idea is the actual trumpet-playing presentation, musical-note styling, horn articulation and optional animated sight, not the invention of bubbles themselves. The earned mouthpiece is now explicitly a functional power upgrade: much higher damage, more projectiles per accepted shot and faster projectiles. Keep the released behavior as the separate original mode. Retain Spirit as the resource family rather than replacing it with generic bullets or inventing a required physical ammunition magazine.
 
@@ -33,6 +33,8 @@ The player actually raises the mouthpiece to their lips and **blows the horn**, 
 - The original mode must remain available. Removing the mouthpiece does not delete the instrument's original cyan valves or other core geometry.
 
 ## Earned power-up requirements
+
+![Earned mouthpiece power-up comparison](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/bubble-horn-earned-mouthpiece-study-v2.png)
 
 The mouthpiece must be earned through progression, with its exact recipe or reward route designed against the relevant release. It should feel like a major payoff: stronger hits, a visibly fuller musical volley and clearly faster bubbles.
 
