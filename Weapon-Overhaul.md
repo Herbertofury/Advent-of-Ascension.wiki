@@ -315,3 +315,22 @@ All five hive identities have additional Moonlit concepts: Hiver, Hive Cracker, 
 [Moonlit crafting and data-preservation proposal](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/moonlit-hive-design.md)
 
 The intended upgrade uses the existing weapon with soul-campfire-inspired materials: three sticks, soul sand or soul soil, and three logs. The proposed layout, unlock and implementation remain open. Preserve the input weapon's identity, condition, attachments, customizations and unknown extension data; consume one weapon to produce one upgraded weapon without duplication. Do not infer a damage buff from the campfire analogy. Soul bees visibly move inside the chambers during charge/release; optional swarm and honey-built sights retain a clear center. Shared animation art still requires individual host fitting and native AoA/TaCZ tests where applicable.
+
+
+## Independent crystal and flag motion prototypes
+
+These are small geometry and motion studies, not completed weapon models. The selected hero concepts remain unchanged.
+
+### Light Blaster: green crystals form the sight
+
+- [Four-second crystal motion preview](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/light-blaster-crystal-motion-blockout-v1.mp4)
+- [Editable Blender scene, controller and checks](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/light-blaster-crystal-motion-prototype-v1.zip)
+- [Scope and reproduction notes](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/light-blaster-crystal-motion-notes.md)
+
+Eight rigid prototype crystals leave a resting crest, form a diamond-shaped opening, and return. The focused center remains clear in a rear camera view. Geometry checks cover 6,400 projected triangles across 50 focused frames, rather than checking only vertices. The separate cosmetic focus controller checks reversal, disabled return, finite inputs and event-boundary results at multiple update rates. Render timing is stretched for readability; the Blender animation is not yet driven by this controller.
+
+This uses a neutral mount, not the full Light Blaster. Eight is a prototype count, not a final source-count decision. Complete weapon and hand fit, intermediate collisions, native renderer performance, input integration, multiplayer and saves remain open. No damage, accuracy, resource cost or magnification change is introduced by this study. Test the final weapon with AoA and TaCZ together.
+
+### Clown flags: three inline paired apertures
+
+[Editable paired-flag geometry study](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clown-split-flag-geometry-study.zip) preserves three poles along the barrel direction and two flag halves per pole. The focused apertures align on one viewing axis, with pole tips below the openings. This is a neutral reference rail and a simple authored morph, not finished cloth physics or integrated weapon animation. The earlier focused appearance does not validate the superseded side transition.
