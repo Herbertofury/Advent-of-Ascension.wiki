@@ -2,6 +2,19 @@
 
 **AoA 3.7.1 / Minecraft 1.20.1 · source profile and proposed visuals. No native upgrade acceptance.**
 
+## Current selected concept · 22 October 2026
+
+![Clownimator selected concept candidate, not an in-game screenshot](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clownimator-clean-hero-concept-v6.png)
+
+Clean three-pole hero with obsolete transition panels removed. Corrected gameplay direction: each pole owns paired cloth halves that split into an aperture; poles rise/lower until all three apertures align, then restore idle. Focused appearance retained; replacement integrated transition art and native implementation remain open.
+
+[Original-versus-concept comparison and preserved alternatives](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Aclownimator). Earlier art below is preserved history or a separately labelled variant, not a replacement for this selected main. Original source behavior and all native acceptance gates remain unchanged.
+
+Dedicated supplemental studies (partial design candidates, not implemented features):
+
+- [Focused appearance reference ONLY; lower side transition superseded](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clown-ribbon-focused-view-study-v2.png).
+- [Geometry-guided three-pole alignment study; full weapon transition and cloth physics remain open](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clown-split-flag-alignment-study-v1.png).
+
 ## What the original does
 
 Clownimator uses **Metal Slugs** and **SCOPE_3**. Its special damage hook checks whether the target is living and its **maximum health is strictly below 75**. Only then does it multiply the incoming bullet-damage multiplier by **1.15**, before delegating to the inherited damage path.
@@ -32,7 +45,7 @@ Keep the compact silver/charcoal body, red-and-pale-silver front/rear panels, sh
 
 **Decimator + Clown Upgrade Kit → Clownimator.** The bundled Divine Station recipe establishes the upgrade relationship. It does not by itself prove a maker, workshop or exact dimension of manufacture. Preserve legitimate customization during upgrades without duplicating items or copying incompatible properties. [Divine upgrade atlas](Divine-Station-Upgrade-Atlas).
 
-## Current fabric flags and ribbon-sight concept
+## Earlier preserved art: fabric flags and ribbon-sight concept
 
 ![Clownimator concept with fixed inline flagpoles and a converging ribbon-sight variant](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/clownimator-inline-ribbon-concept-v4.png)
 
