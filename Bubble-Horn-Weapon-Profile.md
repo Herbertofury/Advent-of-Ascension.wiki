@@ -4,6 +4,12 @@
 
 [Original-versus-upgrade gallery](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?q=Bubble+Horn) · [Complete weapon standard](Weapon-Completeness-Standard)
 
+## Released baseline to preserve
+
+Read-only inspection of the released AoA3 3.7.1 / Minecraft 1.20.1 classes confirms that the BaseBlaster firing wrapper calls Bubble Horn’s projectile hook, which creates BubbleShotEntity. The inherited energy consumption uses Spirit, and the class identifies its existing firing sound as ITEM_BUBBLE_GUN_FIRE. Its tooltip and impact hook also carry target-slowing intent. These are released-code findings, not native test footage.
+
+The new idea is the actual trumpet-playing presentation, musical-note styling, horn articulation and optional animated sight, not the invention of bubbles themselves. Preserve source resource and combat behavior unless a separate functional upgrade deliberately changes it. Do not replace Spirit with generic bullets or invent a required physical ammunition magazine.
+
 ## Current visual direction
 
 ![New Bubble Horn concept](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/bubble-horn-musical-concept-v2.png)
@@ -23,7 +29,7 @@ The player actually raises the mouthpiece to their lips and **blows the horn**, 
 - Play: mouthpiece visibly contacts lips; the bell points away from the face; support and valve hands retain clear ownership.
 - Release: lower the instrument naturally; already-created valid bubbles continue only according to their defined gameplay lifetime.
 - Each accepted shot synchronizes breath/playing motion, valve movement, horn audio and bubble emission. Dry or blocked attempts cannot create free projectiles.
-- Musical bubble projectiles are a proposed functional conversion. Damage, resource cost, count, collision and lifetime require explicit balance specifications and authoritative implementation; the artwork does not decide them.
+- Original Bubble Horn already creates bubble projectiles and draws Spirit in the pinned 1.20.1 release. The new mouthpiece, playing pose, musical motifs and horn audio should preserve that baseline by default. Any deliberate change to damage, cost, count, collision or lifetime is a separate functional conversion, not an automatic consequence of the cosmetic attachment.
 - The original mode must remain available. Removing the mouthpiece does not delete the instrument's original cyan valves or other core geometry.
 
 ## Independent musical-bubble sight
