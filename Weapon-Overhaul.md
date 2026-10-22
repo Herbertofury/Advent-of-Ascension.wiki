@@ -317,6 +317,29 @@ All five hive identities have additional Moonlit concepts: Hiver, Hive Cracker, 
 The intended upgrade uses the existing weapon with soul-campfire-inspired materials: three sticks, soul sand or soul soil, and three logs. The proposed layout, unlock and implementation remain open. Preserve the input weapon's identity, condition, attachments, customizations and unknown extension data; consume one weapon to produce one upgraded weapon without duplication. Do not infer a damage buff from the campfire analogy. Soul bees visibly move inside the chambers during charge/release; optional swarm and honey-built sights retain a clear center. Shared animation art still requires individual host fitting and native AoA/TaCZ tests where applicable.
 
 
+## Current dragon, vapor, gold and magazine directions
+
+The latest selected [Dragilator](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Adragilator) and [Frosticator](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Afrosticator) concepts use entirely new flowing chassis. Both retain living salamander-like dragons and circular dragon-eye details. Frosticator now has a full shoulder stock. The earlier plate-covered bodies and subsequent proportion studies were not the owner's final design direction.
+
+Their intended presentation includes a supported crawl during inspection, a movement closer toward the player on focus, and breath forming a clear sight aperture above the body. The body eye remains fixed while the animal moves. Fire/frost sight effects must preserve a clear view and return predictably on focus loss. These are visual concepts, not implemented autonomous companions or extra attacks. The older Dragilator storyboard belongs to the earlier chassis, not proof of the new rig.
+
+- [Ghoul Gasser](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Aghoul_gasser): sculpted graphite/violet body, two upper vapor reservoirs and three forward purple lights; optional gas-formed sight must keep the reservoirs in their fore-and-aft arrangement and the aiming center clear.
+- [Gold Bringer](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Agold_bringer): reflective metallic gold and controlled glints, plus a proposed optional coin-formed sight. The coin-sight image remains unfinished; no new currency reward is implied.
+- [Golden Fury](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Agolden_fury): a readable sculpted dragon head, barrel through the mouth, golden fire and a proposed optional golden-flame sight.
+- [Golder Bomber](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Agolder_bomber): requested living-dinosaur treatment and dorsal-spike sight remain unfinished. The older artwork is retained, not represented as the completed new request.
+
+All gold-family materials should read as reflective gold rather than flat yellow. White sparkles in the source references are glints, not added physical poles or crosses. Static artwork does not establish animated glints, native effects, accurate hand placement or sight alignment.
+
+### Tommy family: preserve three separate choices
+
+For both Tommy and Tiger Tommy, the requested main magazine presentation is an under-mounted round Tommy-style drum. The current long box magazine is retained as an alternate attachment configuration. A separately requested horizontal top-pan alternate takes visual inspiration from the DP-28/Lewis silhouette. Do not equip multiple magazine presentations simultaneously or introduce a third grip. The new drum artwork and corrected top-pan artwork remain unfinished. [Detailed visual direction and status](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/tommy-magazine-concept-directions.md).
+
+### Filter by documented dimension association
+
+The [Armory dimension filter](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?lane=1.20.1&dimension=mysterium) is live. Its initial evidence maps 53 of 434 raw release-union identities across 16 dimension groups. Unmapped entries are not dimensionless, and they are not missing artwork. Associations are release-specific acquisition references, not exclusive origins or proof of active availability. [Evidence and coverage limits](https://herbertofury.github.io/Advent-of-Ascension/weapon-dimension-associations.json).
+
+All native weapon, complete customization-package and final art acceptance gates remain unchanged.
+
 ## Independent crystal and flag motion prototypes
 
 These are small geometry and motion studies, not completed weapon models. The selected hero concepts remain unchanged.
