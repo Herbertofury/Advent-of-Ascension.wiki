@@ -7,6 +7,14 @@
 
 [Concept art](Soul-Storm-Art-Direction) · [Functional upgrade policy](Functional-Weapon-Upgrades) · [Attachment gallery](Attachment-Concept-Gallery)
 
+## Current selected concept · 22 October 2026
+
+![Soul Storm selected concept candidate, not an in-game screenshot](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-anchored-flame-focus-concept-v1.png)
+
+Five-emitter Soul Flame sight study; the default upgrade has four emitters, with five/six as options Final art review remains open.
+
+[Original-versus-concept comparison and preserved alternatives](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Asoul_storm). Earlier art below is preserved history or a separately labelled variant, not a replacement for this selected main. Original source behavior and all native acceptance gates remain unchanged.
+
 ## Lore and material provenance
 
 The pinned infusion recipe uses a Blaster Frame, two Ghoulasm entries, three Ghostly Powder entries and the Ghastly ingot tag. Ghoulasm appears in the packaged Greckon world loot table; spectral creature tables reference Ghostly Powder. Preserve this haunted material identity in both visual treatments. Original maker and artist intent remain unknown, and retained world data is not proof of current dimension availability.
