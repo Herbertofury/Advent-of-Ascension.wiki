@@ -1,6 +1,6 @@
 # Complete Weapon Standard
 
-**Every weapon is a complete experience, not just a mesh.** This is the mandatory design, implementation and QA contract for the AoA weapon upgrade. All 31 feature groups apply to every weapon review. The first-target register contains 228 weapon IDs; historical/version-exclusive weapons remain additional scope.
+**Every weapon is a complete experience, not just a mesh.** This is the mandatory design, implementation and QA contract for the AoA weapon upgrade. All 31 feature groups apply to every weapon review. The full artwork program covers 434 audited raw release-union IDs, including 411 first-target IDs. The older 228-firearm implementation register is a subset, not the full weapon roster. Shared art never merges distinct registry IDs.
 
 ## 1. The package each weapon must receive
 
@@ -274,3 +274,12 @@ Evidence: Water-Balloon-Bomber-Weapon-Profile and its separately pinned version-
 For this repository's Jekyll deployment, packaged authoring ZIPs are retained in the repository and listed in docs/_config.yml exclusions. Known download links point to repository-hosted files. Interactive models, browsing thumbnails and data remain in the site. Full-resolution concept files stay unchanged in the repository; the armory loads them on demand through a fixed repository origin. When adding a concept, check its routing, the Jekyll exclusion list and test-armory-image-delivery.cjs. A smaller deployment must not mean resampling or deleting the original art. When adding an archive, review its deployment routing and update the exclusion list if appropriate; do not delete source archives or original concept versions to make the site smaller.
 
 Validate changed links and preserved bytes, then check the actual deployment and a representative download. The October 20 delivery change excluded 141 intact archives totaling 197,031,164 bytes; the observed Pages artifact fell from an earlier 888 MB to 706 MB. These are delivery measurements, not native FPS or page-load benchmark claims. GitHub Pages currently limits published site size to 1 GB; keep headroom for the remaining arsenal rather than duplicating every downloadable source bundle into the site.
+
+
+## Dedicated customization artwork for every identity
+
+The [full customization art program](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-customization-art-plan.md) and [434-ID register](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-customization-art-register.json) extend the same 31-feature contract to every audited weapon family. Each identity has 14 dedicated sheet groups: sights; barrels/muzzles/converters; feed/resources; grips/stocks/supports; skins; stickers/emblems; charms; projectiles/tracers; muzzle/charge feedback; impacts/decals; finishers; animation; complete builds/crafting/UI; audio/accessibility.
+
+No category is silently omitted. Use an identity-appropriate equivalent or an explicitly approved exception. Existing evidence is preserved and reconciled rather than reset. Partial candidate art is not an accepted complete package. Base artwork coverage is complete for the current audited roster, but no customization package or native implementation is accepted by this register.
+
+Optional effects and functional conversions remain separate. A visual effect does not authorize a damage, ammo, targeting or terrain-destruction change. Test native results with AoA and TaCZ together.
