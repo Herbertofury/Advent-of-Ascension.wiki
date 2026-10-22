@@ -1,6 +1,6 @@
 # Camo Rifle · selected-slot camouflage contract
 
-**Source-only study · AoA 3.7.1 / Minecraft 1.20.1. Upgrade artwork is pending; this page does not add an illustrated concept or certify a native upgrade.**
+**Released-mechanics study · AoA 3.7.1 / Minecraft 1.20.1. A new sci-fi concept candidate is available below; art review and native upgrade acceptance remain open.**
 
 ## What the released weapon does
 
@@ -32,6 +32,12 @@ Source inputs are not measured final damage, visibility or performance. [Named s
 
 Keep the forest-green camouflage, long gray barrel, dark central grip, broad rear silhouette with negative space, raised optic and blue lens accents. No particular manufacturer or dimension of origin is established by the inspected class and recipe.
 
+## New sci-fi concept candidate
+
+![Camo Rifle sculpted sci-fi concept, not an in-game screenshot](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/camo-rifle-scifi-concept-v2.png)
+
+The new candidate replaces the rejected block-like first study with sculpted sci-fi surfaces while retaining the green camouflage, elongated barrel and raised blue-accented optic. Exact proportions, native hand placement and scope alignment still require review. Earlier artwork is preserved in the [original-versus-concept gallery](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Acamo_rifle). This static artwork does not implement or alter the selected-slot camouflage contract above.
+
 ## Crafting tutorial
 
 ![Camo Rifle infusion ingredients](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/camo-rifle-infusion.webp)
@@ -60,7 +66,8 @@ Place **Sniper Frame** in the base slot. Supply **two Jungle Thorns**, **Grass**
 | Other invisibility source active | Preserve its ownership/duration semantics |
 | Slot switch, death, reconnect, dimension change | No sticky new camouflage state |
 
-- [ ] Obtain and review upgrade concept artwork
+- [x] Obtain a new sci-fi concept candidate and preserve the earlier study
+- [ ] Complete source-fidelity and final art review
 - [ ] Capture original native visibility, held items, scope, sound and projectile behavior
 - [ ] Capture native-colored crafting icons
 - [ ] Test all selection, shift, multiplayer and existing-effect cases
