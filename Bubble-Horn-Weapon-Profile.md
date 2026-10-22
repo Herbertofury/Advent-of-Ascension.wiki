@@ -8,7 +8,7 @@
 
 Read-only inspection of the released AoA3 3.7.1 / Minecraft 1.20.1 classes confirms that the BaseBlaster firing wrapper calls Bubble Horn’s projectile hook, which creates BubbleShotEntity. The inherited energy consumption uses Spirit, and the class identifies its existing firing sound as ITEM_BUBBLE_GUN_FIRE. Its tooltip and impact hook also carry target-slowing intent. These are released-code findings, not native test footage.
 
-The new idea is the actual trumpet-playing presentation, musical-note styling, horn articulation and optional animated sight, not the invention of bubbles themselves. Preserve source resource and combat behavior unless a separate functional upgrade deliberately changes it. Do not replace Spirit with generic bullets or invent a required physical ammunition magazine.
+The new idea is the actual trumpet-playing presentation, musical-note styling, horn articulation and optional animated sight, not the invention of bubbles themselves. The earned mouthpiece is now explicitly a functional power upgrade: much higher damage, more projectiles per accepted shot and faster projectiles. Keep the released behavior as the separate original mode. Retain Spirit as the resource family rather than replacing it with generic bullets or inventing a required physical ammunition magazine.
 
 ## Current visual direction
 
@@ -29,8 +29,18 @@ The player actually raises the mouthpiece to their lips and **blows the horn**, 
 - Play: mouthpiece visibly contacts lips; the bell points away from the face; support and valve hands retain clear ownership.
 - Release: lower the instrument naturally; already-created valid bubbles continue only according to their defined gameplay lifetime.
 - Each accepted shot synchronizes breath/playing motion, valve movement, horn audio and bubble emission. Dry or blocked attempts cannot create free projectiles.
-- Original Bubble Horn already creates bubble projectiles and draws Spirit in the pinned 1.20.1 release. The new mouthpiece, playing pose, musical motifs and horn audio should preserve that baseline by default. Any deliberate change to damage, cost, count, collision or lifetime is a separate functional conversion, not an automatic consequence of the cosmetic attachment.
+- **Earned power upgrade:** blowing through the equipped mouthpiece substantially increases damage, musical-bubble count per shot and projectile speed. This is explicitly functional, not merely cosmetic. Preserve the unmodified original mode separately. Exact multipliers, resource cost and unlock route remain tuning/design work; do not silently cancel the requested power increase with compensating nerfs.
 - The original mode must remain available. Removing the mouthpiece does not delete the instrument's original cyan valves or other core geometry.
+
+## Earned power-up requirements
+
+The mouthpiece must be earned through progression, with its exact recipe or reward route designed against the relevant release. It should feel like a major payoff: stronger hits, a visibly fuller musical volley and clearly faster bubbles.
+
+- Resolve damage, projectile count and projectile motion from the equipped, legitimately unlocked attachment. Tooltips and previews must show the same resolved values used by the server.
+- All volley projectiles need correct owner and shot identity. Verify actual damage against Minecraft/AoA invulnerability and hit-processing rules so extra bubbles are not merely decorative copies that fail to deliver the intended upgrade. Do not globally disable damage safeguards.
+- The original bubble entity has its own per-tick motion behavior. Validate actual travel speed, not just an initial-speed number that another update immediately cancels. Original mode retains its released behavior.
+- Keep Spirit as the resource family. Cost, cooldown and lifetime are explicit tuning decisions, not assumed penalties. No damage multipliers, free resources or final recipe are claimed as implemented by the concept art.
+- Removing the mouthpiece returns to original mode; the independent bubble sight can remain equipped. Test earned-state persistence, save/reload, transfer rules and multiplayer authority.
 
 ## Independent musical-bubble sight
 
