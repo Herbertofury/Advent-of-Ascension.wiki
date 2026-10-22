@@ -283,3 +283,35 @@ The selected new lore is that the front propeller gives each shot an extra boost
 - [Per-shot propeller gust](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/darkly-guster-propeller-gust-study-v1.png): coordinate air impulse, propeller acceleration and shot presentation without hiding the target.
 
 These modes are proposed attachments for a fictional Minecraft weapon, not implemented entities or existing AoA mechanics. Before implementation, define one authoritative item owner, resource accounting, valid target rules, visibility and range, cancellation, dimension changes, despawn/recovery and multiplayer synchronization. A concept image showing held and hovering views does not authorize free item duplication or extra ammunition. Do not claim that illustrated character hands prove native player-rig fit.
+
+
+## Latest transformation and additional-variant direction
+
+The gallery now preserves earlier concepts while separating hero artwork from animation-intent sheets. These illustrations do not establish native implementation or final fidelity acceptance.
+
+- Hot Shot: pump-style concept, living flame stock and optional flame sight.
+- Heat Wave: two barrels, stock and pump, with all three flames participating in sight alignment. Exact concentric alignment remains an open correction.
+- MK-Fung: front yellow, tallest middle green and rear blue mushrooms emit matching spores to form one clear sight.
+- Fragment: upper fragments separate into a sight and reassemble; body, barrel and core remain intact.
+- Whimsy Winder: paired angel wings fold into a clear aperture and return; preserve the propeller identity.
+- Skullo Blaster: pale skull muzzle, purple flames, curled violet rear and independent flame-sight transformation.
+- Soul Spark: the open space between cyan rails contains branching lightning, not a solid zigzag ornament.
+- Mind Blaster: compact dark looped body and cyan split-front identity, with a new psychic-energy visual candidate.
+- Froster: dark-banded cyan chambers and forked front, with frost crystallizing into a clear aperture and sublimating on focus loss.
+- Light Blaster: green crest crystals form a clear sight on focus and return to their original crest. The focused study includes a corrected first-person view.
+
+### Earned musical horn upgrades
+
+Bubble Horn and Hell Horn retain normal use while offering an earned optional playable mouthpiece. The character actually blows the horn and works its valves. This upgrade is intended to provide substantially more damage, projectile count and speed; exact multipliers, progression and unlock costs remain open. Hell Horn adds musical hell-flame bubbles and hell bubbles, with a separate flaming bubble sight that pops on release. These are proposed upgrades, not claims about released source behavior. Preserve server-authoritative resource use and verify damage timing rather than assuming overlapping bubbles all deal damage.
+
+### Clown flags: corrected split-open mechanism
+
+The source-verified Clownimator, Clowno Pulse and Clownershot use three poles arranged along the barrel. Each pole has two flag halves that split to form its own aperture. Pole tips may rise or lower until all three apertures align along the sightline, then restore their original resting positions when unfocused. Do not stretch one flag down into an unrelated ring or spread the poles sideways. The earlier focused appearance remains the reference; its old side transition is superseded. The attachment is optional and on by default, with explicit off preserved. A separate convergence-style variant remains planned. Clownershot retains candy-cane styling, a stock and two barrels. Component tests do not establish native rendering or cloth acceptance.
+
+### Moonlit Hive is an addition
+
+All five hive identities have additional Moonlit concepts: Hiver, Hive Cracker, Hive Blaster, Hive Howitzer and Hive Staff. Keep their base concepts and original modes. Silver chitin, midnight structure, soul-cyan chambers and soul bees are shared art direction, not a reason to merge distinct identities or copy one weapon's mechanics to another.
+
+[Moonlit crafting and data-preservation proposal](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/moonlit-hive-design.md)
+
+The intended upgrade uses the existing weapon with soul-campfire-inspired materials: three sticks, soul sand or soul soil, and three logs. The proposed layout, unlock and implementation remain open. Preserve the input weapon's identity, condition, attachments, customizations and unknown extension data; consume one weapon to produce one upgraded weapon without duplication. Do not infer a damage buff from the campfire analogy. Soul bees visibly move inside the chambers during charge/release; optional swarm and honey-built sights retain a clear center. Shared animation art still requires individual host fitting and native AoA/TaCZ tests where applicable.
