@@ -74,6 +74,42 @@ The dark angular component beneath the forward-middle body is a **magazine**, no
 
 These are static design studies, not original gameplay captures or implemented effects. The impact sheet does not establish actual effect scale or authorize terrain destruction. Finishers require a confirmed valid outcome; cosmetic variants cannot silently change damage, projectile count or resource costs. The full attachment, handling, animation, audio and compatibility package remains open.
 
+
+
+### Additional dedicated design directions
+
+#### Separate stickers and emblems
+
+![Separate stickers and emblems](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-emblems-stickers-study-v2.png)
+
+Decal and emblem artwork remains distinct from the charm attachment. Static, animated and glowing versions need individual implementation and visibility checks.
+
+#### Handling surfaces and finishes
+
+![Handling surfaces and finishes](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-handling-surfaces-study-v1.png)
+
+This sheet explores rear-grip finishes, a rear pad and a forward contact surface. The underslung angular component remains the magazine, not a fixed foregrip. No human-hand pose or native clearance is proven by this exterior study.
+
+#### Shot feedback and reduced effects
+
+![Shot feedback and reduced effects](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-shot-feedback-study-v1.png)
+
+The original-inspired mode retains a ballistic presentation: localized shot flash, brief recovery and a lower-bloom decorative option. The illustration does not introduce a charge mechanic or continuous beam. Actual timing, intensity, occlusion and source behavior require native tests.
+
+#### Inspect presentation
+
+![Inspect presentation](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-inspect-motion-study-v1.png)
+
+Ready, present, detail and return are pose directions. The seated magazine stays in place while the charm settles. This does not implement reload/resource service, player-hand animation, a floating companion or item duplication.
+
+#### Audio and accessibility direction
+
+![Audio and accessibility direction](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-audio-accessibility-direction-v1.png)
+
+The board proposes sound character and optional comfort controls. It contains no recorded SFX, measured waveform, implemented setting or hearing-safety claim. Its magazine pictogram is generic audio illustration, not a replacement for the corrected magazine geometry. Reduced presentation must preserve gameplay-critical status and timing.
+
+Thirteen of the fourteen dedicated-sheet groups now have at least one partial candidate. That is coverage of initial design directions, not thirteen completed groups or acceptance of every option. The loadout/build UI category remains open. Reload, full hand rig, complete attachment combinations, final audio assets and native AoA plus TaCZ verification are still required.
+
 ### Planned identity-specific barrel transformations
 
 - **Violet Needle:** a focused purple energy bolt conversion with a precise, readable trail. It requires a declared projectile/resource adapter rather than merely repainting native bullets and claiming a new effect.
