@@ -254,3 +254,32 @@ Six new visual studies replace the earlier Creepoid, Lelyetian, Lyonic, Noxious,
 ### Historical Experiment W801
 
 The 1.12.2 Experiment W801 now has its own dedicated yellow/cyan visual candidate, with twin forward prongs and distinct lower fixtures. It is not assigned the later Experiment W-801 artwork by assumption. The later release entry is unchanged. Exact proportions, native hand fit, gameplay parity and save migration remain open.
+
+
+## Dedicated customization program: every audited weapon
+
+The [complete customization art program](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-customization-art-plan.md) covers all 434 audited raw release-union IDs, including 411 first-target identities, without discarding the older 228-firearm implementation subset. Every identity retains the 31-feature contract and 14 dedicated sheet groups. No customization package or native weapon is accepted merely because its base image exists.
+
+[Abominator’s corrected magazine and separate studies](Abominator-Weapon-Profile) now distinguish the magazine from a fixed foregrip and separate sights, muzzles, skins, charms/emblems, tracers, impacts and finishers. Handling, animation, audio and compatibility remain open.
+
+## Bubble Horn: actually play the trumpet
+
+[Bubble Horn’s dedicated profile](Bubble-Horn-Weapon-Profile) documents the optional mouthpiece attachment: the player raises it to their lips and blows the horn, with valve-playing motion, horn notes and musical bubble projectiles synchronized to accepted firing. This is not merely a sound replacement over a normal shooting pose. The original mode and earlier alternate concept remain available.
+
+![Bubble Horn playing concept](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/bubble-horn-trumpet-playing-study-v1.png)
+
+The independent musical-bubble sight forms on focus and pops on focus loss. The mouthpiece and sight can be selected independently; their combined first-person clearance, sound, resource use and multiplayer behavior still require implementation and native tests. These are proposed game features, not released-source claims.
+
+## Darkly Guster: living bat-winged propeller blaster
+
+The corrected wing direction sweeps upward and backward toward the rear, rather than projecting one oversized wing forward. The matched wings idle with a flap and fold into a readable sight when focused. Keep a stable aiming center while allowing playful peripheral motion.
+
+![Corrected wings and focus transition](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/darkly-guster-wing-sight-study-v2.png)
+
+The selected new lore is that the front propeller gives each shot an extra boost. Every valid shot should therefore carry a readable gust of air alongside its projectile and synchronized propeller motion. Projectile type, actual boost magnitude and resource balance remain explicit implementation decisions, not facts inferred from the illustration.
+
+- [Playful fly-around inspect](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/darkly-guster-inspect-flight-study-v1.png): lift, loop and return safely to the hand. Cosmetic inspect motion must not create extra items or shots.
+- [Optional follower modes](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/darkly-guster-follower-modes-study-v1.png): a companion mode follows and attacks valid game enemies; a separate linked mode stays nearby but fires only when the player fires. Normal handheld use remains available.
+- [Per-shot propeller gust](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/darkly-guster-propeller-gust-study-v1.png): coordinate air impulse, propeller acceleration and shot presentation without hiding the target.
+
+These modes are proposed attachments for a fictional Minecraft weapon, not implemented entities or existing AoA mechanics. Before implementation, define one authoritative item owner, resource accounting, valid target rules, visibility and range, cancellation, dimension changes, despawn/recovery and multiplayer synchronization. A concept image showing held and hovering views does not authorize free item duplication or extra ammunition. Do not claim that illustrated character hands prove native player-rig fit.
