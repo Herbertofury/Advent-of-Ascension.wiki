@@ -28,13 +28,51 @@ The released `infusion_abominator.json` uses one Gun Frame as its input and six 
 
 The released `upgrade_kit_iominator.json` converts Abominator into Iominator using an Ancient Upgrade Kit. That existing upgrade remains distinct from our proposed modular parts.
 
-## Premium concept exploration
+## Current concept and corrected magazine
 
-![Abominator original-inspired concept and alternate barrels](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-concept-exploration-v1.png)
+![Abominator with corrected magazine](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-magazine-concept-v2.png)
 
-The small pixel inset inside the generated concept is an illustrative reconstruction, not an exact source extraction. The actual source sprite is shown separately below. The concept establishes a direction; hand fit, ammunition/feed presentation, moving parts and reload clearance remain unaccepted. Do not export it as a mechanically validated final model.
+The dark angular component beneath the forward-middle body is a **magazine**, not a fixed foregrip. It must remain visually distinct and removable in its proposed resource-service animation. This artwork clarifies the intended design; hand fit, feed ownership, clearance and native reload behavior are still unaccepted.
+
+[Preserved earlier concept](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-concept-exploration-v1.png). The earlier generated pixel inset is an illustrative reconstruction, not exact source evidence.
 
 ![Actual released Abominator sprite](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-original-sprite.png)
+
+### Separate customization and effects studies
+
+#### Magazine and resource-service presentation
+
+![Magazine and resource-service presentation](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-magazine-study-v1.png)
+
+#### Sights and aim options
+
+![Sights and aim options](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-sights-study-v1.png)
+
+#### Muzzles and proposed converters
+
+![Muzzles and proposed converters](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-muzzles-converters-study-v1.png)
+
+#### Skins and material finishes
+
+![Skins and material finishes](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-skins-finishes-study-v1.png)
+
+#### Charms and emblem candidates
+
+![Charms and emblem candidates](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-charms-emblems-study-v1.png)
+
+#### Projectile and tracer candidates
+
+![Projectile and tracer candidates](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-projectiles-tracers-study-v1.png)
+
+#### Impact and surface-decal candidates
+
+![Impact and surface-decal candidates](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-impacts-decals-study-v1.png)
+
+#### Optional finisher-effect candidates
+
+![Optional finisher-effect candidates](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-finisher-effects-study-v1.png)
+
+These are static design studies, not original gameplay captures or implemented effects. The impact sheet does not establish actual effect scale or authorize terrain destruction. Finishers require a confirmed valid outcome; cosmetic variants cannot silently change damage, projectile count or resource costs. The full attachment, handling, animation, audio and compatibility package remains open.
 
 ### Planned identity-specific barrel transformations
 
