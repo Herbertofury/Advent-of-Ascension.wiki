@@ -42,6 +42,10 @@ Native export/load, real hand/skin/FOV combinations, attachment-switch transitio
 
 The Discharge rebuild now follows a **concept-led generated base → artist cleanup → separated moving parts → UV/material revision → rigging → native AoA + TaCZ verification** route. The earlier authored model is preserved as a backup, not the active refinement target. No complete weapon has passed all visual, animation, customization and native gates yet.
 
+
+
+**Generator role:** a very rough starting scaffold only. Preserve useful proportions, then deliberately rebuild and refine individual surfaces, textures, moving parts and interfaces against the concept. Do not restart the whole weapon unnecessarily, wait for a generator to deliver a finished asset, or confuse a higher-resolution output with production quality.
+
 ### Newly checked upstream options
 
 These are primary-source checks on this date, not a claim to have surveyed every tool or proved which is best. Newer releases must earn adoption through a controlled comparison against the same reference and acceptance gates.
