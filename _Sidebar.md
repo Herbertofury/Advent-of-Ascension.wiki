@@ -109,6 +109,16 @@
 - [Legacy model atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Legacy-Model-Atlas)
 - [1.12.2 entity atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Entity-Atlas-1.12.2)
 
+<!-- weapon-inspirations-navigation:start -->
+### [Weapon inspirations](Weapon-Inspirations)
+
+- [Gaming weapons](Video-Game-Weapon-Inspirations) · [Volume 2](Video-Game-Weapon-Inspirations-Volume-2)
+- [Historical & experimental guns](Historical-and-Experimental-Gun-Inspirations)
+- [Minecraft gun mods](Minecraft-Gun-Mod-Inspirations) · [Explore](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/)
+- [TaCZ gunpacks](TaCZ-Gunpacks) · [Rankings](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
+
+<!-- weapon-inspirations-navigation:end -->
+
 <details><summary>Optional weapon upgrade</summary>
 
 - [Search weapons across three releases](https://herbertofury.github.io/Advent-of-Ascension/weapon-coverage-atlas.html)
@@ -164,25 +174,3 @@
 - [Whole historical block batch and registry identities](Whole-Historical-Block-Batch-2026-10-18)
 
 - [Whole Snapshot source and dimension programs](Snapshot-Whole-Programs-2026-10-18)
-
-
-<!-- additional-weapon-research:start -->
-### Additional weapon discoveries
-
-- [New gaming inspirations](Video-Game-Weapon-Inspirations-Volume-2)
-- [Expanded historical gallery](Historical-and-Experimental-Gun-Inspirations#new-research-additions)
-- [Sources for new discoveries](Weapon-Inspiration-Media-Sources-Expansion)
-<!-- additional-weapon-research:end -->
-
-<!-- weapon-inspirations-navigation:start -->
-## [Weapon inspirations](Weapon-Inspirations)
-
-- [Video-game weapons](Video-Game-Weapon-Inspirations)
-  - [Volume 2](Video-Game-Weapon-Inspirations-Volume-2)
-- [Historical & experimental guns](Historical-and-Experimental-Gun-Inspirations)
-- [Minecraft gun mods](Minecraft-Gun-Mod-Inspirations)
-  - [Browse all mods](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/)
-  - [TaCZ gunpacks](TaCZ-Gunpacks)
-  - [Browse TaCZ packs](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
-
-<!-- weapon-inspirations-navigation:end -->

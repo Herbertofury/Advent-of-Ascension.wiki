@@ -142,15 +142,6 @@ Hari Vulkan/24 OpenGL overlay cases. Current Playtest is updated in place with
 all existing worlds/configs/IDs retained. Full acquisition, historical/latest union
 and 2,000 FPS remain open.
 
-
-<!-- additional-weapon-research:start -->
-### Additional weapon discoveries
-
-- [New gaming inspirations](Video-Game-Weapon-Inspirations-Volume-2)
-- [Expanded historical gallery](Historical-and-Experimental-Gun-Inspirations#new-research-additions)
-- [Sources for new discoveries](Weapon-Inspiration-Media-Sources-Expansion)
-<!-- additional-weapon-research:end -->
-
 <!-- weapon-inspirations-navigation:start -->
 ## [Weapon inspirations](Weapon-Inspirations)
 
