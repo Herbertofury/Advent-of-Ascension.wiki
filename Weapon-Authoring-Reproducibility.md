@@ -148,3 +148,31 @@ Future exports must test the complete parent hierarchy and first-person view tra
 The saved world was labeled creative in the menu, but instrumentation showed the actual player in survival. Five empty-ammo use returns were false and produced no accepted cosmetic shot notification. After supplying a bounded stack of 16 discharge capsules in the QA save, one shot consumed one capsule, increased weapon durability damage by one, generated four projectile-join observations, returned true from the original AoA firing method and delivered one accepted owner-only cosmetic signal. This is one bounded survival-shot check, not full gameplay, damage balance, multiplayer, audio or release acceptance. The world was saved and the client exited normally with code zero.
 
 The current source contains motion on three dorsal plate owners. A new export preserves 48 sampled poses through an explicitly reflected coordinate basis, with 1,008 representative pose-point checks and a maximum discrepancy of approximately 2.11e-8 source units. The shot candidate retimes that motion to 0.45 seconds; a separate inspect-data clip preserves the original 47/24-second interval. The inspect clip is not yet bound to an in-game inspect input. Static emitter and trigger owners are not falsely counted as animated. Parser and native checks for this new motion remain pending.
+
+## Refined artist source and native inspection (2026-10-23, 11:08 UTC)
+
+This later checkpoint supersedes the pending-motion status above. The active editable artist candidate is v96, with recessed mirrored front light pockets and revised ivory coating. Earlier artist sources and the original generator scaffold remain preserved. These are incremental artist edits, not a new generator result or final visual approval.
+
+### Recheck transport after every art change
+
+The revised transport contains nine owned meshes and 94,148 evaluated triangles. All 47,779 source vertices were matched across 48 sampled poses; maximum position discrepancy was approximately 2.35e-8 source units. All 190,840 corners retained explicit provenance. Three-pose corner checks found zero UV discrepancy and normal error below 1e-7. The actual pinned loader CPU probe exercised all meshes, with zero position/UV error and normal error approximately 2.98e-8. These checks do not establish frame-rate performance or full collision freedom.
+
+A same-camera source/transport render comparison measured mean RGB difference 0.232/255; about 0.020% of pixels differed by more than 20 in any channel. This is a bounded offline comparison, not a native or lossless-texture claim. Small source-pattern sampling differences remain. The new artist revision and its transported materials were then observed in the combined Forge/AoA/TaCZ client.
+
+### Capture modifiers at input time
+
+An initial quick Shift+F8 chord sometimes selected the fire preview because the modifier was sampled on the later game tick, after Shift had been released. The corrected implementation captures the modifier with the key-press event in a bounded eight-entry FIFO, then consumes that snapshot on the game tick. Controlled ordering, empty, clearing and overflow cases passed; quick inspect selection was also observed in the real client. Lifecycle resets clear pending snapshots. This is not exhaustive input stress coverage.
+
+The actual animation parser accepted two clips, nine channels and 306 keys. The inspection adds a restrained rigid side turn to expose the energy cell and front detail while preserving the exported dorsal-plate movement. The fire clip remains unchanged from the separately checked owner-motion export. Native observations include opening, side reveal, return to rest, and switching away mid-inspection followed by a correct resting pose on return. Emitters and trigger remain static; they are not claimed as animated merely because they have separate owners.
+
+### Fit real hands, not a flattering camera
+
+The side inspection revealed shallow right-hand grip contact. The correction moved only the right-arm pose/contact target, leaving the left support, geometry payloads, materials, view and gameplay unchanged. The pinned player arm geometry spans local Y=-2 through Y=10; the fit targets the center of its terminal four-pixel hand region, Y=8, rather than the fingertip endpoint. The revised contact point lies inside the closed grip under three-axis ray tests and was visually checked on the slim player model. Point containment is not full hand collision clearance. Normal-width skins, other poses and FOVs remain unverified. No arm stretching was used.
+
+### Bounded native firing and footage
+
+A further survival shot after starting inspection consumed one capsule (15 to 14), increased durability damage from 6 to 7, produced four projectile-join observations, returned true from the original AoA method and delivered its owner-only cosmetic notification. The post-shot capture showed the resting pose. Input/shot order is logged, but the exact interruption frame was not recorded as a continuous sequence, so it is not an exhaustive animation-transition test.
+
+A separate 3.08-second silent native inspection clip was delivered to the owner, encoded from 55 unaltered desktop screenshots using their recorded capture intervals. It is progress footage, not a frame-rate benchmark or audio test. The QA world was saved and the client exited with code zero at 11:08 UTC.
+
+**Acceptance remains open:** final concept fidelity, complete hand/pose coverage, ADS, reload, attachments, sound, multiplayer, actual performance and broad compatibility. Zero complete weapon packages are accepted. The public v1 toolkit remains unchanged; these later local studies do not silently replace its pinned download.
