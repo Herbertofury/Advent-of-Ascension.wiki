@@ -114,3 +114,37 @@ For texture transport, keep source image lookups explicitly bound to a source UV
 The energy-cell window also needs a real translucent pass: Blender transmission/IOR is not Minecraft texture alpha. A separate owned adapter now compiles against the installed mapped Forge 1.20.1 and pinned loader classes. It uses the loader's full-root translucent traversal, applies normal correction only when verified for that path, and flushes only its requested layer. Six controlled stub cases cover empty draws, correction on/off, exception cleanup, unexpected multiple layers and out-of-draw calls. These are not GPU or native tests. The active bridge and game resources are unchanged; explicit glass alpha, shell ordering, real lighting, parent motion and actual TaCZ player hands still require in-game verification.
 
 These later local refinements do not silently update the downloadable v1 toolkit or its pinned hash above.
+
+## Direct texture transport and first native load (2026-10-23)
+
+The generated scaffold is still only a starting point. The editable artist source remains v72; no weapon has passed final art or gameplay acceptance.
+
+### Preserve material data rather than rebaking blindly
+
+The initial full-resolution Blender bake was killed before producing output. A smaller bake completed but was rejected because linear constant colors had been written as encoded color values, visibly darkening the result. The replacement transport explicitly decodes source color into linear light, samples the preserved source UVs, then encodes only the base-color atlas back to sRGB. Metallic and roughness remain data channels. Controlled sampling/color tests passed.
+
+Constant materials share padded atlas tiles; image-varying surfaces retain unique islands. Small UV islands were enlarged as complete islands, rather than painting over isolated failed samples. In the latest independent centroid check, newly black samples fell from one to zero. Fine-pattern sampling differences remain, so this is not a blanket lossless-texture claim.
+
+Emission uses a normalized atlas plus explicit gain of five. The thin-shell glass texture is a native rendering candidate, not an assertion that alpha blending reproduces Blender transmission and IOR.
+
+### Preserve corner normals and actual movement ownership
+
+Recalculated normals after mesh grouping failed the selected tolerance. Instead, export carries the source rest normal explicitly per corner. Vertex/corner provenance verifies complete coverage, with motion positions checked across 48 frames and corner normal/UV transport checked at three poses. These bounded checks do not establish continuous collision clearance, hand fit, or GPU correctness.
+
+The pinned loader's Y reflection reverses triangle orientation. A real loader CPU probe showed the glass orientation changing from a negative to a positive winding/normal dot product after compensating index order. All nine exported meshes, 88,036 triangles, were subsequently exercised through the real loader's vertex consumer. This verifies local transport, not the entire game rendering chain.
+
+### Native loading is a separate acceptance gate
+
+Repeated startup attempts were killed with exit code -9. The exact killer was not established. Avoidable full-document geometry copies were replaced by sequential copies of only the selected mesh payload; seven controlled tests passed, but a measured memory saving has not been claimed.
+
+Older assistant-created intermediate Blender checkpoints were retained in private file storage before their temporary RAM-backed copies were removed. The current editable source, transport source, original generator output and rollback archives were preserved. After freeing approximately 992 MB of these intermediates, the combined Forge/AoA/TaCZ client reached the existing creative QA world and logged successful loading of the generated visuals.
+
+The first native view did not show the weapon. Source inspection identified the parentless Bedrock root conversion, `(24 - pivotY) / 16`, which the initial view-fit calculation had omitted. A resource-only correction compensates that global offset without modifying artist geometry or stretching the arms. The first resource reload ended with another -9 exit. After preserving and releasing more intermediate checkpoint copies (1.82 GB total), the corrected view was visibly verified in the combined client. A second framing-only adjustment and live reload also succeeded. Hand contact, glass/depth behavior, detailed animation and final art acceptance remain open.
+
+Future exports must test the complete parent hierarchy and first-person view transform, not only individual mesh arrays. A successful load message is not proof that an asset is visible, well-held, correctly shaded, or ready to ship.
+
+### Bounded original-gameplay check
+
+The saved world was labeled creative in the menu, but instrumentation showed the actual player in survival. Five empty-ammo use returns were false and produced no accepted cosmetic shot notification. After supplying a bounded stack of 16 discharge capsules in the QA save, one shot consumed one capsule, increased weapon durability damage by one, generated four projectile-join observations, returned true from the original AoA firing method and delivered one accepted owner-only cosmetic signal. This is one bounded survival-shot check, not full gameplay, damage balance, multiplayer, audio or release acceptance. The world was saved and the client exited normally with code zero.
+
+The current source contains motion on three dorsal plate owners. A new export preserves 48 sampled poses through an explicitly reflected coordinate basis, with 1,008 representative pose-point checks and a maximum discrepancy of approximately 2.11e-8 source units. The shot candidate retimes that motion to 0.45 seconds; a separate inspect-data clip preserves the original 47/24-second interval. The inspect clip is not yet bound to an in-game inspect input. Static emitter and trigger owners are not falsely counted as animated. Parser and native checks for this new motion remain pending.
