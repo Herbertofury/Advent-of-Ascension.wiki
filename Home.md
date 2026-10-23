@@ -145,5 +145,6 @@ and 2,000 FPS remain open.
 <!-- weapon-inspirations:start -->
 ## Weapon inspirations
 
+- [Video-game weapon inspirations](Video-Game-Weapon-Inspirations)
 - [Historical and experimental gun inspirations](Historical-and-Experimental-Gun-Inspirations)
 <!-- weapon-inspirations:end -->

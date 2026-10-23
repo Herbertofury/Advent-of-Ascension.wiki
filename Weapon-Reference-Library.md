@@ -131,5 +131,6 @@ The cloud authoring check found no NVIDIA device nodes or `nvidia-smi` executabl
 <!-- weapon-inspirations:start -->
 ## Weapon inspirations
 
+- [Video-game weapon inspirations](Video-Game-Weapon-Inspirations)
 - [Historical and experimental gun inspirations](Historical-and-Experimental-Gun-Inspirations)
 <!-- weapon-inspirations:end -->
