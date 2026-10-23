@@ -10,6 +10,10 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 [Reference library](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Reference-Library) · [Implementation checklist](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Upgrade-Backlog) · [Original item atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas)
 
+## Current production methods — 2026-10-23 UTC
+
+[Checked upstream tools, observed mesh-editing lessons and promotion gates](Weapon-Authoring-Reproducibility#current-methods-review--2026-10-23-utc). Discharge now follows a concept-led generated-mesh rebuild; its earlier authored model is backup-only. Generator output, research candidates and passing source tests are not finished weapon acceptance.
+
 ## Reproduce the authoring checks
 
 [Run the 21 scoped test suites from clean source archives](Weapon-Authoring-Reproducibility). Includes exact input hashes and the corrected Baronator fixture packaging. These are authoring checks, not native game or visual-quality acceptance.
