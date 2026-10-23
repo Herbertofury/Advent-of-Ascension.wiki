@@ -38,3 +38,33 @@ The viewer suites also depended on sibling HTML files. The runner now stages tho
 ## Still required in game
 
 Native export/load, real hand/skin/FOV combinations, attachment-switch transitions, actual translucent rendering and aim readability, shader/Vulkan compatibility, multiplayer, persistence and measured frame times. None of those gates is passed by this source-only receipt.
+## Current methods review — 2026-10-23 UTC
+
+The Discharge rebuild now follows a **concept-led generated base → artist cleanup → separated moving parts → UV/material revision → rigging → native AoA + TaCZ verification** route. The earlier authored model is preserved as a backup, not the active refinement target. No complete weapon has passed all visual, animation, customization and native gates yet.
+
+### Newly checked upstream options
+
+These are primary-source checks on this date, not a claim to have surveyed every tool or proved which is best. Newer releases must earn adoption through a controlled comparison against the same reference and acceptance gates.
+
+- **[Pixal3D](https://github.com/TencentARC/Pixal3D):** pixel-aligned image conditioning and multi-view inference are relevant to concept fidelity. Multi-view inputs need matching camera transforms and framing; independently invented angles are not calibrated views. The current hosted trial returned a quota error before producing a mesh. Quality on this weapon remains untested.
+- **[Hunyuan3D-Part](https://github.com/Tencent-Hunyuan/Hunyuan3D-Part):** P3-SAM segments an existing mesh; X-Part completes parts. The released X-Part is described as a light version. Candidate for separating fused generated geometry, not a demonstrated weapon rig or reliable hidden-surface reconstruction. Not yet tested here.
+- **[PartCrafter](https://github.com/wgsxm/PartCrafter):** generates multiple parts from one image. Candidate for a controlled multipart comparison; no local result or native acceptance is claimed. Semantic parts still require artist-defined pivots, clearances and animation ownership.
+- **[TRELLIS.2](https://github.com/microsoft/TRELLIS.2):** official implementation documents image-to-3D with PBR attributes and an NVIDIA GPU requirement of at least 24 GB. Published H100 timings are not CPU estimates. The local CPU study uses the separate [trellis.cpp implementation](https://github.com/pwilkin/trellis.cpp), pinned to `8e4ce11a77d35c3e3a4b3f84a29d92bf5491e64e`; do not conflate the two execution paths.
+
+### Lessons established by the current Discharge study
+
+1. **Fix readable structure in the conditioning image first.** The previous generated base has six front openings instead of the required three. A revised input makes the three broad rectangular openings a single vertical column. This is an input improvement, not evidence that the output is correct.
+2. **Preserve the strong generated silhouette, not its defects.** A plain replacement front casing fixed the count but lost the ornate shape language. It remains a rejected development experiment, not the approved design.
+3. **Measure the local cavity, not the overall bounding box.** A second repair sized cuts from the whole nose envelope and removed too much of the narrower front housing. That experiment was rejected. Measure cross-sections and exterior wall continuity before another cut.
+4. **Remeshing is not automatic repair.** Voxel remeshing, Boolean cuts and decimation still left boundary/non-manifold edges in the trial. Record the weld tolerance, count boundaries separately from branching edges, inspect normals and thin features, and recheck after every destructive operation.
+5. **Texture correction is not finished PBR.** A masked color correction improved orange-to-crimson drift while preserving the original packed maps. It does not remove baked lighting, repair UVs, prove texel density or validate material behavior in game. Keep the original images and source mesh untouched.
+6. **Separate parts before claiming animation readiness.** Independent emitter owners are only an organizational start. Each moving component needs appropriate internal surfaces, pivots, rest transforms and explicit ownership; then verify the complete motion, hands and sight line.
+7. **Isolate expensive jobs.** One fresh CPU generation exited with code -9 without a mesh while a heavy mesh operation overlapped. The cause is unconfirmed. The subsequent run is isolated from heavy voxel/Boolean and native-client work, with parameters, logs and input hash retained. A running process is not a completed result.
+
+### Reusable promotion gate
+
+For every candidate, retain the original concept and source mesh, input/output hashes, tool revision, parameters and licenses. Compare side, front, rear and first-person views before spending time polishing the wrong silhouette. Reject wrong part counts, fused moving parts, texture-only cavities, inaccessible grips, blocked sight lines, destructive remesh artifacts and missing identity-defining features.
+
+Only after those checks: retopologize as needed, separate and rebuild moving parts, author clean UVs and material channels, rig and animate, export, then test with the pinned **AoA and TaCZ together**. Record real hand poses, focus/ADS, reload, inspect, firing, attachment changes, effects, multiplayer behavior and measured performance. Source tests, attractive renders and generator marketing do not waive these gates.
+
+Future method reviews should carry their own checked-on date, official source, tested environment, observed result and adoption decision. A promising paper or tool is **research-only** until it improves an actual asset under these checks.
