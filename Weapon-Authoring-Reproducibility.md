@@ -72,3 +72,12 @@ For every candidate, retain the original concept and source mesh, input/output h
 Only after those checks: retopologize as needed, separate and rebuild moving parts, author clean UVs and material channels, rig and animate, export, then test with the pinned **AoA and TaCZ together**. Record real hand poses, focus/ADS, reload, inspect, firing, attachment changes, effects, multiplayer behavior and measured performance. Source tests, attractive renders and generator marketing do not waive these gates.
 
 Future method reviews should carry their own checked-on date, official source, tested environment, observed result and adoption decision. A promising paper or tool is **research-only** until it improves an actual asset under these checks.
+
+
+### Component-refinement checks added on 2026-10-23
+
+The current study replaces rough generated components incrementally instead of rebuilding the whole weapon from nothing. Three upper armor pieces now have controlled closed geometry and fresh UVs; those local checks do not approve the complete weapon. The visible energy cell is a separate assembly rather than a painted cylinder. Authoring glass and emissive materials still require a target-renderer implementation and native tests.
+
+Close-up review exposed old recesses and lighting artifacts projected into transferred textures. Repaint rebuilt surfaces when their geometry changes; baking source color alone does not make a faithful material. Another rejected pass joined too few nonplanar points and produced obvious facets. Fitting continuous camber from the scaffold and using denser controlled surface topology improved that study. Replacing the obsolete source surface also mattered: stacking two conflicting surfaces caused breakthrough, while deleting every face whose center fell inside the replacement footprint left jagged border gaps. Preserve border coverage and inspect every replacement interface, not just the attractive camera angle.
+
+An independent read-only preflight now distinguishes exact-position analytical welding, boundary edges, branching edges, UV degeneracy, hidden reference meshes and visible mesh counts. Controlled closed/open/UV-failure fixtures and unchanged-source hashes are checked. These counters do not establish self-intersection freedom, clean UV distortion, hand fit, visual fidelity or game acceptance.
