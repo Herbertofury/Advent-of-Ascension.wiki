@@ -127,3 +127,9 @@ The cloud authoring check found no NVIDIA device nodes or `nvidia-smi` executabl
 ## Helldivers gunpack: actual hotfix files
 
 [Direct hotfix archive study](Helldivers-Gunpack-Direct-Study) follows actual data-to-script routing and inspects 57 displays, attachment-dependent clips and 49 resolved LOD pairs. Its Quasar script uses a magazine field to retain cooling time, making typed-state preservation essential for our upgrade/salvage integrations. No native compatibility or frame-time pass is claimed.
+
+<!-- weapon-inspirations:start -->
+## Weapon inspirations
+
+- [Historical and experimental gun inspirations](Historical-and-Experimental-Gun-Inspirations)
+<!-- weapon-inspirations:end -->

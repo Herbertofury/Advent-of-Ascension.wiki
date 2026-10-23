@@ -141,3 +141,9 @@ now pass complete native client/server, normal signed-in production and 24 actua
 Hari Vulkan/24 OpenGL overlay cases. Current Playtest is updated in place with
 all existing worlds/configs/IDs retained. Full acquisition, historical/latest union
 and 2,000 FPS remain open.
+
+<!-- weapon-inspirations:start -->
+## Weapon inspirations
+
+- [Historical and experimental gun inspirations](Historical-and-Experimental-Gun-Inspirations)
+<!-- weapon-inspirations:end -->

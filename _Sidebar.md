@@ -164,3 +164,9 @@
 - [Whole historical block batch and registry identities](Whole-Historical-Block-Batch-2026-10-18)
 
 - [Whole Snapshot source and dimension programs](Snapshot-Whole-Programs-2026-10-18)
+
+<!-- weapon-inspirations:start -->
+## Weapon inspirations
+
+- [Historical and experimental gun inspirations](Historical-and-Experimental-Gun-Inspirations)
+<!-- weapon-inspirations:end -->
