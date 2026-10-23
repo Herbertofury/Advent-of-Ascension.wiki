@@ -148,3 +148,11 @@ and 2,000 FPS remain open.
 - [Video-game weapon inspirations](Video-Game-Weapon-Inspirations)
 - [Historical and experimental gun inspirations](Historical-and-Experimental-Gun-Inspirations)
 <!-- weapon-inspirations:end -->
+
+<!-- additional-weapon-research:start -->
+### Additional weapon discoveries
+
+- [New gaming inspirations](Video-Game-Weapon-Inspirations-Volume-2)
+- [Expanded historical gallery](Historical-and-Experimental-Gun-Inspirations#new-research-additions)
+- [Sources for new discoveries](Weapon-Inspiration-Media-Sources-Expansion)
+<!-- additional-weapon-research:end -->
