@@ -133,4 +133,9 @@ The cloud authoring check found no NVIDIA device nodes or `nvidia-smi` executabl
 
 - [Video-game weapon inspirations](Video-Game-Weapon-Inspirations)
 - [Historical and experimental gun inspirations](Historical-and-Experimental-Gun-Inspirations)
+<!-- minecraft-gun-inspirations:start -->
+- [Weapon inspirations](Weapon-Inspirations)
+  - [Minecraft gun mods: illustrated research](Minecraft-Gun-Mod-Inspirations)
+  - [Minecraft Gun Atlas explorer](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/)
+<!-- minecraft-gun-inspirations:end -->
 <!-- weapon-inspirations:end -->
