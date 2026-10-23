@@ -100,3 +100,10 @@ The search includes Java mods, gunpacks, resource packs, datapacks, firearm-spec
 The earlier Gun Vault spreadsheet was used as a read-only discovery source. Duplicate URLs and search hubs are recorded separately, not counted as new mods. Existing weapon-history and video-game galleries remain unchanged.
 
 ## End of research index
+
+<!-- tacz-gunpack-lab:start -->
+### TaCZ gunpacks: actual additional guns
+
+- [Dedicated TaCZ Gunpack Lab: popularity, favorites and your ratings](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
+- [Illustrated TaCZ gunpack rankings and methodology](TaCZ-Gunpacks)
+<!-- tacz-gunpack-lab:end -->

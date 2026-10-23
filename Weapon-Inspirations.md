@@ -12,4 +12,10 @@ Explore unusual weapon shapes, animated handling and playful fictional effects f
 
 - [Minecraft Gun Atlas: searchable explorer, filters and favorites](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/)
 - [Minecraft gun mod inspirations: illustrated research and exact release evidence](Minecraft-Gun-Mod-Inspirations)
+<!-- tacz-gunpack-lab:start -->
+### TaCZ gunpacks: actual additional guns
+
+- [Dedicated TaCZ Gunpack Lab: popularity, favorites and your ratings](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
+- [Illustrated TaCZ gunpack rankings and methodology](TaCZ-Gunpacks)
+<!-- tacz-gunpack-lab:end -->
 <!-- minecraft-gun-inspirations:end -->

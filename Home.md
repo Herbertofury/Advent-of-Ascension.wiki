@@ -151,6 +151,12 @@ and 2,000 FPS remain open.
 - [Weapon inspirations](Weapon-Inspirations)
   - [Minecraft gun mods: illustrated research](Minecraft-Gun-Mod-Inspirations)
   - [Minecraft Gun Atlas explorer](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/)
+<!-- tacz-gunpack-lab:start -->
+### TaCZ gunpacks: actual additional guns
+
+- [Dedicated TaCZ Gunpack Lab: popularity, favorites and your ratings](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
+- [Illustrated TaCZ gunpack rankings and methodology](TaCZ-Gunpacks)
+<!-- tacz-gunpack-lab:end -->
 <!-- minecraft-gun-inspirations:end -->
 <!-- weapon-inspirations:end -->
 
