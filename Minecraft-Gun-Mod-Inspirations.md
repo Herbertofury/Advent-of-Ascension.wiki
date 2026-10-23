@@ -101,9 +101,8 @@ The earlier Gun Vault spreadsheet was used as a read-only discovery source. Dupl
 
 ## End of research index
 
-<!-- tacz-gunpack-lab:start -->
-### TaCZ gunpacks: actual additional guns
+<!-- weapon-inspirations-navigation:start -->
+## Related collections
 
-- [Dedicated TaCZ Gunpack Lab: popularity, favorites and your ratings](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
-- [Illustrated TaCZ gunpack rankings and methodology](TaCZ-Gunpacks)
-<!-- tacz-gunpack-lab:end -->
+[TaCZ gunpacks](TaCZ-Gunpacks) · [TaCZ ranked explorer](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
+<!-- weapon-inspirations-navigation:end -->

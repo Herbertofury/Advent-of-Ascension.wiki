@@ -142,23 +142,6 @@ Hari Vulkan/24 OpenGL overlay cases. Current Playtest is updated in place with
 all existing worlds/configs/IDs retained. Full acquisition, historical/latest union
 and 2,000 FPS remain open.
 
-<!-- weapon-inspirations:start -->
-## Weapon inspirations
-
-- [Video-game weapon inspirations](Video-Game-Weapon-Inspirations)
-- [Historical and experimental gun inspirations](Historical-and-Experimental-Gun-Inspirations)
-<!-- minecraft-gun-inspirations:start -->
-- [Weapon inspirations](Weapon-Inspirations)
-  - [Minecraft gun mods: illustrated research](Minecraft-Gun-Mod-Inspirations)
-  - [Minecraft Gun Atlas explorer](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/)
-<!-- tacz-gunpack-lab:start -->
-### TaCZ gunpacks: actual additional guns
-
-- [Dedicated TaCZ Gunpack Lab: popularity, favorites and your ratings](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
-- [Illustrated TaCZ gunpack rankings and methodology](TaCZ-Gunpacks)
-<!-- tacz-gunpack-lab:end -->
-<!-- minecraft-gun-inspirations:end -->
-<!-- weapon-inspirations:end -->
 
 <!-- additional-weapon-research:start -->
 ### Additional weapon discoveries
@@ -167,3 +150,16 @@ and 2,000 FPS remain open.
 - [Expanded historical gallery](Historical-and-Experimental-Gun-Inspirations#new-research-additions)
 - [Sources for new discoveries](Weapon-Inspiration-Media-Sources-Expansion)
 <!-- additional-weapon-research:end -->
+
+<!-- weapon-inspirations-navigation:start -->
+## [Weapon inspirations](Weapon-Inspirations)
+
+| Collection | Browse |
+|---|---|
+| Video-game weapons | [Illustrated collection](Video-Game-Weapon-Inspirations) |
+| More gaming references | [Illustrated collection](Video-Game-Weapon-Inspirations-Volume-2) |
+| Historical & experimental guns | [Illustrated collection](Historical-and-Experimental-Gun-Inspirations) |
+| Minecraft gun mods | [Wiki](Minecraft-Gun-Mod-Inspirations) · [Interactive atlas](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/) |
+| TaCZ gunpacks | [Wiki](TaCZ-Gunpacks) · [Ranked explorer](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/) |
+
+<!-- weapon-inspirations-navigation:end -->
