@@ -138,5 +138,6 @@ The cloud authoring check found no NVIDIA device nodes or `nvidia-smi` executabl
 | Historical & experimental guns | [Illustrated collection](Historical-and-Experimental-Gun-Inspirations) |
 | Minecraft gun mods | [Wiki](Minecraft-Gun-Mod-Inspirations) · [Interactive atlas](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/) |
 | TaCZ gunpacks | [Wiki](TaCZ-Gunpacks) · [Ranked explorer](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/) |
+| Creator-hosted discoveries | [Illustrated collection](Minecraft-Gunpack-Creator-Discoveries) |
 
 <!-- weapon-inspirations-navigation:end -->

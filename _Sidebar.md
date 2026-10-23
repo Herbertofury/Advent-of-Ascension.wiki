@@ -116,6 +116,7 @@
 - [Historical & experimental guns](Historical-and-Experimental-Gun-Inspirations)
 - [Minecraft gun mods](Minecraft-Gun-Mod-Inspirations) · [Explore](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/)
 - [TaCZ gunpacks](TaCZ-Gunpacks) · [Rankings](https://herbertofury.github.io/Advent-of-Ascension/minecraft-gun-mods/tacz/)
+- [Creator-hosted discoveries](Minecraft-Gunpack-Creator-Discoveries)
 
 <!-- weapon-inspirations-navigation:end -->
 

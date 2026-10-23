@@ -13,6 +13,7 @@ A single starting point for weapon design references, Minecraft gun content and 
 | **[Historical & experimental guns](Historical-and-Experimental-Gun-Inspirations)** | Unconventional real-world silhouettes and operating motions. |
 | **[Minecraft gun mods](Minecraft-Gun-Mod-Inspirations)** | Gun engines, content packs, artillery and integrations, clearly separated. |
 | **[TaCZ gunpacks](TaCZ-Gunpacks)** | Only packs that add guns, with separate popularity and quality views. |
+| **[Creator-hosted discoveries](Minecraft-Gunpack-Creator-Discoveries)** | Overlooked packs and verified creator channels, including paid or early-access releases. |
 
 ## Browse, compare and save
 
