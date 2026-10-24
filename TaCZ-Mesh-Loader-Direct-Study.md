@@ -145,3 +145,45 @@ Do not add arbitrary zero-position bones to make the check green. Calibrate actu
 [Source and regression evidence](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/soul-storm-v19-hardware-transport.zip) rebuild the opaque hardware from the winding-corrected v19 source. This is not the old v15 geometry repackaged. It includes 46,316 triangles in 10 groups, and explicitly excludes vortex, reticle and living-fire surfaces pending their native material implementation. Six constant base-color swatches are technical placeholders, not finished texture art.
 
 The actual released TML 0.1.8 baker produces 185,264 vertices. Original and compact JSON match in all 1,482,112 baked float values on Java17 and21. JSON shrank from5,119,795 to3,946,341 bytes without changing those consumed values. These are isolated data tests; no native rendering, animation, hands, gameplay or FPS acceptance is claimed.
+
+
+## 2026-10-24: GPU rendering source recheck and no-loss prototype gates
+
+Checked 24 October 2026. This additive update records source research and engineering recommendations, not an installed compatibility test, native visual acceptance or performance result.
+
+### Decision
+
+Keep the existing consumer path as the comparison reference; the isolated checks above do not establish full native correctness. A same-geometry rigid-mesh GPU path is worth a measured prototype, but neither installing a performance mod nor enabling an existing VBO flag proves that custom materials, lighting, animation ownership or the target Hari/Vulkan renderer remain correct. Do not reduce detail or stretch hands to manufacture a gain.
+
+### Current primary sources and version boundaries
+
+The official TML Forge 1.20.1 branch still resolves to `a3faaaf45ed956351278a5b6f86b4140f48439ea`, the revision already documented in this study. A recently updated project page can reflect another platform branch; it is not evidence of a newer Forge fix. The creator documents separate Forge/Fabric/NeoForge dependency families and requires hands to stay cube-based rather than becoming mesh geometry. [TML source](https://github.com/VellEagle/TacZMeshLoader/tree/a3faaaf45ed956351278a5b6f86b4140f48439ea), [creator documentation](https://modrinth.com/mod/tacz-mesh-loader).
+
+Accelerated Rendering's Forge 1.20.1 branch is pinned to `11f149ac716ec757907209dc77b04baaa3f915fc`, committed 17 July 2026. Its declared version is `1.0.14-1.20.1-alpha`, built against Forge 47.4.9 with a declared Forge range beginning at 47.3.19. That metadata is not full-stack compatibility proof. The author describes cached original vertex data transformed through GPU compute, followed by the original draw shader, and states an OpenGL 4.6 requirement. [Pinned properties](https://github.com/Argon4W/AcceleratedRendering/blob/11f149ac716ec757907209dc77b04baaa3f915fc/gradle.properties), [pinned explanation](https://github.com/Argon4W/AcceleratedRendering/blob/11f149ac716ec757907209dc77b04baaa3f915fc/README.md).
+
+This is not just a generic GPU recommendation: the inspected `ComputeShader` directly uses OpenGL compute-shader calls; `MappedBuffer` uses persistent/coherent mapping flags. A hari-vulkan compatibility claim therefore needs evidence for the actual integration and GL entry points. Do not automatically install this beside a Vulkan renderer because a gun mod recommends it for an ordinary OpenGL stack. No incompatible-runtime conclusion is claimed without that check either. [Compute implementation](https://github.com/Argon4W/AcceleratedRendering/blob/11f149ac716ec757907209dc77b04baaa3f915fc/src/main/java/com/github/argon4w/acceleratedrendering/core/backends/programs/ComputeShader.java), [mapped buffer](https://github.com/Argon4W/AcceleratedRendering/blob/11f149ac716ec757907209dc77b04baaa3f915fc/src/main/java/com/github/argon4w/acceleratedrendering/core/backends/buffers/MappedBuffer.java).
+
+### Useful design lesson
+
+The inspected `ClientMesh` API separates retained geometry from per-draw color, light and overlay inputs and distinguishes reload-sensitive builders. That is a useful design boundary, not proof that another renderer can call it without integration work. The inspected source alone does not establish bounded lifetime, failure cleanup, shader compatibility or a speedup for our asset. [ClientMesh](https://github.com/Argon4W/AcceleratedRendering/blob/11f149ac716ec757907209dc77b04baaa3f915fc/src/main/java/com/github/argon4w/acceleratedrendering/core/meshes/ClientMesh.java).
+
+For the original AoA weapon rendering work, keep these channels separate:
+
+- Immutable complete vertex tuples: position, normal, UV and necessary material attributes. Never weld by position alone across UV/hard-normal seams.
+- Dynamic bone transforms and visibility, including detached reload props with exactly one owner.
+- Light, tint, overlay and custom material uniforms, with explicit coordinate spaces.
+- Resource, shader and graphics-context generation/lifetime. A cache hit cannot justify reuse after invalidation.
+
+An existing TML VBO path is not a drop-in substitute for the custom raw material path: its layer choice, normal correction, light-keyed geometry copies and fixed overlay contract differ. Preserve the reference path and verify a deliberately narrow opaque group first; hands, transparent glass and scope/stencil can remain on their existing paths until separately proven.
+
+### Small discriminating experiment
+
+1. Freeze source/export/texture hashes and renderer stack. Verify the actual backend rather than relying on a profile name.
+2. Use one opaque rigid group with unchanged authored geometry/UVs/normals. Compare a fixed camera and a rotating asymmetric object under fixed lights; this exposes wrong normal/light spaces.
+3. Measure CPU submission, frame-time distribution, uploads/cache misses and retained resources independently. Count draw calls: per-bone cached draws can increase them even while reducing CPU vertex work.
+4. Exercise missing/corrupt resources, reload, shader changes, interrupted ownership, multiple world items and clean disposal. Do not flush uncertain partial buffers or infer reclamation from dropping a Java reference.
+5. Reject on visual, ownership or lifecycle regression. A source-level reduction in operations is not a measured FPS result. Native results must identify the exact backend, stack, asset and workload.
+
+### Remaining scope
+
+No new mod was installed, no upstream binary was executed and no game benchmark ran for this review. The target Forge TML branch was rechecked, not upgraded. The OpenGL-specific implementation is a compatibility checkpoint for hari-vulkan, not a reason to silently replace the target renderer. Separate geometry/render optimization from the ongoing texture-lifetime diagnostic and from final art acceptance.
