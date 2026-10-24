@@ -176,3 +176,25 @@ A further survival shot after starting inspection consumed one capsule (15 to 14
 A separate 3.08-second silent native inspection clip was delivered to the owner, encoded from 55 unaltered desktop screenshots using their recorded capture intervals. It is progress footage, not a frame-rate benchmark or audio test. The QA world was saved and the client exited with code zero at 11:08 UTC.
 
 **Acceptance remains open:** final concept fidelity, complete hand/pose coverage, ADS, reload, attachments, sound, multiplayer, actual performance and broad compatibility. Zero complete weapon packages are accepted. The public v1 toolkit remains unchanged; these later local studies do not silently replace its pinned download.
+
+
+## Donor-rig reproducibility before original adaptation (2026-10-24)
+
+This separate M1921 study uses [Khan / Khan_offline's KhanPowder v0.8.68 release](https://www.curseforge.com/minecraft/customization/tacz-khancraftgunpack/files/7960402). The project owner reports a credit-required grant for Khan-owned material, as recorded in [Sources and Credits](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Sources-and-Credits#asset-permissions-khan--khan_offline). That report does not extend to stock audio or other third-party assets. Original source records, texture and notices remain unchanged; this methods update publishes no donor assets.
+
+### Reusable checks
+
+1. Establish corner positions, signed UVs and rotated-cuboid behavior from the pinned TaCZ classes before trusting a viewer's axis or Euler defaults. The study exercises TaCZ 1.1.8-hotfix2 classes in isolation; the [pinned source reference](https://github.com/MCModderAnchor/TACZ/tree/b482eff8c94a733ac8d0910193fca3893954027c) is not a claim that a source checkout and released binary are identical.
+2. Retain named owner hierarchy and local pivots, including geometry-free muzzle, shell and attachment locators. A name containing "hand" can identify a shared weapon ancestor; deleting such names indiscriminately loses valid weapon motion.
+3. Reproduce motion through the actual parser, interpolator and selected model listeners. Record overlay/reset order, unresolved targets and excluded hand, camera and constraint effects. Reopen the saved scene and evaluate its keyed frames; manually assigning matching matrices is not enough to prove saved playback.
+4. Sample keys, nearby discontinuities, dense intermediates and resets with compact matrix streams. Bind inputs, adaptations, oracle output, exact executed tools/classes, runtime and saved scene by hashes. A reformatted successor needs a rerun or an explicit unexecuted label.
+
+### What the bounded checks establish
+
+The editable hierarchy has 54 named owners and 662 nonzero-area meshes from 663 selected cuboid records. The fully degenerate stock cube and omitted zero-area faces remain recoverable from the unchanged source.
+
+All 17 saved snapshot frames passed reopened evaluation, with exact stored UVs and maximum coordinate-component difference about 7.153e-7 native model units. A separate 1,104-request check covered all 54 owners/anchors, shoot, tactical and empty drum reloads, keys plus/minus 1e-5 seconds, 60 Hz intermediates and three equal reset poses. Worst representation discrepancy was about 1.238e-6, below the unchanged donor 2e-6 comparison gate. This is not a physical-clearance tolerance or a Discharge acceptance threshold. Dense corner references use native world matrices applied to unchanged local corners; they are not separately emitted float32 renderer vertices.
+
+The saved action still contains only sparse CONSTANT-held snapshots. Dense poses were transient checks, not a saved continuous animation. Removing 26 hand-scale channels from the separate adaptation and excluding hand listeners from the weapon-only oracle does not demonstrate normal-hand fit. Retarget canonical hand geometry with rigid transforms and solve contacts separately.
+
+**Still open:** continuous collision clearance, complete controller blending, prop ownership, interruption recovery, real hand/skin/FOV fit, gameplay synchronization and native rendering. Matching sampled transforms does not promote the donor study or an original AoA adaptation to an accepted weapon.
