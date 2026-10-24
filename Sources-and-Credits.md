@@ -41,6 +41,21 @@ Use actual candidate screenshots for progress proof once available. Add per-imag
 
 Upstream permits private modification but restricts public redistribution of modified code/assets. This repository contains original documentation, factual source inventories, reference links and source-derived visual/model references. Attribution is not an upstream license waiver. Publishing a merged code/artifact release requires the appropriate rights/permission evidence. A general project request does not establish an upstream license waiver.
 
+## Asset permissions: Khan / Khan_offline
+
+### User-reported author permission (2026-10-24)
+
+On **2026-10-24**, the project owner reported that **Khan granted full open-source permission, provided Khan is credited**.
+
+- **Creator credit:** Khan / [Khan_offline](https://www.curseforge.com/members/khan_offline), creator of [Khan's Oldguns Armory](https://www.curseforge.com/minecraft/customization/tacz-khancraftgunpack).
+- **Evidence status:** User-reported author permission. The author's original confirmation has not yet been attached to this record. This note records the owner's report; it does not claim that the entire upstream pack's published license has changed, assign an MIT/Creative Commons/SPDX license, or transfer ownership.
+- **First requested donor scope:** Historical Thompson **M1921 / M1928 / M1A1** models/rigs, textures and animations for AoA **Tommy / Tiger Tommy** derivatives. [Historical named release, file 7960402](https://www.curseforge.com/minecraft/customization/tacz-khancraftgunpack/files/7960402) is the source reference for inspection.
+- **Not included in that first scope:** Audio, third-party/coauthor assets, and the separately named **Rust Thompson**. Third-party/coauthor and Rust Thompson rights must be independently established before use.
+- **Implementation status:** Source and provenance inspection remain pending. This permission record does not mean any asset has been imported, integrated, tested or accepted.
+- **Attribution requirement:** Preserve Khan / Khan_offline creator credit with any used derivative, alongside the source project and relevant release. Exact approved files and the author's confirmation can be added when supplied.
+
+This donor-specific permission record does not change the AoA upstream publication boundary above.
+
 ## Known gaps
 
 Desktop-only Enderloom changes are unverified in this pass. Earlier release history is not exhausted by branch-head snapshots. Source registration is not runtime availability; localization/data-file presence is weaker still. Detailed per-content stats, recipes, drops and authentic target galleries require continuing version-specific verification. Unavailable wiki pages are not silently replaced with unsupported claims.
