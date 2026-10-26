@@ -108,7 +108,17 @@ Ready, present, detail and return are pose directions. The seated magazine stays
 
 The board proposes sound character and optional comfort controls. It contains no recorded SFX, measured waveform, implemented setting or hearing-safety claim. Its magazine pictogram is generic audio illustration, not a replacement for the corrected magazine geometry. Reduced presentation must preserve gameplay-critical status and timing.
 
-Thirteen of the fourteen dedicated-sheet groups now have at least one partial candidate. That is coverage of initial design directions, not thirteen completed groups or acceptance of every option. The loadout/build UI category remains open. Reload, full hand rig, complete attachment combinations, final audio assets and native AoA plus TaCZ verification are still required.
+All fourteen dedicated-sheet groups now have initial partial evidence, including the concept-only loadout workbench below. This is not fourteen completed groups or acceptance of every option. Reload, full hand rig, complete attachment combinations, crafting specifications, final audio assets and native AoA plus TaCZ verification are still required.
+
+### Interactive loadout design workbench
+
+[Open the Abominator workbench](https://herbertofury.github.io/Advent-of-Ascension/abominator-workbench.html). Choose original-inspired or proposed conversion directions, matching resource-adapter drafts, sights, finishes, charms, emblems and presentation profiles. Contradictory resource contracts block design export; reduced presentation resolves decorative choices explicitly. Shared links and JSON exports contain design selections only. No account, uploaded save or game-state changes are involved.
+
+![Concept-only Abominator loadout UI, captured in a browser](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/abominator-loadout-workbench-study-v1.png)
+
+This is an actual browser UI preview, not a Minecraft screenshot or a rendered assembly of the chosen parts. The hero artwork remains the preserved magazine-corrected concept. Source values are pinned to 1.20.1 / AoA 3.7.1 and labeled as constructor inputs, not measured damage or DPS. Conversion projectile behavior, cost, damage, timing, unlocks and native compatibility remain unspecified or unverified. The exported manifest is explicitly non-installable.
+
+The build/crafting/UI category now has initial partial UI evidence. All fourteen dedicated-sheet groups have at least one partial candidate, not a complete customization package. Full crafting recipes, option geometry, animation, audio and native QA remain open.
 
 ### Planned identity-specific barrel transformations
 
