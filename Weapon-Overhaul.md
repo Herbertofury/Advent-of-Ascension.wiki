@@ -10,6 +10,14 @@ Every accepted AoA weapon should offer an optional premium, fully animated 3D re
 
 [Reference library](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Reference-Library) · [Implementation checklist](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Upgrade-Backlog) · [Original item atlas](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Items-Atlas)
 
+## New concept and cosmetic revisions · 2026-10-27
+
+- [Blast Cannon](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Ablast_cannon): new purple/cool-blue sci-fi concept, with its prior concept retained.
+- [Blast Barrel](https://herbertofury.github.io/Advent-of-Ascension/weapon-concepts.html?weapon=aoa3%3Ablast_barrel): existing amber/dark-metal design revised to one upper and two lower side-by-side barrels. This remains a different weapon from Blast Cannon; artwork does not change native behavior.
+- [Boom Boom optional cosmetics](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/boom-boom-cosmetic-study.md): pink pig and Creeper-pig charms with matching stickers. These stay removable accessories, not the weapon body. Its requested new main artwork is still unfinished after an image-service block; the existing main concept is preserved.
+
+The customization register records these as partial candidates. Final art approval, mesh/texture work, animation, native behavior and QA are not completed by publishing artwork.
+
 ## Current production methods — 2026-10-23 UTC
 
 [Checked upstream tools, observed mesh-editing lessons and promotion gates](Weapon-Authoring-Reproducibility#current-methods-review--2026-10-23-utc). Discharge now follows a concept-led generated-mesh rebuild; its earlier authored model is backup-only. Generator output, research candidates and passing source tests are not finished weapon acceptance.
