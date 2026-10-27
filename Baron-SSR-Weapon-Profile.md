@@ -79,3 +79,12 @@ The front support and grip/guard geometry need a careful rigged-hand review. The
 ## Recoil interpretation
 
 For this pinned 1.20.1 release, the stored constructor recoil input is not the inherited modifier getter: the inspected `BaseGun.getRecoilModifier()` returns approximately 0.35. The per-shot method and later client application determine the actual recoil path. Do not infer a stronger or weaker measured kick from the constructor column alone. This clarification does not change the original values, weapon balance or acceptance state. [Resolved method routing](Effective-Recoil-Routing-1.20.1).
+
+
+## Cosmetic finish and charm study · 2026-10-27
+
+![Baron SSR finish and charm proposals](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/561f4699841c41accce53f1db5ad9215eeac847f/docs/baron-ssr-cosmetics-study-v1.png)
+
+Original Fit, Crimson Regalia and Ashen Relic explore broad red-brown materials, restrained gold ornament and worn silver respectively. Detached crest, amber-crystal and pennant charms are optional visual proposals, not equipped or collision-tested assets. The hero and earlier studies remain unchanged.
+
+[Full cosmetic study and remaining gates](https://github.com/Herbertofury/Advent-of-Ascension/blob/561f4699841c41accce53f1db5ad9215eeac847f/docs/Baron-SSR-Cosmetic-Study.md). The initial cropped layout was repaired before publication. Generated outlines do not establish identical meshes, native hand-fit, original-fit texture readability or gameplay acceptance. Cosmetic variants do not silently change Metal Slug behavior, damage or cadence.
