@@ -27,7 +27,7 @@ The three pellets are not a promise of 39 direct damage plus three identical bla
 
 ![Released Blast Barrel sprite](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/blast-barrel-original-preview.png)
 
-Preserve the broad dark-brown front, charcoal central braces, warm amber lower-front accents and short descending brown rear grip. The small source sprite leaves some geometry ambiguous; the paired shrouds in the concept are an interpretation, not evidence of two independently scheduled shots.
+Preserve the broad dark-brown front, charcoal central braces, warm amber lower-front accents and short descending brown rear grip. The small source sprite leaves some geometry ambiguous; the earlier paired shrouds and revised triangular cluster are concept interpretations, not evidence of independently scheduled shots.
 
 ## Acquisition and historical identity
 
@@ -45,7 +45,11 @@ That gives the redesign a real **historical Dawnlight Dungeon association** to p
 
 ## Concept: dark bronze, amber and weight
 
-![Blast Barrel refined concept with readable controls, side silhouette, optional trim and proposed impact palette](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/blast-barrel-concept-v2.png)
+![Blast Barrel triangular three-barrel concept: one upper and two lower side-by-side](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/blast-barrel-concept-v3.png)
+
+2026-10-27 visual revision: preserve the amber/dark-metal design and place the added barrel alongside the lower barrel, forming one upper and two lower side-by-side apertures. This is not three vertically stacked barrels or a rear-offset barrel. Native firing, balance and resource rules are unchanged by this artwork.
+
+[Previous two-barrel concept retained](https://raw.githubusercontent.com/Herbertofury/Advent-of-Ascension/main/docs/blast-barrel-concept-v2.png).
 
 The first draft failed visual review because it lacked a clearly readable trigger/control opening. This revision provides visible clearance and reduces the amber insets' brightness. Actual model/hand fit remains untested; a painted opening is not a 3D collision result.
 
