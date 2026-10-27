@@ -301,3 +301,12 @@ Before sending a new weapon concept to generation, inspect reliable source refer
 For each design, account for every essential moving role with named game-model components and an animation/state contract. Examples include Runewinder's currently unresolved rune-striker actuation and the new archergun's distinct release/reset system. A luminous necklace alone is insufficient. Missing parts, disconnected strings, hidden return paths and unsupported supply assumptions keep the concept mechanically unapproved even if the render is beautiful.
 
 [Necklace mechanism research and open defects](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Necklace-Weapon-Mechanism-Review.md). Keep research to high-level reference roles and fictional game implementation, not real weapon fabrication instructions. Native, spatial and animation gates remain independent.
+
+
+## Multiple reference angles and unwarped geometry · owner direction, 2026-10-27
+
+For every newly suggested weapon, collect multiple actual reference views BEFORE concept generation: overall silhouette, true side and top views, shooter/held orientation, loading or resource access, and documented visible internals. Establish front/rear, firing or striking direction, grip roles and camera angle explicitly. If enclosed internals cannot be verified, label them unknown; do not invent them as researched facts. Loading photos alone are insufficient to establish shooting orientation, as the rejected Rune Bead Bow v2 demonstrated.
+
+Never curve, bend, shorten or warp a weapon merely to fit an image. Preserve intended straight shafts, rails, barrels and handles, especially maces and mauls. Natural curved geometry such as bow limbs must retain its intended shape. Change canvas aspect ratio, margins, camera or uniform whole-object scale instead. Reject distorted renders before delivery or acceptance.
+
+After the current bow correction, audit every mace and large melee concept for unintended bending and produce a new, more faithful premium sci-fi concept for each. Preserve original identity/material cues and prior art as alternates; do not claim the entire melee pass complete from a sample.
