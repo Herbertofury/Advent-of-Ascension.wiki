@@ -1,12 +1,20 @@
 # Historical and experimental gun inspirations
 
-**246 references | 18 collections | 246 embedded images | 246 primary direct video references**
+**246 image-backed catalogue references | 18 collections | 246 embedded images | 246 primary direct video references**
 
 [Other collection](Video-Game-Weapon-Inspirations) | [Armory](Weapon-Overhaul) | [Reference library](Weapon-Reference-Library)
 
 Weapon behavior describes the reference. **AoA remix** is an original proposal, not an implemented feature. Each image is embedded here. **Watch** opens its video directly, not a search. **Preview** means a video thumbnail rather than a separate weapon photograph. **Chapter** means the linked timestamp identifies the item; **collection** identifies an explicitly labeled multi-item showcase. Titles, sources and chapter metadata have been checked; this does not claim every video was watched in full. Source credits and detailed matching evidence remain in the [media ledger](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/weapon-inspirations/media.json).
 
 **[Jump to 94 new discoveries](#new-research-additions)** | [Expanded gaming gallery](Video-Game-Weapon-Inspirations-Volume-2)
+
+## Owner-selected video references
+
+These additions are separate from the image-backed catalogue totals above; image/media-ledger matching is pending.
+
+| Reference | Visual inspiration only | Video and evidence |
+|---|---|---|
+| **FM-9D 9mm belt-fed upper** | Compact belt-fed visual language and a clearly readable external belt for original fictional AoA designs. Not an implemented weapon or a real-world construction guide. | [Test firing the FM-9D 9mm beltfed upper](https://www.youtube.com/shorts/npGKF4sb0eg?feature=share) — Top Shot Dustin. Owner-selected on 2026-10-27; title and channel confirmed through YouTube metadata. Full-footage review pending. |
 
 ## Browse by collection
 
