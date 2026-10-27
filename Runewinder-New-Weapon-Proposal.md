@@ -91,3 +91,12 @@ Historical visual reference: [Guycot rifle study, Forgotten Weapons, October 30,
 Generated concept, not a rig, native attachment or functional implementation. Keep the sidearm concepts and earlier studies as alternatives. The rifle image does not replace the separately pending corrected reload storyboard.
 
 - [ ] Implement and balance the functional rifle-conversion attachment; preserve necklace identity, ordered elements, charge and next-shot state through conversion and removal.
+
+
+## Owner-identified mechanism defect · 2026-10-27
+
+The current sidearm and rifle sheets do not establish a complete striker/actuation and reset system. They remain silhouette/material studies, not mechanically approved references. Research must precede future concept generation. The next revision must visibly resolve the fictional rune-striker actuator, necklace indexer, return/reset and emitter as distinct components with authored space and motion. [Reference findings and acceptance gaps](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Necklace-Weapon-Mechanism-Review.md).
+
+- [ ] Correct and validate the missing rune-striker/actuation and reset presentation before mechanical concept approval.
+
+[Separate necklace archergun proposal](Rune-Necklace-Archergun-Proposal) shares the intended necklace contract, not implemented interoperability.
