@@ -39,3 +39,10 @@ Start from the best suitable licensed rig or a rough mesh, refine the approved s
 All native and art acceptance gates remain open. No claim of actual animated playback is made by this static sheet.
 
 [Every-weapon standard](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Weapon-Completeness-Standard) · [Base reuse and permission gate](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Base-Reuse-Register.md) · [Concept presentation](https://herbertofury.github.io/Advent-of-Ascension/runewinder-concept.html)
+
+
+## Reused motion foundation · 2026-10-27
+
+An isolated Java 17 cosmetic pose-target study reuses the project’s EmitterSequence.java unchanged, rather than replacing its successful-shot guard. The original 60,000-selection tests and new 10,000-advance / 107,000-generated-position checks pass. Rejected, duplicate and bonus events do not advance; sequence gaps resynchronize to the authoritative index.
+
+This is not a rigged model, native event binding, timed animation or save system. Forty visual beads are a study configuration, not accepted gameplay capacity. Glass clearance, flame-sight alignment and actual first-person visibility remain open; no native gate is promoted. Source and evidence belong with the project proposal, not the task-index repository.
