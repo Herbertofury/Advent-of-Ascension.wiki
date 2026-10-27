@@ -283,3 +283,12 @@ The [full customization art program](https://github.com/Herbertofury/Advent-of-A
 No category is silently omitted. Use an identity-appropriate equivalent or an explicitly approved exception. Existing evidence is preserved and reconciled rather than reset. Partial candidate art is not an accepted complete package. Base artwork coverage is complete for the current audited roster, but no customization package or native implementation is accepted by this register.
 
 Optional effects and functional conversions remain separate. A visual effect does not authorize a damage, ammo, targeting or terrain-destruction change. Test native results with AoA and TaCZ together.
+
+
+## Every-weapon quality, base reuse and permission gate · 2026-10-27
+
+Every AoA weapon must have outstanding exterior visuals and functioning, animated game internals at a strong TaCZ-pack standard. Prefer the highest-quality suitable existing base or rough mesh over rebuilding from scratch when it improves the result. Preserve the selected concept and original resource identity; refine named moving parts, confirmed-shot synchronization, hand clearance, ownership transitions, interruption recovery and native behavior. Concept art alone cannot pass this requirement.
+
+Inspect the exact asset license and any exceptions before reuse. If author permission is needed, ask the owner with the exact asset, author, official link and intended modifications/redistribution. Keep that donor permission-blocked until the response is recorded. Do not infer reuse rights from a public download or claim author endorsement.
+
+[Base-reuse register, candidate evidence and donor checklist](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Base-Reuse-Register.md). No third-party donor has been selected or copied by this review, and no paused native task is resumed by this standard.
