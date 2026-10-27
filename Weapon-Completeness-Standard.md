@@ -292,3 +292,12 @@ Every AoA weapon must have outstanding exterior visuals and functioning, animate
 Inspect the exact asset license and any exceptions before reuse. If author permission is needed, ask the owner with the exact asset, author, official link and intended modifications/redistribution. Keep that donor permission-blocked until the response is recorded. Do not infer reuse rights from a public download or claim author endorsement.
 
 [Base-reuse register, candidate evidence and donor checklist](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Weapon-Base-Reuse-Register.md). No third-party donor has been selected or copied by this review, and no paused native task is resumed by this standard.
+
+
+## Research before concept generation · owner correction, 2026-10-27
+
+Before sending a new weapon concept to generation, inspect reliable source references for the supply/indexing, actuation or release, return/reset and energy story. Record what is verified, what is invented for the game and what remains unknown. Do not stop at silhouette research or add decorative parts afterward and call the mechanism solved. A working repeat-feed reference is not automatically a self-cocking gun-trigger system.
+
+For each design, account for every essential moving role with named game-model components and an animation/state contract. Examples include Runewinder's currently unresolved rune-striker actuation and the new archergun's distinct release/reset system. A luminous necklace alone is insufficient. Missing parts, disconnected strings, hidden return paths and unsupported supply assumptions keep the concept mechanically unapproved even if the render is beautiful.
+
+[Necklace mechanism research and open defects](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Necklace-Weapon-Mechanism-Review.md). Keep research to high-level reference roles and fictional game implementation, not real weapon fabrication instructions. Native, spatial and animation gates remain independent.
