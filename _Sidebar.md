@@ -29,7 +29,7 @@
 
 ### Inspect models
 
-- [Budget3D concept-to-mesh experiment · pending GPU run](Budget3D%E2%80%90Concept%E2%80%90Mesh%E2%80%90Experiment)
+- [Budget3D concept-to-mesh experiment · pending GPU run](https://github.com/Herbertofury/Advent-of-Ascension/wiki/Budget3D%E2%80%90Concept%E2%80%90Mesh%E2%80%90Experiment)
 
 - [Interactive plant states · 1.21.1](https://herbertofury.github.io/Advent-of-Ascension/crop-states.html?v=1.21.1)
 
