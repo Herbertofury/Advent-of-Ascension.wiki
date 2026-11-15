@@ -20,3 +20,12 @@ Compare matched six-view fidelity, intended openings and cavities, material pres
 **Decision: winner undecided. Keep the current authored method until a real comparison demonstrates improvement. Preserve old evidence; do not delete working assets or promote an untested generator.**
 
 Next: obtain an adequately provisioned authorized executor, complete exact dependency/model-access checks, then run generation and prove a usable splat-to-mesh route. This is an open experiment, not a completed weapon.
+
+
+## SuGaR conversion lead: unproven
+
+[SuGaR](https://github.com/Anttwo/SuGaR) can export textured OBJ, but its documented route expects a COLMAP scene and vanilla 3DGS checkpoint. Code inspection confirms camera/image loading, a checkpoint directory layout and CUDA allocations. A standalone Budget3D PLY is not enough; SH attributes, coordinates, cameras and images still require an adapter and actual compatibility tests. Synthetic views would not be independent ground truth.
+
+Its low-poly preset targets 200,000 vertices, not a game-ready weapon budget. It uses an older CUDA/compiler stack and documents Windows path limitations. Its [license](https://github.com/Anttwo/SuGaR/blob/7c10c4ae4a267dece512f5c7f40ed212a0a2ab44/LICENSE.md) restricts use to noncommercial research/evaluation without further consent; production reuse and asset-distribution rights must not be assumed.
+
+Reviewed pin: `7c10c4ae4a267dece512f5c7f40ed212a0a2ab44`. No installation, execution or conversion performed. [Detailed source-backed compatibility review](https://github.com/Herbertofury/Advent-of-Ascension/blob/main/docs/Budget3D-Concept-Mesh-Experiment.md#sugar-conversion-lead-unproven-not-a-drop-in-converter). Winner remains undecided.
